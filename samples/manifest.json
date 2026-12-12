@@ -1,0 +1,111 @@
+{
+  "_comment": "Offline samples. Text is the SEC filing converted from HTML to plain text with pipe-delimited tables. Excerpt files hold the first ~100,000 characters of the filing (cut at a paragraph boundary). Retrieved 2026-12-12 through a third-party page-fetch tool because direct requests from the build machine to sec.gov were answered with HTTP 403 (undeclared automated tool); see samples/README.md.",
+  "retrieved": "2026-12-12",
+  "companies": {
+    "AAPL": {
+      "company": "Apple Inc.",
+      "cik": "0000320193",
+      "facts_file": "AAPL/companyfacts_subset.json",
+      "documents": [
+        {
+          "role": "primary",
+          "form": "10-Q",
+          "period_end": "2026-06-27",
+          "filed": "2026-07-31",
+          "accession": "0000320193-26-000020",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+          "file": "AAPL/10-Q_2026-06-27.txt",
+          "excerpt": false,
+          "chars": 85791,
+          "sha256": "4096041ca240bd04a811ef876d35827a59910664cde90405e838401e2248bbdb"
+        },
+        {
+          "role": "risk",
+          "form": "10-K",
+          "period_end": "2026-09-26",
+          "filed": "2026-11-03",
+          "accession": "0000320193-26-000026",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+          "file": "AAPL/10-K_2026-09-26_excerpt.txt",
+          "excerpt": true,
+          "chars": 98692,
+          "sha256": "1b4fc06909dabc0223c333faa36bc877875b2bb391ac3783f74c3fe128e5e63f"
+        }
+      ]
+    },
+    "MSFT": {
+      "company": "Microsoft Corporation",
+      "cik": "0000789019",
+      "facts_file": "MSFT/companyfacts_subset.json",
+      "documents": [
+        {
+          "role": "primary",
+          "form": "10-Q",
+          "period_end": "2026-09-30",
+          "filed": "2026-10-28",
+          "accession": "0001193125-26-436133",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+          "file": "MSFT/10-Q_2026-09-30_excerpt.txt",
+          "excerpt": true,
+          "chars": 99467,
+          "sha256": "e48f7f38a5573442c0a061de7bb61024ebf3fe8c7cdd9df07dcc6e3ccc5c3375"
+        },
+        {
+          "role": "risk",
+          "form": "10-K",
+          "period_end": "2026-06-30",
+          "filed": "2026-07-29",
+          "accession": "0001193125-26-323660",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+          "file": "MSFT/10-K_2026-06-30_excerpt.txt",
+          "excerpt": true,
+          "chars": 99856,
+          "sha256": "ab1df92086ff54ade1d4422e5b5f2b21f1c5f08f7fb3041d9277c45f5aa3e389"
+        }
+      ]
+    },
+    "NVDA": {
+      "company": "NVIDIA Corporation",
+      "cik": "0001045810",
+      "facts_file": "NVDA/companyfacts_subset.json",
+      "documents": [
+        {
+          "role": "primary",
+          "form": "10-Q",
+          "period_end": "2026-10-25",
+          "filed": "2026-12-09",
+          "accession": "0001045810-26-000101",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "file": "NVDA/10-Q_2026-10-25_excerpt.txt",
+          "excerpt": true,
+          "chars": 99567,
+          "sha256": "fdcf3515f3926312dc5064606fa94c86877811b6d480f3275c2b3e59dfcd1d42"
+        },
+        {
+          "role": "risk",
+          "form": "10-K",
+          "period_end": "2026-01-25",
+          "filed": "2026-02-25",
+          "accession": "0001045810-26-000021",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+          "file": "NVDA/10-K_2026-01-25_excerpt.txt",
+          "excerpt": true,
+          "chars": 99463,
+          "sha256": "8096715c300a11250c537db2a197a6acba16a99065dec732dd7ccc6994d89fd3"
+        },
+        {
+          "role": "earnings",
+          "form": "8-K",
+          "period_end": "2026-10-25",
+          "filed": "2026-11-17",
+          "accession": "0001045810-26-000088",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+          "file": "NVDA/8-K_2026-11-17_earnings_release.txt",
+          "excerpt": false,
+          "chars": 27116,
+          "sha256": "239fff3dd23e04dba5d57915b9db8f23602e4eb6e523bde26c9196ee98dd2122"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1265 @@
+10-Q
+
+UNITED STATES
+
+SECURITIES AND EXCHANGE COMMISSION
+
+Washington, D.C. 20549
+
+FORM 10-Q
+
+| ☒ | QUARTERLY REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 |
+| --- | --- |
+| | For the Quarterly Period Ended September 30, 2026 |
+| OR | |
+| ☐ | TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 |
+| | For the Transition Period From to |
+
+Commission File Number 001-37845
+
+MICROSOFT CORPORATION
+
+| Washington | 91-1144442 |
+| --- | --- |
+| (STATE OF INCORPORATION) | (I.R.S. ID) |
+
+ONE MICROSOFT WAY, REDMOND, Washington 98052-6399
+
+(425) 882-8080
+
+www.microsoft.com/investor
+
+| Securities registered pursuant to Section 12(b) of the Act: | | |
+| --- | --- | --- |
+| Title of each class | Trading Symbol | Name of exchange on which registered |
+| Common stock, $0.00000625 par value per share | MSFT | Nasdaq |
+| 3.125% Notes due 2028 | MSFT | Nasdaq |
+| 2.625% Notes due 2033 | MSFT | Nasdaq |
+
+Indicate by check mark whether the registrant (1) has filed all reports required to be filed by Section 13 or 15(d) of the Securities Exchange Act of 1934 during the preceding 12 months (or for such shorter period that the registrant was required to file such reports), and (2) has been subject to such filing requirements for the past 90 days. Yes ☒ No ☐ 
+
+Indicate by check mark whether the registrant has submitted electronically every Interactive Data File required to be submitted pursuant to Rule 405 of Regulation S-T (§232.405 of this chapter) during the preceding 12 months (or for such shorter period that the registrant was required to submit such files). Yes ☒ No ☐
+
+Indicate by check mark whether the registrant is a large accelerated filer, an accelerated filer, a non-accelerated filer, a smaller reporting company, or an emerging growth company. See the definitions of “large accelerated filer,” “accelerated filer,” “smaller reporting company,” and “emerging growth company” in Rule 12b-2 of the Exchange Act. 
+
+| Large Accelerated Filer ☒ | Accelerated Filer ☐ |
+| --- | --- |
+| Non-accelerated Filer ☐ | Smaller Reporting Company ☐ |
+| | Emerging Growth Company ☐ |
+
+If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐
+
+Indicate by check mark whether the registrant is a shell company (as defined in Rule 12b-2 of the Exchange Act). Yes ☐ No ☒ 
+
+Indicate the number of shares outstanding of each of the issuer’s classes of common stock, as of the latest practicable date. 
+
+| Class | Outstanding as of October 22, 2026 |
+| --- | --- |
+| Common Stock, $0.00000625 par value per share | 7,426,194,552 shares |
+
+FORM 10-Q 
+
+For the Quarter Ended September 30, 2026
+
+INDEX 
+
+| | | | | Page |
+| --- | --- | --- | --- | --- |
+| PART I. | FINANCIAL INFORMATION | | | |
+| | Item 1. | Financial Statements | | |
+| | | a) | Income Statements for the Three Months Ended September 30, 2026 and 2025 | 3 |
+| | | b) | Comprehensive Income Statements for the Three Months Ended September 30, 2026 and 2025 | 4 |
+| | | c) | Balance Sheets as of September 30, 2026 and June 30, 2026 | 5 |
+| | | d) | Cash Flows Statements for the Three Months Ended September 30, 2026 and 2025 | 6 |
+| | | e) | Stockholders’ Equity Statements for the Three Months Ended September 30, 2026 and 2025 | 7 |
+| | | f) | Notes to Financial Statements | 8 |
+| | | g) | Report of Independent Registered Public Accounting Firm | 27 |
+| | Item 2. | Management’s Discussion and Analysis of Financial Condition and Results of Operations | | 28 |
+| | Item 3. | Quantitative and Qualitative Disclosures About Market Risk | | 42 |
+| | Item 4. | Controls and Procedures | | 42 |
+| PART II. | OTHER INFORMATION | | | |
+| | Item 1. | Legal Proceedings | | 43 |
+| | Item 1A. | Risk Factors | | 43 |
+| | Item 2. | Unregistered Sales of Equity Securities and Use of Proceeds | | 58 |
+| | Item 5. | Other Information | | 59 |
+| | Item 6. | Exhibits | | 60 |
+| SIGNATURE | | | | 61 |
+
+INCOME STA TEMENTS 
+
+| (In millions, except per share amounts) (Unaudited) | | |
+| --- | --- | --- |
+| Three Months Ended September 30, | 2026 | 2025 |
+| Revenue: | | |
+| Product | $14,631 | $15,922 |
+| Service and other | 77,648 | 61,751 |
+| Total revenue | 92,279 | 77,673 |
+| Cost of revenue: | | |
+| Product | 2,471 | 2,922 |
+| Service and other | 27,249 | 21,121 |
+| Total cost of revenue | 29,720 | 24,043 |
+| Gross margin | 62,559 | 53,630 |
+| Research and development | 9,047 | 8,146 |
+| Sales and marketing | 5,716 | 5,717 |
+| General and administrative | 1,881 | 1,806 |
+| Operating income | 45,915 | 37,961 |
+| Other income (expense), net | 38 | (3,660) |
+| Income before income taxes | 45,953 | 34,301 |
+| Provision for income taxes | 9,324 | 6,554 |
+| Net income | $36,629 | $27,747 |
+| Earnings per share: | | |
+| Basic | $4.93 | $3.73 |
+| Diluted | $4.92 | $3.72 |
+| Weighted average shares outstanding: | | |
+| Basic | 7,426 | 7,433 |
+| Diluted | 7,446 | 7,466 |
+
+Refer to accompanying notes.
+
+COMPREHENSIVE IN COME STATEMENTS
+
+| (In millions) (Unaudited) | | |
+| --- | --- | --- |
+| Three Months Ended September 30, | 2026 | 2025 |
+| Net income | $36,629 | $27,747 |
+| Other comprehensive income (loss), net of tax: | | |
+| Net change related to derivatives | 3 | (3) |
+| Net change related to investments | (559) | 687 |
+| Translation adjustments and other | (17) | (98) |
+| Other comprehensive income (loss) | (573) | 586 |
+| Comprehensive income | $36,056 | $28,333 |
+
+BALANCE SHEETS 
+
+| (In millions) (Unaudited) | | |
+| --- | --- | --- |
+| | September 30, 2026 | June 30, 2026 |
+| Assets | | |
+| Current assets: | | |
+| Cash and cash equivalents | $20,281 | $20,935 |
+| Short-term investments | 44,228 | 55,908 |
+| Total cash, cash equivalents, and short-term investments | 64,509 | 76,843 |
+| Accounts receivable, net of allowance for doubtful accounts of $728 and $1,040 | 62,084 | 80,876 |
+| Inventories | 1,835 | 1,397 |
+| Other current assets | 57,709 | 48,594 |
+| Total current assets | 186,137 | 207,710 |
+| Property and equipment, net of accumulated depreciation of $127,208 and $118,691 | 346,844 | 313,076 |
+| Operating lease right-of-use assets | 30,178 | 24,177 |
+| Equity and other investments | 37,808 | 36,348 |
+| Goodwill | 119,646 | 119,651 |
+| Intangible assets, net | 17,751 | 18,609 |
+| Other long-term assets | 41,039 | 38,805 |
+| Total assets | $779,403 | $758,376 |
+| Liabilities and stockholders’ equity | | |
+| Current liabilities: | | |
+| Accounts payable | $42,625 | $42,416 |
+| Current portion of long-term debt | 4,391 | 9,227 |
+| Accrued compensation | 10,156 | 14,945 |
+| Short-term income taxes | 1,447 | 2,534 |
+| Short-term unearned revenue | 66,866 | 72,965 |
+| Other current liabilities | 26,483 | 26,738 |
+| Total current liabilities | 151,968 | 168,825 |
+| Long-term debt | 31,090 | 31,067 |
+| Long-term income taxes | 29,235 | 28,647 |
+| Long-term unearned revenue | 2,697 | 2,747 |
+| Deferred income taxes | 3,174 | 3,054 |
+| Operating lease liabilities | 21,719 | 16,532 |
+| Other long-term liabilities | 69,011 | 65,117 |
+| Total liabilities | 308,894 | 315,989 |
+| Commitments and contingencies | | |
+| Stockholders’ equity: | | |
+| Common stock and paid-in capital – shares authorized 24,000; outstanding 7,427 and 7,427 | 119,571 | 117,406 |
+| Retained earnings | 354,795 | 328,265 |
+| Accumulated other comprehensive loss | (3,857) | (3,284) |
+| Total stockholders’ equity | 470,509 | 442,387 |
+| Total liabilities and stockholders’ equity | $779,403 | $758,376 |
+
+CASH FLOWS STATEMENTS 
+
+| (In millions) (Unaudited) | | |
+| --- | --- | --- |
+| Three Months Ended September 30, | 2026 | 2025 |
+| Operations | | |
+| Net income | $36,629 | $27,747 |
+| Adjustments to reconcile net income to net cash from operations: | | |
+| Depreciation, amortization, and other | 11,744 | 8,147 |
+| Stock-based compensation expense | 3,134 | 2,983 |
+| Net recognized losses (gains) on investments and derivatives | (231) | 3,907 |
+| Deferred income taxes | 4,609 | 2,491 |
+| Changes in operating assets and liabilities: | | |
+| Accounts receivable | 17,104 | 16,490 |
+| Inventories | (436) | (192) |
+| Other current assets | (1,903) | (1,162) |
+| Other long-term assets | (6,389) | (394) |
+| Accounts payable | 525 | (614) |
+| Unearned revenue | (5,942) | (5,418) |
+| Income taxes | (556) | (2,944) |
+| Other current liabilities | (4,528) | (5,507) |
+| Other long-term liabilities | 4,240 | (477) |
+| Net cash from operations | 58,000 | 45,057 |
+| Financing | | |
+| Repayments of debt | (4,850) | 0 |
+| Common stock issued | 598 | 689 |
+| Common stock repurchased | (4,379) | (5,650) |
+| Common stock cash dividends paid | (6,757) | (6,169) |
+| Other, net | (1,252) | (669) |
+| Net cash used in financing | (16,640) | (11,799) |
+| Investing | | |
+| Additions to property and equipment | (39,367) | (19,394) |
+| Acquisition of companies, net of cash acquired and divestitures, and purchases of intangible and other assets | (397) | (578) |
+| Purchases of investments | (5,394) | (17,671) |
+| Maturities of investments | 5,672 | 6,031 |
+| Sales of investments | 10,470 | 3,262 |
+| Other, net | (12,949) | (6,209) |
+| Net cash used in investing | (41,965) | (34,559) |
+| Effect of foreign exchange rates on cash and cash equivalents | (49) | (92) |
+| Net change in cash and cash equivalents | (654) | (1,393) |
+| Cash and cash equivalents, beginning of period | 20,935 | 30,242 |
+| Cash and cash equivalents, end of period | $20,281 | $28,849 |
+
+STOCKHOLDERS’ EQ UITY STATEMENTS 
+
+| (In millions, except per share amounts) (Unaudited) | | |
+| --- | --- | --- |
+| Three Months Ended September 30, | 2026 | 2025 |
+| Common stock and paid-in capital | | |
+| Balance, beginning of period | $117,406 | $109,095 |
+| Common stock issued | 598 | 689 |
+| Common stock repurchased | (1,566) | (1,801) |
+| Stock-based compensation expense | 3,134 | 2,983 |
+| Other, net | (1) | (2) |
+| Balance, end of period | 119,571 | 110,964 |
+| Retained earnings | | |
+| Balance, beginning of period | 328,265 | 237,731 |
+| Net income | 36,629 | 27,747 |
+| Common stock cash dividends | (7,277) | (6,764) |
+| Common stock repurchased | (2,822) | (3,841) |
+| Balance, end of period | 354,795 | 254,873 |
+| Accumulated other comprehensive loss | | |
+| Balance, beginning of period | (3,284) | (3,347) |
+| Other comprehensive income (loss) | (573) | 586 |
+| Balance, end of period | (3,857) | (2,761) |
+| Total stockholders’ equity | $470,509 | $363,076 |
+| Cash dividends declared per common share | $0.98 | $0.91 |
+
+Accounting Principles 
+
+Our unaudited interim consolidated financial statements and accompanying notes are prepared in accordance with accounting principles generally accepted in the United States of America. In the opinion of management, the unaudited interim consolidated financial statements reflect all adjustments of a normal recurring nature that are necessary for a fair presentation of the results for the interim periods presented. Interim results are not necessarily indicative of results for a full year. The information included in this Form 10-Q should be read in conjunction with information included in the Microsoft Corporation fiscal year 2026 Form 10-K filed with the U.S. Securities and Exchange Commission on July 29, 2026.
+
+Principles of Consolidation 
+
+The consolidated financial statements include the accounts of Microsoft Corporation and its subsidiaries. Intercompany transactions and balances have been eliminated.
+
+Recast of Certain Prior Period Information 
+
+In September 2026, we announced changes in our segment reporting structure. These changes align our segments with how we currently manage our business, creating the Agents and Infra segment that brings together our applications and agents, our multi-model system, and Azure infrastructure, and the Devices and Consumer segment that comprises our key consumer offerings. Beginning in fiscal year 2027, the information that our chief operating decision maker (“CODM”) is regularly provided and reviews for purposes of allocating resources and assessing performance reflects these segment changes. Prior period segment information has been recast to conform to the way we internally manage and monitor our business during fiscal year 2027. These changes impacted Note 7 – Goodwill and Note 16 – Segment Information and Geographic Data. 
+
+We have also recast certain prior period amounts on our consolidated cash flows statements to conform to the current period presentation. The recast of these prior period amounts had no impact on our consolidated balance sheets, consolidated income statements, or net cash from (used in) operations, investing, or financing on our consolidated cash flows statements.
+
+Estimates and Assumptions 
+
+Preparing financial statements requires management to make estimates and assumptions that affect the reported amounts of assets, liabilities, revenue, and expenses. Examples of estimates and assumptions include: for revenue recognition, determining the nature and timing of satisfaction of performance obligations, and determining the standalone selling price of performance obligations, variable consideration, and other obligations such as product returns and refunds; loss contingencies; the fair value of and/or potential impairment of goodwill and intangible assets for our reporting units; useful lives of our tangible and intangible assets; allowances for doubtful accounts; stock-based compensation forfeiture rates; when technological feasibility is achieved for our products; the potential outcome of uncertain tax positions that have been recognized in our consolidated financial statements or tax returns; and determining the timing and amount of measurement adjustments or impairments for investments. Actual results and outcomes may differ from management’s estimates and assumptions due to risks and uncertainties.
+
+Investments
+
+We consider all highly liquid interest-earning investments with a maturity of three months or less at the date of purchase to be cash equivalents. The fair values of these investments approximate their carrying values. In general, investments with original maturities of greater than three months and remaining maturities of less than one year are classified as short-term investments. Investments with maturities beyond one year may be classified as short-term based on their highly liquid nature and because such marketable securities represent the investment of cash that is available for current operations.
+
+Debt investments are classified as available-for-sale and realized gains and losses are recorded using the specific identification method. Changes in fair value, excluding credit losses and impairments, are recorded in other comprehensive income. Fair value is calculated based on publicly available market information or other estimates determined by management. If the cost of an investment exceeds its fair value, we evaluate, among other factors, general market conditions, credit quality of debt instrument issuers, and the extent to which the fair value is less than cost. To determine credit losses, we employ a systematic methodology that considers available quantitative and qualitative evidence. In addition, we consider specific adverse conditions related to the financial health of, and business outlook for, the investee. If we have plans to sell the security or it is more likely than not that we will be required to sell the security before recovery, then a decline in fair value below cost is recorded as an impairment charge in other income (expense), net and a new cost basis in the investment is established. If market, industry, and/or investee conditions deteriorate, we may incur future impairments.
+
+Equity investments with readily determinable fair values are generally measured at fair value. Equity investments that are not recorded at fair value are measured using the equity method of accounting when required or measured at cost less impairments, if any, with adjustments for observable changes in price (referred to as the measurement alternative). Identifying observable changes in price requires judgment in evaluating whether transactions are orderly and whether the securities are comparable, including consideration of the rights and preferences of the securities, the composition of the investor group, and other relevant facts and circumstances. For equity investments not recorded at fair value, we perform a qualitative assessment on a periodic basis and recognize an impairment if there are sufficient indicators that the fair value of the investment is less than carrying value. Changes in fair value are recorded in other income (expense), net. Equity method investments may be recorded on a lag of up to three months when sufficient financial information is not available in a timely manner. For equity method investments recorded on a lag, we recognize the impact of intervening events that have a material impact on our consolidated financial statements in the period in which they occurred. 
+
+Investments that are considered variable interest entities (“VIEs”) are evaluated to determine whether we are the primary beneficiary of the VIE, in which case we would be required to consolidate the entity. We evaluate whether we have (1) the power to direct the activities that most significantly impact the VIE’s economic performance, and (2) the obligation to absorb losses or the right to receive benefits from the VIE that could potentially be significant to the VIE. We have determined we are not the primary beneficiary of any of our VIE investments. Therefore, our VIE investments are not consolidated and the majority are accounted for under the equity method of accounting or the measurement alternative. 
+
+We have a long-term strategic partnership with OpenAI. We have an investment accounted for under the equity method that represents an approximate 24% interest on an as-converted basis. As an equity method investee, OpenAI is a related party as defined in Accounting Standards Codification Topic 850, Related Party Disclosures (“ASC 850”). In accordance with ASC 850, we are disclosing revenue and accounts receivable balances from transactions with OpenAI. For the three months ended September 30, 2026, we recorded revenue from commercial arrangements with OpenAI, inclusive of revenue-sharing payments, of $ 10.0 billion. Accounts receivable from OpenAI as of September 30, 2026 and June 30, 2026 was $ 7.2 billion and $ 6.0 billion, respectively. We have made total funding commitments of $ 13.0 billion related to our investment, of which $ 12.0 billion has been funded as of September 30, 2026. We calculate our equity method income or loss using the hypothetical liquidation at book value (“HLBV”) method because our liquidation rights and priorities differ from our underlying ownership interest. Under the HLBV method, we recognize income or loss based on the change in the amount we would receive if the net assets of the investee were distributed at book value. 
+
+Derivatives
+
+Derivative instruments are recognized as either assets or liabilities and measured at fair value. The accounting for changes in the fair value of a derivative depends on the intended use of the derivative and the resulting designation.
+
+For derivative instruments designated as fair value hedges, gains and losses are recognized in other income (expense), net with offsetting gains and losses on the hedged items. Gains and losses representing hedge components excluded from the assessment of effectiveness are recognized in other income (expense), net.
+
+For derivative instruments designated as cash flow hedges, gains and losses are initially reported as a component of other comprehensive income and subsequently recognized in other income (expense), net with the corresponding hedged item. Gains and losses representing hedge components excluded from the assessment of effectiveness are recognized in other income (expense), net.
+
+For derivative instruments that are not designated as hedges, gains and losses from changes in fair values are primarily recognized in other income (expense), net.
+
+Fair Value Measurements
+
+We account for certain assets and liabilities at fair value. The hierarchy below lists three levels of fair value based on the extent to which inputs used in measuring fair value are observable in the market. We categorize each of our fair value measurements in one of these three levels based on the lowest level input that is significant to the fair value measurement in its entirety. These levels are:
+
+• Level 1 – inputs are based upon unadjusted quoted prices for identical instruments in active markets. Our Level 1 investments include U.S. government securities, common and preferred stock, and mutual funds. Our Level 1 derivative assets and liabilities include those actively traded on exchanges.
+
+• Level 2 – inputs are based upon quoted prices for similar instruments in active markets, quoted prices for identical or similar instruments in markets that are not active, and model-based valuation techniques (e.g. the Black-Scholes model) for which all significant inputs are observable in the market or can be corroborated by observable market data for substantially the full term of the assets or liabilities. Where applicable, these models project future cash flows and discount the future amounts to a present value using market-based observable inputs including interest rate curves, credit spreads, foreign exchange rates, and forward and spot prices for currencies. Our Level 2 investments include commercial paper, certificates of deposit, U.S. agency securities, foreign government bonds, mortgage- and asset-backed securities, corporate notes and bonds, and municipal securities. Our Level 2 derivative assets and liabilities include certain cleared swap contracts and over-the-counter forward, option, and swap contracts.
+
+• Level 3 – inputs are generally unobservable and typically reflect management’s estimates of assumptions that market participants would use in pricing the asset or liability. The fair values are therefore determined using model-based techniques, including option pricing models and discounted cash flow models. Our Level 3 assets and liabilities include investments in corporate notes and bonds, municipal securities, and goodwill and intangible assets, when they are recorded at fair value due to an impairment charge. Unobservable inputs used in the models are significant to the fair values of the assets and liabilities.
+
+We measure equity investments without readily determinable fair values on a nonrecurring basis. The fair values of these investments are determined based on valuation techniques using the best information available, and may include quoted market prices, market comparables, and discounted cash flow projections.
+
+Our other current financial assets and current financial liabilities have fair values that approximate their carrying values.
+
+Contract Balances and Other Receivables 
+
+As of September 30, 2026 and June 30, 2026, long-term accounts receivable, net of allowance for doubtful accounts, was $ 5.6 billion and $ 5.5 billion, respectively, and is included in other long-term assets in our consolidated balance sheets.
+
+As of September 30, 2026 and June 30, 2026, the current portion of other receivables related to activities to facilitate the purchase of server components was $ 35.7 billion and $ 27.8 billion, respectively, and are included in other current assets in our consolidated balance sheets. Additionally, as of September 30, 2026 and June 30, 2026, restricted investments pursuant to a supplier agreement were $ 12.6 billion and $ 11.3 billion, respectively, with $ 4.0 billion and $ 3.8 billion included in short-term investments and $ 8.6 billion and $ 7.5 billion included in equity and other investments in our consolidated balance sheet.
+
+We record financing receivables when we offer certain customers the option to acquire our software products and services offerings through a financing program in a limited number of countries. As of September 30, 2026 and June 30, 2026, our financing receivables, net were $ 3.5 billion and $ 3.7 billion, respectively, for short-term and long-term financing receivables, which are included in other current assets and other long-term assets in our consolidated balance sheets. 
+
+We record an allowance for doubtful accounts which reflects our best estimate of credit losses inherent in the accounts receivable and financing receivable balances. We determine the allowance based on known troubled accounts, historical experience, and other currently available evidence.
+
+Income Statement – Disaggregation of Income Statement Expenses
+
+In November 2024, the Financial Accounting Standards Board issued a new standard to expand disclosures about income statement expenses. The guidance requires disaggregation of certain costs and expenses included in each relevant expense caption on our consolidated income statements in a separate note to the financial statements at each interim and annual reporting period, including amounts of purchases of inventory, employee compensation, depreciation, and intangible asset amortization. The standard will be effective for us beginning with our annual reporting for fiscal year 2028 and interim periods thereafter, with early adoption permitted. We are currently evaluating the impact of this standard on our disclosures.
+
+NOTE 2 — EARNINGS PER SHARE
+
+Basic earnings per share (“EPS”) is computed based on the weighted average number of shares of common stock outstanding during the period. Diluted EPS is computed based on the weighted average number of shares of common stock plus the effect of dilutive potential common shares outstanding during the period using the treasury stock method. Dilutive potential common shares include outstanding stock options and stock awards. 
+
+The components of basic and diluted EPS were as follows: 
+
+| (In millions, except per share amounts) | | |
+| --- | --- | --- |
+| Three Months Ended September 30, | 2026 | 2025 |
+| Net income available for common shareholders (A) | $36,629 | $27,747 |
+| Weighted average outstanding shares of common stock (B) | 7,426 | 7,433 |
+| Dilutive effect of stock-based awards | 20 | 33 |
+| Common stock and common stock equivalents (C) | 7,446 | 7,466 |
+| Earnings Per Share | | |
+| Basic (A/B) | $4.93 | $3.73 |
+| Diluted (A/C) | $4.92 | $3.72 |
+
+Anti-dilutive stock-based awards excluded from the calculations of diluted EPS were immaterial during the periods presented.
+
+NOTE 3 — OTHER INCOME (EXPENSE), NET
+
+The components of other income (expense), net were as follows:
+
+| (In millions) | | |
+| --- | --- | --- |
+| Three Months Ended September 30, | 2026 | 2025 |
+| Interest and dividends income | $744 | $976 |
+| Interest expense | (870) | (698) |
+| Net recognized losses on investments | (46) | (572) |
+| Net gains (losses) on derivatives | (42) | 1,579 |
+| Net losses on foreign currency remeasurements | (30) | (22) |
+| Other, net | 282 | (4,923) |
+| Total | $38 | $(3,660) |
+
+Other income (expense), net included $ 272 million of net gains and $ 4.1 billion of net losses for the three months ended September 30, 2026 and 2025, respectively, from investments in OpenAI.
+
+Net Recognized Gains (Losses) on Investments 
+
+Net recognized gains (losses) on debt investments were as follows:
+
+| (In millions) | | |
+| --- | --- | --- |
+| Three Months Ended September 30, | 2026 | 2025 |
+| Realized gains from sales of available-for-sale securities | $12 | $16 |
+| Realized losses from sales of available-for-sale securities | (18) | (10) |
+| Impairments and allowance for credit losses | (35) | 4 |
+| Total | $(41) | $10 |
+
+Net recognized gains (losses) on equity investments were as follows:
+
+| (In millions) | | |
+| --- | --- | --- |
+| Three Months Ended September 30, | 2026 | 2025 |
+| Net realized gains on investments sold | $74 | $71 |
+| Net unrealized losses on investments still held | (60) | (635) |
+| Impairments of investments | (19) | (18) |
+| Total | $(5) | $(582) |
+
+Investment Components
+
+The components of investments were as follows:
+
+| (In millions) | Fair Value Level | Adjusted Cost Basis | Unrealized Gains | Unrealized Losses | Recorded Basis | Cash and Cash Equivalents | Short-term Investments | Equity and Other Investments |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| September 30, 2026 | | | | | | | | |
+| Changes in Fair Value Recorded in Other Comprehensive Income | | | | | | | | |
+| Commercial paper | Level 2 | $1,184 | $0 | $0 | $1,184 | $1,182 | $2 | $0 |
+| Certificates of deposit | Level 2 | 1,844 | 0 | 0 | 1,844 | 1,800 | 44 | 0 |
+| U.S. government securities | Level 1 | 42,694 | 0 | (1,587) | 41,107 | 1,072 | 31,427 | 8,608 |
+| U.S. agency securities | Level 2 | 608 | 0 | 0 | 608 | 599 | 9 | 0 |
+| Foreign government bonds | Level 2 | 203 | 7 | (10) | 200 | 0 | 200 | 0 |
+| Mortgage- and asset-backed securities | Level 2 | 1,500 | 3 | (43) | 1,460 | 0 | 1,460 | 0 |
+| Corporate notes and bonds | Level 2 | 10,799 | 11 | (267) | 10,543 | 0 | 10,543 | 0 |
+| Corporate notes and bonds | Level 3 | 1,602 | 120 | 0 | 1,722 | 0 | 102 | 1,620 |
+| Municipal securities | Level 2 | 148 | 0 | (11) | 137 | 0 | 137 | 0 |
+| Municipal securities | Level 3 | 105 | 0 | (16) | 89 | 0 | 89 | 0 |
+| Total debt investments | | $60,687 | $141 | $(1,934) | $58,894 | $4,653 | $44,013 | $10,228 |
+| Changes in Fair Value Recorded in Net Income | | | | | | | | |
+| Equity investments | Level 1 | | | | $4,263 | $1,598 | $0 | $2,665 |
+| Equity investments | Other | | | | 24,915 | 0 | 0 | 24,915 |
+| Total equity investments | | | | | $29,178 | $1,598 | $0 | $27,580 |
+| Cash | | | | | $14,030 | $14,030 | $0 | $0 |
+| Derivatives, net (a) | | | | | 215 | 0 | 215 | 0 |
+| Total | | | | | $102,317 | $20,281 | $44,228 | $37,808 |
+
+Item 1
+
+| (In millions) | Fair Value Level | Adjusted Cost Basis | Unrealized Gains | Unrealized Losses | Recorded Basis | Cash and Cash Equivalents | Short-term Investments | Equity and Other Investments |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| June 30, 2026 | | | | | | | | |
+| Changes in Fair Value Recorded in Other Comprehensive Income | | | | | | | | |
+| Commercial paper | Level 2 | $2,987 | $0 | $0 | $2,987 | $2,373 | $614 | $0 |
+| Certificates of deposit | Level 2 | 1,745 | 0 | 0 | 1,745 | 1,701 | 44 | 0 |
+| U.S. government securities | Level 1 | 49,714 | 2 | (1,154) | 48,562 | 399 | 40,675 | 7,488 |
+| U.S. agency securities | Level 2 | 3,133 | 0 | 0 | 3,133 | 1,787 | 1,346 | 0 |
+| Foreign government bonds | Level 2 | 221 | 12 | (7) | 226 | 0 | 226 | 0 |
+| Mortgage- and asset-backed securities | Level 2 | 1,813 | 5 | (23) | 1,795 | 0 | 1,795 | 0 |
+| Corporate notes and bonds | Level 2 | 10,682 | 49 | (71) | 10,660 | 0 | 10,660 | 0 |
+| Corporate notes and bonds | Level 3 | 1,618 | 120 | 0 | 1,738 | 0 | 118 | 1,620 |
+| Municipal securities | Level 2 | 152 | 0 | (5) | 147 | 0 | 147 | 0 |
+| Municipal securities | Level 3 | 105 | 0 | (14) | 91 | 0 | 91 | 0 |
+| Total debt investments | | $72,170 | $188 | $(1,274) | $71,084 | $6,260 | $55,716 | $9,108 |
+| Changes in Fair Value Recorded in Net Income | | | | | | | | |
+| Equity investments | Level 1 | | | | $4,289 | $1,616 | $0 | $2,673 |
+| Equity investments | Other | | | | 24,567 | 0 | 0 | 24,567 |
+| Total equity investments | | | | | $28,856 | $1,616 | $0 | $27,240 |
+| Cash | | | | | $13,059 | $13,059 | $0 | $0 |
+| Derivatives, net (a) | | | | | 192 | 0 | 192 | 0 |
+| Total | | | | | $113,191 | $20,935 | $55,908 | $36,348 |
+
+Refer to Note 5 – Derivatives for further information on the fair value of our derivative instruments.
+
+Equity investments presented as “Other” in the tables above include investments without readily determinable fair values measured at cost with adjustments for observable changes in price or impairments, measured using the equity method, or measured at fair value using net asset value as a practical expedient which are not categorized in the fair value hierarchy. As of both September 30, 2026 and June 30, 2026, equity investments without readily determinable fair values measured at cost with adjustments for observable changes in price or impairments were $ 12.4 billion. As of September 30, 2026 and June 30, 2026, equity investments measured using the equity method were $ 12.4 billion and $ 12.0 billion, respectively.
+
+Unrealized Losses on Debt Investments 
+
+Debt investments with continuous unrealized losses for less than 12 months and 12 months or greater and their related fair values were as follows: 
+
+| | Less than 12 Months | | 12 Months or Greater | | | Total Unrealized Losses |
+| --- | --- | --- | --- | --- | --- | --- |
+| (In millions) | Fair Value | Unrealized Losses | Fair Value | Unrealized Losses | Total Fair Value | |
+| September 30, 2026 | | | | | | |
+| U.S. government and agency securities | $16,229 | $(377) | $19,542 | $(1,210) | $35,771 | $(1,587) |
+| Foreign government bonds | 104 | (3) | 27 | (7) | 131 | (10) |
+| Mortgage- and asset-backed securities | 1,138 | (21) | 120 | (22) | 1,258 | (43) |
+| Corporate notes and bonds | 8,739 | (208) | 1,100 | (59) | 9,839 | (267) |
+| Municipal securities | 23 | (1) | 144 | (26) | 167 | (27) |
+| Total | $26,233 | $(610) | $20,933 | $(1,324) | $47,166 | $(1,934) |
+
+| | Less than 12 Months | | 12 Months or Greater | | | Total Unrealized Losses |
+| --- | --- | --- | --- | --- | --- | --- |
+| (In millions) | Fair Value | Unrealized Losses | Fair Value | Unrealized Losses | Total Fair Value | |
+| June 30, 2026 | | | | | | |
+| U.S. government and agency securities | $19,100 | $(100) | $22,042 | $(1,054) | $41,142 | $(1,154) |
+| Foreign government bonds | 74 | (1) | 30 | (6) | 104 | (7) |
+| Mortgage- and asset-backed securities | 905 | (5) | 129 | (18) | 1,034 | (23) |
+| Corporate notes and bonds | 5,066 | (31) | 909 | (40) | 5,975 | (71) |
+| Municipal securities | 0 | 0 | 122 | (19) | 122 | (19) |
+| Total | $25,145 | $(137) | $23,232 | $(1,137) | $48,377 | $(1,274) |
+
+Unrealized losses from fixed-income securities are primarily attributable to changes in interest rates. Management does not believe any remaining unrealized losses represent impairments based on our evaluation of available evidence. 
+
+Debt Investment Maturities 
+
+The following table outlines maturities of our debt investments as of September 30, 2026:
+
+| (In millions) | Adjusted Cost Basis | Estimated Fair Value |
+| --- | --- | --- |
+| September 30, 2026 | | |
+| Due in one year or less | $18,544 | $18,474 |
+| Due after one year through five years | 36,882 | 35,274 |
+| Due after five years through 10 years | 4,044 | 4,051 |
+| Due after 10 years | 1,217 | 1,095 |
+| Total | $60,687 | $58,894 |
+
+NOTE 5 — DERIVATIVES
+
+We use derivative instruments to manage risks related to foreign currencies, interest rates, equity prices, and credit; to enhance investment returns; and to facilitate portfolio diversification. Our objectives for holding derivatives include reducing, eliminating, and efficiently managing the economic impact of these exposures as effectively as possible. Our derivative programs include strategies that both qualify and do not qualify for hedge accounting treatment. 
+
+Foreign Currencies 
+
+Certain forecasted transactions, assets, and liabilities are exposed to foreign currency risk. We monitor our foreign currency exposures daily to maximize the economic effectiveness of our foreign currency hedge positions. 
+
+Item 1
+
+Foreign currency risks related to certain Euro-denominated debt are hedged using foreign exchange forward contracts that are designated as cash flow hedging instruments.
+
+Certain options and forwards not designated as hedging instruments are also used to manage the variability in foreign exchange rates on certain balance sheet amounts and to manage other foreign currency exposures. 
+
+Interest Rate 
+
+Interest rate risks related to certain fixed-rate debt are hedged using interest rate swaps that are designated as fair value hedging instruments to effectively convert the fixed interest rates to floating interest rates.
+
+Securities held in our fixed-income portfolio are subject to different interest rate risks based on their maturities. We manage the average maturity of our fixed-income portfolio to achieve economic returns that correlate to certain broad-based fixed-income indices using option, futures, and swap contracts. These contracts are not designated as hedging instruments and are included in “Other contracts” in the tables below.
+
+Equity 
+
+Securities held in our equity investments portfolio are subject to market price risk. At times, we may hold options, futures, and swap contracts. These contracts are not designated as hedging instruments.
+
+Credit 
+
+Our fixed-income portfolio is diversified and consists primarily of investment-grade securities. We use credit default swap contracts to manage credit exposures relative to broad-based indices and to facilitate portfolio diversification. These contracts are not designated as hedging instruments and are included in “Other contracts” in the tables below.
+
+Credit-Risk-Related Contingent Features 
+
+Certain counterparty agreements for derivative instruments contain provisions that require our issued and outstanding long-term unsecured debt to maintain an investment grade credit rating and require us to maintain minimum liquidity of $ 1.0 billion. To the extent we fail to meet these requirements, we will be required to post collateral, similar to the standard convention related to over-the-counter derivatives. As of September 30, 2026, our long-term unsecured debt rating was AAA, and cash investments were in excess of $ 1.0 billion. As a result, no collateral was required to be posted. 
+
+The following table presents the notional amounts of our outstanding derivative instruments measured in U.S. dollar equivalents:
+
+| (In millions) | September 30, 2026 | June 30, 2026 |
+| --- | --- | --- |
+| Designated as Hedging Instruments | | |
+| Foreign exchange contracts purchased | $1,492 | $1,492 |
+| Interest rate contracts purchased | 1,193 | 1,179 |
+| Not Designated as Hedging Instruments | | |
+| Foreign exchange contracts purchased | 11,489 | 12,052 |
+| Foreign exchange contracts sold | 50,507 | 51,413 |
+| Equity contracts purchased | 5,740 | 5,573 |
+| Equity contracts sold | 2,546 | 2,546 |
+| Other contracts purchased | 4,854 | 3,252 |
+| Other contracts sold | 711 | 630 |
+
+Fair Values of Derivative Instruments
+
+The following table presents our derivative instruments:
+
+| (In millions) | Derivative Assets | Derivative Liabilities | Derivative Assets | Derivative Liabilities |
+| --- | --- | --- | --- | --- |
+| | September 30, 2026 | | June 30, 2026 | |
+| Designated as Hedging Instruments | | | | |
+| Foreign exchange contracts | $48 | $(69) | $57 | $(65) |
+| Interest rate contracts | 5 | 0 | 11 | 0 |
+| Not Designated as Hedging Instruments | | | | |
+| Foreign exchange contracts | 331 | (379) | 1,742 | (1,175) |
+| Equity contracts | 312 | (124) | 346 | (181) |
+| Other contracts | 14 | (22) | 20 | (9) |
+| Gross amounts of derivatives | 710 | (594) | 2,176 | (1,430) |
+| Gross amounts of derivatives offset in the balance sheets | (358) | 360 | (1,300) | 1,301 |
+| Cash collateral received | 0 | (143) | 0 | (366) |
+| Net amounts of derivatives | $352 | $(377) | $876 | $(495) |
+| Reported as | | | | |
+| Short-term investments | $215 | $0 | $192 | $0 |
+| Other current assets | 134 | 0 | 681 | 0 |
+| Equity and other investments | 0 | 0 | 0 | 0 |
+| Other long-term assets | 3 | 0 | 3 | 0 |
+| Other current liabilities | 0 | (245) | 0 | (379) |
+| Other long-term liabilities | 0 | (132) | 0 | (116) |
+| Total | $352 | $(377) | $876 | $(495) |
+
+Gross derivative assets and liabilities subject to legally enforceable master netting agreements for which we have elected to offset were $ 696 million and $ 578 million, respectively, as of September 30, 2026, and $ 2.2 billion and $ 1.4 billion, respectively, as of June 30, 2026.
+
+The following table presents the fair value of our derivatives instruments on a gross basis:
+
+| (In millions) | Level 1 | Level 2 | Level 3 | Total |
+| --- | --- | --- | --- | --- |
+| September 30, 2026 | | | | |
+| Derivative assets | $0 | $705 | $5 | $710 |
+| Derivative liabilities | 0 | (594) | 0 | (594) |
+| June 30, 2026 | | | | |
+| Derivative assets | 0 | 2,168 | 8 | 2,176 |
+| Derivative liabilities | 0 | (1,430) | 0 | (1,430) |
+
+Gains (losses) on derivative instruments recognized in other income (expense), net were as follows:
+
+| (In millions) | | |
+| --- | --- | --- |
+| Three Months Ended September 30, | 2026 | 2025 |
+| Designated as Fair Value Hedging Instruments | | |
+| Interest rate contracts | | |
+| Derivatives | $1 | $(1) |
+| Hedged items | (7) | (8) |
+| Designated as Cash Flow Hedging Instruments | | |
+| Foreign exchange contracts | | |
+| Amount reclassified from accumulated other comprehensive loss | (16) | (5) |
+| Not Designated as Hedging Instruments | | |
+| Foreign exchange contracts | 262 | 381 |
+| Equity contracts | 5 | 1,579 |
+| Other contracts | (47) | 0 |
+
+Gains (losses), net of tax, on derivative instruments recognized in our consolidated comprehensive income statements were as follows:
+
+| (In millions) | | |
+| --- | --- | --- |
+| Three Months Ended September 30, | 2026 | 2025 |
+| Designated as Cash Flow Hedging Instruments | | |
+| Foreign exchange contracts | | |
+| Included in effectiveness assessment | $(10) | $(7) |
+
+NOTE 6 — PROPERTY AND EQUIPMENT
+
+The components of property and equipment were as follows: 
+
+| (In millions) | | |
+| --- | --- | --- |
+| | September 30, 2026 | June 30, 2026 |
+| Land | $10,665 | $10,546 |
+| Buildings and improvements | 194,619 | 182,749 |
+| Leasehold improvements | 17,647 | 16,348 |
+| Servers, network equipment, and software | 244,840 | 215,874 |
+| Furniture and equipment | 6,281 | 6,250 |
+| Total, at cost | 474,052 | 431,767 |
+| Accumulated depreciation | (127,208) | (118,691) |
+| Total, net | $346,844 | $313,076 |
+
+Depreciation expense was $ 11.1 billion and $ 7.1 billion for the three months ended September 30, 2026 and 2025, respectively.
+
+As of September 30, 2026 and June 30, 2026, purchases of property and equipment remaining in accounts payable were $ 26.5 billion and $ 26.7 billion, respectively.
+
+NOTE 7 — GOODWILL
+
+Changes in the carrying amount of goodwill were as follows: 
+
+| (In millions) | June 30, 2026 | Acquisitions | Other | September 30, 2026 |
+| --- | --- | --- | --- | --- |
+| Agents and Infra | $48,945 | $0 | $9 | $48,954 |
+| Devices and Consumer | 70,706 | 0 | (14) | 70,692 |
+| Total | $119,651 | $0 | $(5) | $119,646 |
+
+Item 1
+
+We have recast certain prior period amounts to conform to the way we internally manage and monitor our business. Refer to Note 1 – Accounting Policies for further information.
+
+The measurement periods for the valuation of assets acquired and liabilities assumed end as soon as information on the facts and circumstances that existed as of the acquisition dates becomes available, but do not exceed 12 months following the close of the transaction. Adjustments in purchase price allocations may require a change in the amounts allocated to goodwill during the periods in which the adjustments are determined.
+
+Any change in the goodwill amounts resulting from foreign currency translations and purchase accounting adjustments are presented as “Other” in the table above. Also included in “Other” are business dispositions and transfers between segments due to reorganizations, as applicable.
+
+During the first quarter of fiscal year 2027 we made changes to our segments. These segment changes also resulted in changes to our reporting units. We reallocated goodwill across impacted reporting units using a relative fair value approach. In addition, we completed an assessment of any potential goodwill impairment for all reporting units immediately prior to the reallocation and determined that no impairment existed. 
+
+NOTE 8 — INTANGIBLE ASSETS 
+
+The components of intangible assets, all of which are finite-lived, were as follows: 
+
+| (In millions) | Gross Carrying Amount | Accumulated Amortization | Net Carrying Amount | Gross Carrying Amount | Accumulated Amortization | Net Carrying Amount |
+| --- | --- | --- | --- | --- | --- | --- |
+| | September 30, 2026 | | | June 30, 2026 | | |
+| Marketing-related | $16,506 | $(4,889) | $11,617 | $16,506 | $(4,690) | $11,816 |
+| Technology-based | 22,870 | (18,768) | 4,102 | 22,779 | (18,136) | 4,643 |
+| Customer-related | 4,173 | (2,646) | 1,527 | 4,171 | (2,520) | 1,651 |
+| Contract-based | 663 | (158) | 505 | 623 | (124) | 499 |
+| Total | $44,212 | $(26,461) | $17,751 | $44,079 | $(25,470) | $18,609 |
+
+Intangible assets amortization expense was $ 1.0 billion and $ 1.5 billion for the three months ended September 30, 2026 and 2025, respectively.
+
+The following table outlines the estimated future amortization expense related to intangible assets held as of September 30, 2026:
+
+| (In millions) | |
+| --- | --- |
+| Year Ending June 30, | |
+| 2027 (excluding the three months ended September 30, 2026) | $2,144 |
+| 2028 | 2,173 |
+| 2029 | 1,962 |
+| 2030 | 1,490 |
+| 2031 | 1,141 |
+| Thereafter | 8,841 |
+| Total | $17,751 |
+
+NOTE 9 — DEBT 
+
+The components of long-term debt were as follows:
+
+| (In millions, issuance by calendar year) | Maturities (calendar year) | | | Stated Interest Rate | | | Effective Interest Rate | | | September 30, 2026 | June 30, 2026 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2009 issuance of $3.8 billion | | | 2039 | | | 5.20% | | | 5.24% | $520 | $520 |
+| 2010 issuance of $4.8 billion | | | 2040 | | | 4.50% | | | 4.57% | 486 | 486 |
+| 2011 issuance of $2.3 billion | | | 2041 | | | 5.30% | | | 5.36% | 718 | 718 |
+| 2012 issuance of $2.3 billion | | | 2042 | | | 3.50% | | | 3.57% | 454 | 454 |
+| 2013 issuance of $5.2 billion | | | 2043 | 3.75% | – | 4.88% | 3.83% | – | 4.92% | 314 | 314 |
+| 2013 issuance of €4.1 billion | 2028 | – | 2033 | 2.63% | – | 3.13% | 2.69% | – | 3.22% | 2,612 | 2,630 |
+| 2015 issuance of $23.8 billion | 2035 | – | 2055 | 3.50% | – | 4.75% | 3.60% | – | 4.78% | 4,555 | 4,555 |
+| 2016 issuance of $19.8 billion | 2036 | – | 2056 | 3.45% | – | 3.95% | 3.51% | – | 4.03% | 3,930 | 7,930 |
+| 2017 issuance of $17.1 billion | 2027 | – | 2057 | 3.30% | – | 4.50% | 3.38% | – | 5.49% | 6,746 | 6,833 |
+| 2020 issuance of $10.1 billion | 2030 | – | 2060 | 1.35% | – | 2.68% | 2.53% | – | 5.43% | 10,111 | 10,111 |
+| 2021 issuance of $8.2 billion | 2052 | – | 2062 | 2.92% | – | 3.04% | 2.92% | – | 3.04% | 8,185 | 8,185 |
+| 2023 issuance of $0.1 billion | 2027 | – | 2050 | 1.35% | – | 4.50% | 5.16% | – | 5.49% | 20 | 56 |
+| 2024 issuance of $3.3 billion | 2027 | – | 2050 | 1.35% | – | 4.50% | 5.16% | – | 5.49% | 2,618 | 3,344 |
+| Total face value | | | | | | | | | | 41,269 | 46,136 |
+| Unamortized discount and issuance costs | | | | | | | | | | (1,064) | (1,081) |
+| Hedge fair value adjustments (a) | | | | | | | | | | (4) | (11) |
+| Premium on debt exchange | | | | | | | | | | (4,720) | (4,750) |
+| Total debt | | | | | | | | | | 35,481 | 40,294 |
+| Current portion of long-term debt | | | | | | | | | | (4,391) | (9,227) |
+| Long-term debt | | | | | | | | | | $31,090 | $31,067 |
+
+Refer to Note 5 – Derivatives for further information on the interest rate swaps related to fixed-rate debt.
+
+As of September 30, 2026 and June 30, 2026, the estimated fair value of long-term debt, including the current portion, was $ 29.3 billion and $ 36.5 billion, respectively. The estimated fair values are based on Level 2 inputs.
+
+Debt in the table above is comprised of senior unsecured obligations and ranks equally with our other outstanding obligations. Interest is paid semi-annually, except for the Euro-denominated debt, which is paid annually.
+
+The following table outlines maturities of our long-term debt, including the current portion, as of September 30, 2026:
+
+| (In millions) | |
+| --- | --- |
+| Year Ending June 30, | |
+| 2027 (excluding the three months ended September 30, 2026) | $4,400 |
+| 2028 | 0 |
+| 2029 | 1,988 |
+| 2030 | 0 |
+| 2031 | 500 |
+| Thereafter | 34,381 |
+| Total | $41,269 |
+
+Effective Tax Rate
+
+Our effective tax rate was 20% and 19% for the three months ended September 30, 2026 and 2025, respectively. The increase in our effective tax rate for the current quarter compared to the prior year was primarily due to decreased tax benefits from stock-based compensation and changes in the mix of our earnings and tax expenses between the U.S. and foreign countries.
+
+Item 1
+
+Our effective tax rate was lower than the U.S. federal statutory rate for the three months ended September 30, 2026, primarily due to earnings taxed at lower rates in foreign jurisdictions resulting from producing and distributing our products and services through our foreign regional operations center in Ireland.
+
+Uncertain Tax Positions
+
+As of September 30, 2026 and June 30, 2026, unrecognized tax benefits and other income tax liabilities were $ 30.6 billion and $ 30.1 billion, respectively, and are included in long-term income taxes in our consolidated balance sheets.
+
+We remain under audit by the IRS for tax years 2014 to 2017. With respect to the audit for tax years 2004 to 2013, on September 26, 2023, we received Notices of Proposed Adjustment (“NOPAs”) from the IRS. The primary issues in the NOPAs relate to intercompany transfer pricing. In the NOPAs, the IRS is seeking an additional tax payment of $ 28.9 billion plus penalties and interest. As of September 30, 2026, we believe our allowances for income tax contingencies are adequate. We disagree with the proposed adjustments and will vigorously contest the NOPAs through the IRS’s administrative appeals office and, if necessary, judicial proceedings.
+
+We are subject to income tax in many jurisdictions outside the U.S., some of which are currently under audit by local tax authorities. The resolution of these audits is not expected to be material to our consolidated financial statements. Our operations in Ireland remain subject to examination for tax years 2021 and thereafter.
+
+NOTE 11 — UNEARNED REVENUE 
+
+Changes in unearned revenue were as follows: 
+
+| (In millions) | |
+| --- | --- |
+| Three Months Ended September 30, 2026 | |
+| Balance, beginning of period | $75,712 |
+| Deferral of revenue | 44,007 |
+| Recognition of unearned revenue | (50,156) |
+| Balance, end of period | $69,563 |
+
+Revenue allocated to remaining performance obligations, which includes unearned revenue and amounts expected to be invoiced and recognized as revenue in future periods, was $ 683 billion as of September 30, 2026. Revenue allocated to remaining performance obligations related to the commercial portion of revenue was $ 677 billion as of September 30, 2026, with a weighted average duration of approximately 2.3 years. We expect to recognize approximately 30% of both our total company remaining performance obligation revenue and commercial remaining performance obligation revenue over the next 12 months and the remainder thereafter.
+
+NOTE 12 — LEASES
+
+We have operating and finance leases for datacenters and related infrastructure, servers and network equipment, corporate offices, and research and development facilities. Our leases have remaining lease terms of less than 1 year to 20 years, some of which include options to extend the leases for up to 5 years, and some of which include options to terminate the leases within 1 year.
+
+The components of lease expense were as follows:
+
+| (In millions) | | |
+| --- | --- | --- |
+| Three Months Ended September 30, | 2026 | 2025 |
+| Operating lease cost | $1,894 | $1,656 |
+| Finance lease cost: | | |
+| Amortization of right-of-use assets | $1,702 | $1,173 |
+| Interest on lease liabilities | 769 | 546 |
+| Total finance lease cost | $2,471 | $1,719 |
+
+Supplemental cash flow information related to leases was as follows:
+
+| (In millions) | | |
+| --- | --- | --- |
+| Three Months Ended September 30, | 2026 | 2025 |
+| Cash paid for amounts included in the measurement of lease liabilities: | | |
+| Operating cash flows from operating leases | $1,547 | $1,656 |
+| Operating cash flows from finance leases | 769 | 546 |
+| Financing cash flows from finance leases | 1,000 | 639 |
+| Right-of-use assets obtained in exchange for lease obligations: | | |
+| Operating leases | 6,523 | 1,417 |
+| Finance leases | 5,192 | 9,147 |
+
+Supplemental balance sheet information related to leases was as follows:
+
+| (In millions, except lease term and discount rate) | | |
+| --- | --- | --- |
+| | September 30, 2026 | June 30, 2026 |
+| Operating Leases | | |
+| Operating lease right-of-use assets | $30,178 | $24,177 |
+| Other current liabilities | $5,758 | $5,393 |
+| Operating lease liabilities | 21,719 | 16,532 |
+| Total operating lease liabilities | $27,477 | $21,925 |
+| Finance Leases | | |
+| Property and equipment, at cost | $89,779 | $82,712 |
+| Accumulated depreciation | (17,154) | (15,431) |
+| Property and equipment, net | $72,625 | $67,281 |
+| Other current liabilities | $5,005 | $4,290 |
+| Other long-term liabilities | 65,968 | 62,304 |
+| Total finance lease liabilities | $70,973 | $66,594 |
+| Weighted Average Remaining Lease Term | | |
+| Operating leases | 8 years | 6 years |
+| Finance leases | 13 years | 13 years |
+| Weighted Average Discount Rate | | |
+| Operating leases | 4.1% | 3.7% |
+| Finance leases | 4.5% | 4.5% |
+
+The following table outlines maturities of our lease liabilities as of September 30, 2026:
+
+| (In millions) | | |
+| --- | --- | --- |
+| Year Ending June 30, | Operating Leases | Finance Leases |
+| 2027 (excluding the three months ended September 30, 2026) | $5,088 | $6,006 |
+| 2028 | 5,191 | 8,163 |
+| 2029 | 4,010 | 7,433 |
+| 2030 | 3,472 | 7,323 |
+| 2031 | 3,081 | 7,300 |
+| Thereafter | 12,170 | 59,021 |
+| Total lease payments | 33,012 | 95,246 |
+| Less imputed interest | (5,535) | (24,273) |
+| Total | $27,477 | $70,973 |
+
+As of September 30, 2026, we had additional leases, primarily for datacenters, that had not yet commenced of $ 364.6 billion, with some arrangements subject to certain contractual conditions being met. These leases will commence between fiscal year 2027 and fiscal year 2034 with lease terms of 1 year to 20 years.
+
+Irish Data Protection Commission Matter
+
+In 2018, the Irish Data Protection Commission (“IDPC”) began investigating a complaint against LinkedIn as to whether LinkedIn’s targeted advertising practices violated the recently implemented European Union General Data Protection Regulation (“GDPR”). Microsoft cooperated throughout the period of inquiry. In October 2024, the IDPC provided LinkedIn with a final decision alleging GDPR violations and assessing a fine. In November 2024, LinkedIn appealed the final decision. A preliminary hearing was held in December 2025. The court issued a ruling on the standard of review, which the IDPC has appealed.
+
+Other Contingencies
+
+We also are subject to a variety of other claims and suits that arise from time to time in the ordinary course of our business. Although management currently believes that resolving claims against us, individually or in aggregate, will not have a material adverse impact in our consolidated financial statements, these matters are subject to inherent uncertainties and management’s view of these matters may change in the future.
+
+As of September 30, 2026, we accrued aggregate legal liabilities of $ 582 million. While we intend to defend these matters vigorously, adverse outcomes that we estimate could reach approximately $ 400 million in aggregate beyond recorded amounts are reasonably possible. Were unfavorable final outcomes to occur, there exists the possibility of a material adverse impact in our consolidated financial statements for the period in which the effects become reasonably estimable.
+
+Share Repurchases
+
+On September 16, 2024, our Board of Directors approved a share repurchase program authorizing up to $ 60.0 billion in share repurchases. This share repurchase program commenced in April 2025, has no expiration date, and may be terminated at any time. As of September 30, 2026, $ 37.7 billion remained of this $ 60.0 billion share repurchase program.
+
+We repurchased the following shares of common stock under the share repurchase program:
+
+| (In millions) | Shares | Amount | Shares | Amount |
+| --- | --- | --- | --- | --- |
+| Fiscal Year | | 2027 | | 2026 |
+| First Quarter | 6 | $2,925 | 8 | $3,955 |
+
+All share repurchases were made using cash resources. All shares repurchased were under the share repurchase program approved on September 16, 2024. The above table excludes shares repurchased to settle employee tax withholding related to the vesting of stock awards of $ 1.5 billion and $ 1.7 billion for the three months ended September 30, 2026 and 2025, respectively.
+
+Dividends
+
+Our Board of Directors declared the following dividends:
+
+| Declaration Date | Record Date | Payment Date | Dividend Per Share | Amount |
+| --- | --- | --- | --- | --- |
+| Fiscal Year 2027 | | | | (In millions) |
+| September 15, 2026 | November 19, 2026 | December 10, 2026 | $0.98 | $7,279 |
+| Fiscal Year 2026 | | | | |
+| September 15, 2025 | November 20, 2025 | December 11, 2025 | $0.91 | $6,762 |
+
+The dividend declared on September 15, 2026 was included in other current liabilities as of September 30, 2026.
+
+NOTE 15 — ACCUMULATED OTHER COMPREHENSIVE INCOME (LOSS)
+
+The following table summarizes the changes in accumulated other comprehensive income (loss) by component:
+
+| (In millions) | | |
+| --- | --- | --- |
+| Three Months Ended September 30, | 2026 | 2025 |
+| Derivatives | | |
+| Balance, beginning of period | $0 | $(8) |
+| Unrealized losses, net of tax of $(3) and $(2) | (10) | (7) |
+| Reclassification adjustments for losses included in other income (expense), net | 16 | 5 |
+| Tax benefit included in provision for income taxes | (3) | (1) |
+| Amounts reclassified from accumulated other comprehensive loss | 13 | 4 |
+| Net change related to derivatives, net of tax of $0 and $(1) | 3 | (3) |
+| Balance, end of period | $3 | $(11) |
+| Investments | | |
+| Balance, beginning of period | $(836) | $(1,051) |
+| Unrealized gains (losses), net of tax of $(157) and $185 | (591) | 695 |
+| Reclassification adjustments for (gains) losses included in other income (expense), net | 41 | (10) |
+| Tax expense (benefit) included in provision for income taxes | (9) | 2 |
+| Amounts reclassified from accumulated other comprehensive loss | 32 | (8) |
+| Net change related to investments, net of tax of $(148) and $183 | (559) | 687 |
+| Balance, end of period | $(1,395) | $(364) |
+| Translation Adjustments and Other | | |
+| Balance, beginning of period | $(2,448) | $(2,288) |
+| Translation adjustments and other, net of tax of $0 and $0 | (17) | (98) |
+| Balance, end of period | $(2,465) | $(2,386) |
+| Accumulated other comprehensive loss, end of period | $(3,857) | $(2,761) |
+
+NOTE 16 — SEGMENT INFORMATION AND GEOGRAPHIC DATA
+
+In September 2026, we announced changes in our segment reporting structure. We have recast certain prior period amounts to conform to the way we internally manage and monitor our business. Refer to Note 1 – Accounting Policies for further information.
+
+In its operation of the business, management, including our CODM, who is also our Chief Executive Officer, reviews certain financial information, including segmented internal profit and loss statements. The primary profitability measure used by the CODM to review segment operating results is operating income. The CODM uses operating income to allocate resources during our annual planning process and throughout the year, as well as to assess the performance of our segments, primarily by monitoring actual results compared to prior periods and expected results. During the periods presented, we reported our financial performance based on the following two segments: Agents and Infra, and Devices and Consumer. 
+
+Our reportable segments are described below.
+
+Agents and Infra
+
+Our Agents and Infra segment brings together our applications and agents, our multi-model system, and Azure infrastructure. This segment primarily comprises:
+
+• Azure, comprising consumption-based services across non-GPU workloads, including compute, data and analytics, storage, networking, and security; and GPU workloads, including GPU infrastructure-as-a-service and Foundry.
+
+• Microsoft 365 cloud, including Microsoft 365 commercial cloud, comprising Microsoft 365 commercial subscriptions and services, GitHub cloud and other cloud-based developer services, Microsoft 365 Copilot, GitHub Copilot, and security offerings including Agent 365 and Security Copilot; and Microsoft 365 consumer cloud.
+
+• Productivity and server licensing, including Server products, comprising SQL Server, Windows Server, Visual Studio, System Center, related Client Access Licenses, and other on-premises offerings; Microsoft 365 commercial products, comprising Windows commercial on-premises and Office licensed on-premises; and Microsoft 365 consumer products, comprising Office licensed on-premises.
+
+• Industry solutions, including Industry solutions cloud, comprising LinkedIn Talent Solutions and Sales Solutions, Dynamics 365 (including a set of intelligent, cloud-based applications across ERP, CRM, Service, Power Apps, and Power Automate), and Healthcare and Life Sciences cloud; and Industry solutions products, comprising the on-premises portion of these businesses.
+
+• Frontier and support services, including Customer Success Support (formerly Enterprise Support Services), Frontier Company, Microsoft Partner Network, and Learning Experience.
+
+Devices and Consumer
+
+Our Devices and Consumer segment consists of products and services that put customers at the center of the experience with our technology. This segment primarily comprises:
+
+• Search and advertising, including Bing, Microsoft Edge, LinkedIn Marketing Solutions and Premium Subscriptions, third-party affiliates, and MSN.
+
+• XBOX, including XBOX content and services, comprising first- and third-party content (including games and in-game content), XBOX Game Pass and other subscriptions, XBOX Cloud Gaming, advertising, and other cloud services; and XBOX hardware.
+
+• Windows OEM and devices, comprising Windows Pro and non-Pro licenses sold through the OEM channel, first-party devices (including Surface and PC accessories), and related Windows offerings beyond OEM licensing.
+
+Revenue and costs are generally directly attributed to our segments. However, due to the integrated structure of our business, certain revenue recognized and costs incurred by one segment may benefit other segments. Revenue from certain contracts is allocated among the segments based on the relative value of the underlying products and services, which can include allocation based on actual prices charged, prices when sold separately, or estimated costs plus a profit margin. Cost of revenue is allocated in certain cases based on a relative revenue methodology. Operating expenses that are allocated primarily include those relating to our investments in AI infrastructure and training, as well as marketing of products and services, from which multiple segments benefit and are generally allocated based on relative gross margin.
+
+In addition, certain costs are incurred at a corporate level and allocated to our segments. These allocated costs generally include legal, including settlements and fines, information technology, human resources, finance, excise taxes, field selling, shared facilities services, customer service and support, and severance incurred as part of a corporate program. Each allocation is measured differently based on the specific facts and circumstances of the costs being allocated and is generally based on relative gross margin or relative headcount.
+
+Segment revenue, cost of revenue, operating expenses, and operating income were as follows during the periods presented:
+
+| (In millions) | | |
+| --- | --- | --- |
+| Three Months Ended September 30, | 2026 | 2025 |
+| Agents and Infra | | |
+| Revenue | $76,795 | $61,672 |
+| Cost of revenue | 23,887 | 17,701 |
+| Operating expenses | 12,350 | 11,253 |
+| Operating income | $40,558 | $32,718 |
+| Devices and Consumer | | |
+| Revenue | $15,484 | $16,001 |
+| Cost of revenue | 5,833 | 6,342 |
+| Operating expenses | 4,294 | 4,416 |
+| Operating income | $5,357 | $5,243 |
+| Total | | |
+| Revenue | $92,279 | $77,673 |
+| Cost of revenue | 29,720 | 24,043 |
+| Operating expenses | 16,644 | 15,669 |
+| Operating income | $45,915 | $37,961 |
+
+No sales to an individual country other than the United States accounted for more than 10% of revenue for the three months ended September 30, 2026 or 2025. Revenue, classified by the major geographic areas in which our customers were located, was as follows:
+
+| (In millions) | | |
+| --- | --- | --- |
+| Three Months Ended September 30, | 2026 | 2025 |
+| United States (a) | $49,459 | $40,077 |
+| Other countries | 42,820 | 37,596 |
+| Total | $92,279 | $77,673 |
+
+(a)
+
+Includes billings to OEMs and certain multinational organizations because of the nature of these businesses and the impracticability of determining the geographic source of the revenue.
+
+Revenue, classified by significant product and service offerings, was as follows:
+
+| (In millions) | | |
+| --- | --- | --- |
+| Three Months Ended September 30, | 2026 | 2025 |
+| Azure | $33,165 | $22,384 |
+| Microsoft 365 cloud | 27,778 | 23,694 |
+| Productivity and server licensing | 8,407 | 8,678 |
+| Search and advertising | 6,554 | 5,942 |
+| XBOX | 5,379 | 5,508 |
+| Industry solutions | 5,337 | 4,894 |
+| Windows OEM and devices | 3,551 | 4,551 |
+| Frontier and support services | 2,108 | 2,022 |
+| Total | $92,279 | $77,673 |
+
+Our Microsoft Cloud revenue, which includes Azure, Microsoft 365 commercial cloud, and Industry solutions cloud, was $ 63.9 billion and $ 49.1 billion for the three months ended September 30, 2026 and 2025, respectively.
+
+Assets are not allocated to segments for internal reporting presentations. A portion of amortization and depreciation is included with various other costs in an overhead allocation to each segment. It is impracticable for us to separately identify the amount of amortization and depreciation by segment that is included in the measure of segment profit or loss.
+
+REPORT OF INDEPENDENT REGIST ERED PUBLIC ACCOUNTING FIRM
+
+To the Stockholders and the Board of Directors of Microsoft Corporation
+
+Results of Review of Interim Financial Information
+
+We have reviewed the accompanying consolidated balance sheet of Microsoft Corporation and subsidiaries (the "Company") as of September 30, 2026, the related consolidated statements of income, comprehensive income, cash flows, and stockholders’ equity for the three-month periods ended September 30, 2026 and 2025, and the related notes (collectively referred to as the “interim financial information”). Based on our reviews, we are not aware of any material modifications that should be made to the accompanying interim financial information for it to be in conformity with accounting principles generally accepted in the United States of America.
+
+We have previously audited, in accordance with the standards of the Public Company Accounting Oversight Board (United States) (PCAOB), the consolidated balance sheet of the Company as of June 30, 2026, and the related consolidated statements of income, comprehensive income, cash flows, and stockholders’ equity for the year then ended (not presented herein); and in our report dated July 29, 2026, we expressed an unqualified opinion on those consolidated financial statements. In our opinion, the information set forth in the accompanying consolidated balance sheet as of June 30, 2026, is fairly stated, in all material respects, in relation to the consolidated balance sheet from which it has been derived.
+
+Basis for Review Results
+
+This interim financial information is the responsibility of the Company's management. We are a public accounting firm registered with the PCAOB and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB.
+
+We conducted our reviews in accordance with standards of the PCAOB. A review of interim financial information consists principally of applying analytical procedures and making inquiries of persons responsible for financial and accounting matters. It is substantially less in scope than an audit conducted in accordance with the standards of the PCAOB, the objective of which is the expression of an opinion regarding the financial statements taken as a whole. Accordingly, we do not express such an opinion.
+
+/ S/ D ELOITTE & T OUCHE LLP
+
+Seattle, Washington
+
+October 28, 2026
+
+Note About Forward-Looking Statements
+
+This report includes estimates, projections, statements relating to our business plans, objectives, and expected operating results that are “forward-looking statements” within the meaning of the Private Securities Litigation Reform Act of 1995, Section 27A of the Securities Act of 1933, and Section 21E of the Securities Exchange Act of 1934. Forward-looking statements may appear throughout this report, including the following sections: “Management’s Discussion and Analysis of Financial Condition and Results of Operations” and “Risk Factors” (Part II, Item 1A of this Form 10-Q). These forward-looking statements generally are identified by the words “believe,” “project,” “expect,” “anticipate,” “estimate,” “intend,” “strategy,” “future,” “opportunity,” “plan,” “may,” “should,” “will,” “would,” “could,” “will be,” “will continue,” “will likely result,” and similar expressions. Forward-looking statements are based on current expectations and assumptions that are subject to risks and uncertainties that may cause actual results to differ materially. We describe risks and uncertainties that could cause actual results and events to differ materially in “Management’s Discussion and Analysis of Financial Condition and Results of Operations,” “Quantitative and Qualitative Disclosures About Market Risk” (Part I, Item 3 of this Form 10-Q), and “Risk Factors”. We undertake no obligation to update or revise publicly any forward-looking statements, whether because of new information, future events, or otherwise.
+
+The following Management’s Discussion and Analysis of Financial Condition and Results of Operations (“MD&A”) is intended to help the reader understand the results of operations and financial condition of Microsoft Corporation. MD&A is provided as a supplement to, and should be read in conjunction with, our Annual Report on Form 10-K for the year ended June 30, 2026, and our consolidated financial statements and the accompanying Notes to Financial Statements (Part I, Item 1 of this Form 10-Q).
+
+OVERVIEW
+
+Microsoft is a technology company committed to making digital technology and artificial intelligence (“AI”) available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more. We create platforms and applications, powered by AI, that deliver innovative solutions that meet the evolving needs of our customers.
+
+We generate revenue by offering a wide range of cloud-based solutions, content, and other services to people and businesses; licensing and supporting an array of software products; delivering relevant online advertising to a global audience; and designing and selling devices. Our most significant expenses are related to compensating employees; supporting and investing in our cloud-based services, including datacenter operations; designing, manufacturing, marketing, and selling our other products and services; and income taxes.
+
+Highlights from the first quarter of fiscal year 2027 compared with the first quarter of fiscal year 2026 included:
+
+• Commercial remaining performance obligation increased 73% to $677 billion.
+
+• Microsoft Cloud revenue increased 30% to $63.9 billion.
+
+• Azure revenue increased 48%.
+
+• Microsoft 365 commercial cloud revenue increased 17%.
+
+• Microsoft 365 consumer cloud revenue increased 17%. 
+
+• Industry solutions cloud revenue increased 10%.
+
+• Search and advertising revenue excluding traffic acquisition costs increased 12%.
+
+• XBOX content and services revenue decreased 2%.
+
+• Windows OEM and devices revenue decreased 22%.
+
+Industry Trends and Opportunities
+
+Our industry is dynamic and highly competitive, with frequent changes in both technologies and business models. Each industry shift is an opportunity to conceive new products, new technologies, or new ideas that can further transform the industry and our business. At Microsoft, we push the boundaries of what is possible through a broad range of research and development activities that seek to identify and address the changing demands of customers and users, industry trends, and competitive forces.
+
+We have a long-term strategic partnership with OpenAI which was originally established in 2019. We continue to build on our shared vision to advance AI responsibly and make its benefits broadly accessible. Microsoft is a major investor in OpenAI and will continue to receive revenue-sharing payments. We hold rights to OpenAI’s intellectual property, including models and infrastructure, for integration into our products. 
+
+Economic Conditions, Challenges, and Risks
+
+The markets for software, devices, and cloud-based services are dynamic and highly competitive. Our competitors are developing new software and devices, while also deploying competing cloud-based services for consumers and businesses. The devices and form factors customers prefer evolve rapidly, influencing how users access services in the cloud and, in some cases, the user’s choice of which suite of cloud-based services to use. Aggregate demand for our software, services, and devices is also correlated to global macroeconomic and geopolitical factors, which remain dynamic. We must continue to evolve and adapt over an extended time in pace with this changing environment.
+
+The investments we are making in cloud and datacenter infrastructure and devices will continue to increase our operating costs and may decrease our operating margins. We continue to identify and evaluate opportunities to expand our datacenter locations and increase our server capacity to meet the evolving needs of our customers, particularly given the growing demand for AI services. Our datacenters depend on the availability of permitted and buildable land, predictable energy, networking supplies, and servers, including graphics processing units and other components. Our devices are primarily manufactured by third-party contract manufacturers. For the majority of our products, we have the ability to use other manufacturers if a current vendor becomes unavailable or unable to meet our requirements. However, some of our products contain certain components for which there are very few qualified suppliers. Extended or unforeseen disruptions, or limited availability of components from these suppliers could impact our ability to operate our datacenters and manufacture devices on time to meet consumer demand.
+
+Our success is highly dependent on our ability to attract and retain qualified employees. We hire a mix of university and industry talent worldwide. We compete for talented individuals globally by offering an exceptional working environment, broad customer reach, scale in resources, the ability to grow one’s career across many different products and businesses, and competitive compensation and benefits.
+
+Our international operations provide a significant portion of our total revenue and expenses. Many of these revenue and expenses are denominated in currencies other than the U.S. dollar. As a result, changes in foreign exchange rates may significantly affect revenue and expenses. Fluctuations in the U.S. dollar relative to certain foreign currencies did not have a material impact on reported revenue and expenses from our international operations in the first quarter of fiscal year 2027.
+
+Further, global, regional, and local economic developments and changes in global trade policies such as restrictions on international trade, including tariffs and other controls on imports or exports, could result in increased supply chain challenges, cost volatility, and consumer and economic uncertainty which may adversely affect our results of operations.
+
+Refer to Risk Factors (Part II, Item 1A of this Form 10-Q) for a discussion of these factors and other risks.
+
+Seasonality
+
+Our revenue fluctuates quarterly and is generally higher in the fourth quarter of our fiscal year. Fourth quarter revenue is driven by a higher volume of multi-year contracts executed during the period.
+
+Reportable Segments
+
+We report our financial performance based on the following two segments: Agents and Infra, and Devices and Consumer. The segment amounts included in MD&A are presented on a basis consistent with our internal management reporting. 
+
+In September 2026, we announced changes in our segment reporting structure. These changes align our segments with how we currently manage our business, creating the Agents and Infra segment that brings together our applications and agents, our multi-model system, and Azure infrastructure, and the Devices and Consumer segment that comprises our key consumer offerings. Beginning in fiscal year 2027, the information that our chief operating decision maker is regularly provided and reviews for purposes of allocating resources and assessing performance reflects these segment changes. Prior period segment information has been recast to conform to the way we internally manage and monitor our business during fiscal year 2027.
+
+Additional information on our reportable segments is contained in Note 16 – Segment Information and Geographic Data of the Notes to Financial Statements (Part I, Item 1 of this Form 10-Q).
+
+Metrics
+
+We use metrics in assessing the performance of our business and to make informed decisions regarding the allocation of resources. We disclose metrics to enable investors to evaluate progress against our ambitions, provide transparency into performance trends, and reflect the continued evolution of our products and services. Financial metrics are calculated based on financial results prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”), and growth comparisons relate to the corresponding period of last fiscal year.
+
+In the first quarter of fiscal year 2027, we made updates to our metrics in connection with the segment changes described above. These changes align our metrics with how we manage and monitor certain businesses. The changes include updating the Azure, Microsoft 365 commercial cloud, and the Search and advertising revenue growth metrics for the movement of certain components, as well as the creation of the Industry solutions cloud revenue growth metric, which combines revenue from Dynamics 365 together with revenue from LinkedIn Talent Solutions, LinkedIn Sales Solutions, and Healthcare and Life Sciences cloud. Other changes include updating the Microsoft 365 commercial seat growth metric to include paid GitHub seats. 
+
+Agents and Infra
+
+Metrics related to our Agents and Infra segment assess the performance of our core businesses within this segment. The metrics primarily reflect growth across our commercial and cloud services.
+
+| Commercial remaining performance obligation | Commercial portion of revenue (comprising Azure, Microsoft 365 commercial cloud, Server products, Microsoft 365 commercial products, Industry solutions, and Frontier and support services) allocated to remaining performance obligations, which includes unearned revenue and amounts that will be invoiced and recognized as revenue in future periods |
+| --- | --- |
+| Microsoft Cloud revenue and revenue growth | Revenue from Azure, Microsoft 365 commercial cloud, and Industry solutions cloud |
+| Microsoft Cloud gross margin percentage | Gross margin percentage for our Microsoft Cloud business |
+| Azure revenue growth | Revenue from Azure, comprising consumption-based services across non-GPU workloads, including compute, data and analytics, storage, networking, and security; and GPU workloads, including GPU infrastructure-as-a-service and Foundry |
+| Microsoft 365 commercial cloud revenue growth | Revenue from Microsoft 365 commercial subscriptions and services, GitHub cloud and other cloud-based developer services, Microsoft 365 Copilot, GitHub Copilot, and security offerings including Agent 365 and Security Copilot |
+| Microsoft 365 commercial seat growth | The number of Microsoft 365 commercial seats and GitHub cloud seats at end of period where seats are paid users covered by a Microsoft 365 commercial subscription or GitHub subscription |
+| Microsoft 365 consumer cloud revenue growth | Revenue from Microsoft 365 consumer subscriptions and other consumer services |
+| Industry solutions cloud revenue growth | Revenue from LinkedIn Talent Solutions and Sales Solutions, Dynamics 365 (including a set of intelligent, cloud-based applications across ERP, CRM, Service, Power Apps, and Power Automate), and Healthcare and Life Sciences cloud |
+
+Devices and Consumer
+
+Metrics related to our Devices and Consumer segment assess the performance of our key consumer businesses.
+
+| Search and advertising revenue (ex TAC) growth | Revenue from search advertising excluding traffic acquisition costs (“TAC”) paid to Bing Ads network publishers and content partners, as well as revenue from LinkedIn Marketing Solutions (ex TAC) and Premium Subscriptions |
+| --- | --- |
+| XBOX content and services revenue growth | Revenue from XBOX content and services, comprising first- and third-party content (including games and in-game content), XBOX Game Pass and other subscriptions, XBOX Cloud Gaming, advertising, and other cloud services |
+| Windows OEM and devices revenue growth | Revenue from sales of Windows Pro and non-Pro licenses sold through the OEM channel, first-party devices (including Surface and PC accessories), and related Windows offerings beyond OEM licensing |
+
+SUMMARY RESULTS OF OPERATIONS
+
+| (In millions, except percentages and per share amounts) | Three Months Ended September 30, | | Percentage Change |
+| --- | --- | --- | --- |
+| | 2026 | 2025 | |
+| Revenue | $92,279 | $77,673 | 19% |
+| Gross margin | 62,559 | 53,630 | 17% |
+| Operating income | 45,915 | 37,961 | 21% |
+| Net income | 36,629 | 27,747 | 32% |
+| Diluted earnings per share | 4.92 | 3.72 | 32% |
+| Adjusted net income (non-GAAP) | 36,422 | 30,833 | 18% |
+| Adjusted diluted earnings per share (non-GAAP) | 4.89 | 4.13 | 18% |
+
+Adjusted net income and adjusted diluted earnings per share (“EPS”) are non-GAAP financial measures. These non-GAAP financial measures exclude net gains and losses from investments in OpenAI. Refer to the Non-GAAP Financial Measures section below for a reconciliation of our financial results reported in accordance with GAAP to non-GAAP financial results.
+
+Three Months Ended September 30, 2026 Compared with Three Months Ended September 30, 2025
+
+Revenue increased $14.6 billion or 19% driven by growth in Agents and Infra. Agents and Infra revenue increased driven by Azure. Devices and Consumer revenue decreased driven by Windows OEM and devices, offset in part by growth in Search and advertising.
+
+Cost of revenue increased $5.7 billion or 24% driven by growth in Agents and Infra.
+
+Gross margin increased $8.9 billion or 17%.
+
+• Microsoft Cloud gross margin percentage decreased to 66% driven by sales mix shift to Azure, offset in part by product-level margin improvements, primarily in Azure.
+
+Operating expenses increased $975 million or 6% driven by continued investments in research and development compute capacity and talent. Total company headcount decreased 2%.
+
+Operating income increased $8.0 billion or 21% driven by growth in Agents and Infra. Operating income percentage increased slightly driven by strong revenue growth, platform efficiency gains, and focused investments across our portfolio, offset in part by sales mix shift to Azure.
+
+Current year net income and diluted EPS were positively impacted by net gains from investments in OpenAI, which resulted in an increase in net income and diluted EPS of $207 million and $0.03, respectively. Prior year net income and diluted EPS were negatively impacted by net losses from investments in OpenAI, which resulted in a decrease in net income and diluted EPS of $3.1 billion and $0.41, respectively.
+
+SEGMENT RESULTS OF OPERATIONS
+
+| (In millions, except percentages) | Three Months Ended September 30, | | Percentage Change |
+| --- | --- | --- | --- |
+| | 2026 | 2025 | |
+| Agents and Infra | | | |
+| Revenue | $76,795 | $61,672 | 25% |
+| Cost of revenue | 23,887 | 17,701 | 35% |
+| Operating expenses | 12,350 | 11,253 | 10% |
+| Operating income | $40,558 | $32,718 | 24% |
+| Devices and Consumer | | | |
+| Revenue | $15,484 | $16,001 | (3%) |
+| Cost of revenue | 5,833 | 6,342 | (8%) |
+| Operating expenses | 4,294 | 4,416 | (3%) |
+| Operating income | $5,357 | $5,243 | 2% |
+| Total | | | |
+| Revenue | $92,279 | $77,673 | 19% |
+| Cost of revenue | 29,720 | 24,043 | 24% |
+| Operating expenses | 16,644 | 15,669 | 6% |
+| Operating income | $45,915 | $37,961 | 21% |
+
+Reportable Segments
+
+Three Months Ended September 30, 2026 Compared with Three Months Ended September 30, 2025
+
+Agents and Infra
+
+Revenue increased $15.1 billion or 25%.
+
+• Azure revenue increased $10.8 billion or 48% driven by demand for services across the platform with continued growth across all workloads.
+
+• Microsoft 365 cloud revenue increased $4.1 billion or 17% driven by Microsoft 365 commercial cloud. Microsoft 365 commercial cloud revenue increased 17% driven by higher revenue per user, reflecting continued upsell to premium seat offerings, including Microsoft 365 Copilot, E5, and E7, as well as increased consumption of usage-based services, primarily in GitHub Copilot. Microsoft 365 commercial seats grew 5% driven by installed base expansion across all customer segments, primarily small and medium business and frontline worker offerings. Microsoft 365 consumer cloud revenue increased 17% driven by growth in revenue per user and Microsoft 365 consumer subscriber growth of 7%. 
+
+• Productivity and server licensing revenue decreased $271 million or 3% driven by a decrease in transactional purchasing as we lap the benefit from product launches in the prior year, offset in part by a greater mix of contracts that carry higher in-period revenue recognition.
+
+• Industry solutions revenue increased $443 million or 9% driven by growth in Industry solutions cloud. Industry solutions cloud revenue increased 10% with growth in Dynamics 365 and LinkedIn Talent Solutions.
+
+• Frontier and support services revenue increased $86 million or 4% driven by growth in Customer Success Support (formerly Enterprise Support Services).
+
+Operating income increased $7.8 billion or 24%. Operating income percentage decreased slightly as strong revenue growth, platform efficiency gains, and focused investments across our portfolio were more than offset by sales mix shift to Azure.
+
+• Cost of revenue increased $6.2 billion or 35% driven by investments in datacenter infrastructure to support growing customer demand across Azure and Microsoft 365 cloud.
+
+• Gross margin increased $8.9 billion or 20%.
+
+• Operating expenses increased $1.1 billion or 10% driven by continued investments in research and development compute capacity and talent.
+
+Devices and Consumer
+
+Revenue decreased $517 million or 3%.
+
+• Search and advertising revenue increased $612 million or 10%. Search and advertising revenue excluding traffic acquisition costs increased 12% driven by higher rate and volume across LinkedIn, Edge, and Bing.
+
+• XBOX revenue decreased $129 million or 2% driven by declines in XBOX content and services and XBOX hardware. XBOX content and services revenue decreased 2% driven by declines in third-party content and XBOX Game Pass, offset in part by growth in first-party content. XBOX hardware revenue declined 14% driven by lower volume of consoles sold.
+
+• Windows OEM and devices revenue decreased $1.0 billion or 22% driven by the benefit from Windows 10 end of support demand in the prior-year, inventory drawdowns by OEM and channel partners, as well as weaker PC market demand.
+
+Operating income increased $114 million or 2%. Operating income percentage increased driven by lower amortization of intangible assets from the Activision Blizzard acquisition, offset in part by the impact from a lower mix of Windows OEM revenue.
+
+• Cost of revenue decreased $509 million or 8% driven by lower amortization of intangible assets from the Activision Blizzard acquisition.
+
+• Gross margin was relatively unchanged.
+
+• Operating expenses decreased $122 million or 3% driven by XBOX, offset in part by continued investments in research and development compute capacity and talent.
+
+Research and Development
+
+| (In millions, except percentages) | Three Months Ended September 30, | | Percentage Change |
+| --- | --- | --- | --- |
+| | 2026 | 2025 | |
+| Research and development | $9,047 | $8,146 | 11% |
+| As a percent of revenue | 10% | 10% | 0ppt |
+
+Research and development expenses include payroll, stock-based compensation expense, employee benefits, and other headcount-related expenses associated with product development. Research and development expenses also include technology development costs, including AI training and other infrastructure costs, third-party development and programming costs, and the depreciation and amortization of assets used to conduct research and development.
+
+Three Months Ended September 30, 2026 Compared with Three Months Ended September 30, 2025
+
+Research and development expenses increased $901 million or 11% driven by continued investments in compute capacity and talent.
+
+Sales and Marketing
+
+| (In millions, except percentages) | Three Months Ended September 30, | | Percentage Change |
+| --- | --- | --- | --- |
+| | 2026 | 2025 | |
+| Sales and marketing | $5,716 | $5,717 | 0% |
+| As a percent of revenue | 6% | 7% | (1)ppt |
+
+Sales and marketing expenses include payroll, stock-based compensation expense, employee benefits, and other headcount-related expenses associated with sales and marketing personnel, and the costs of advertising, promotions, trade shows, seminars, and other programs.
+
+Three Months Ended September 30, 2026 Compared with Three Months Ended September 30, 2025
+
+Sales and marketing expenses were relatively unchanged.
+
+General and Administrative
+
+| (In millions, except percentages) | Three Months Ended September 30, | | Percentage Change |
+| --- | --- | --- | --- |
+| | 2026 | 2025 | |
+| General and administrative | $1,881 | $1,806 | 4% |
+| As a percent of revenue | 2% | 2% | 0ppt |
+
+General and administrative expenses include payroll, employee benefits, stock-based compensation expense, and other headcount-related expenses associated with finance, legal, facilities, certain human resources and other administrative personnel, certain taxes, and legal and other administrative fees.
+
+Three Months Ended September 30, 2026 Compared with Three Months Ended September 30, 2025
+
+General and administrative expenses increased $75 million or 4%.
+
+OTHER INCOME (EXPENSE), NET
+
+The components of other income (expense), net were as follows:
+
+| (In millions) | | |
+| --- | --- | --- |
+| Three Months Ended September 30, | 2026 | 2025 |
+| Interest and dividends income | $744 | $976 |
+| Interest expense | (870) | (698) |
+| Net recognized losses on investments | (46) | (572) |
+| Net gains (losses) on derivatives | (42) | 1,579 |
+| Net losses on foreign currency remeasurements | (30) | (22) |
+| Other, net | 282 | (4,923) |
+| Total | $38 | $(3,660) |
+
+We use derivative instruments to manage risks related to foreign currencies, interest rates, equity prices, and credit; to enhance investment returns; and to facilitate portfolio diversification. Gains and losses from changes in fair values of derivatives that are not designated as hedging instruments are primarily recognized in other income (expense), net.
+
+Other income (expense), net included $272 million of net gains and $4.1 billion of net losses for the three months ended September 30, 2026 and 2025, respectively, from investments in OpenAI.
+
+Three Months Ended September 30, 2026 Compared with Three Months Ended September 30, 2025
+
+Interest and dividends income decreased primarily due to lower portfolio balances. Interest expense increased primarily due to higher finance lease interest expense, offset in part by maturities of long-term debt. Net recognized losses on investments decreased primarily due to gains on equity securities in the current period as compared to losses in the prior period. Net losses on derivatives increased primarily due to lower gains on equity derivatives in the current period as compared to the prior period. Other, net primarily reflects net recognized gains (losses) on equity method investments, including OpenAI.
+
+Effective Tax Rate
+
+Our effective tax rate was 20% and 19% for the three months ended September 30, 2026 and 2025, respectively. The increase in our effective tax rate for the current quarter compared to the prior year was primarily due to decreased tax benefits from stock-based compensation and changes in the mix of our earnings and tax expenses between the U.S. and foreign countries.
+
+Our effective tax rate was lower than the U.S. federal statutory rate for the three months ended September 30, 2026, primarily due to earnings taxed at lower rates in foreign jurisdictions resulting from producing and distributing our products and services through our foreign regional operations center in Ireland.
+
+Uncertain Tax Positions
+
+We remain under audit by the IRS for tax years 2014 to 2017. With respect to the audit for tax years 2004 to 2013, on September 26, 2023, we received Notices of Proposed Adjustment (“NOPAs”) from the IRS. The primary issues in the NOPAs relate to intercompany transfer pricing. In the NOPAs, the IRS is seeking an additional tax payment of $28.9 billion plus penalties and interest. As of September 30, 2026, we believe our allowances for income tax contingencies are adequate. We disagree with the proposed adjustments and will vigorously contest the NOPAs through the IRS’s administrative appeals office and, if necessary, judicial proceedings.
+
+We are subject to income tax in many jurisdictions outside the U.S., some of which are currently under audit by local tax authorities. The resolution of these audits is not expected to be material to our consolidated financial statements. Our operations in Ireland remain subject to examination for tax years 2021 and thereafter.
+
+NON-GAAP FINANCIAL MEASURES
+
+Adjusted other income (expense), net, adjusted net income, and adjusted diluted EPS are non-GAAP financial measures which exclude net (gains) losses from investments in OpenAI. We believe these non-GAAP measures aid investors by providing additional insight into our financial performance and help clarify trends affecting our business. For comparability of reporting, management considers non-GAAP measures in conjunction with GAAP financial results in evaluating business performance. These non-GAAP financial measures presented should not be considered a substitute for, or superior to, the measures of financial performance prepared in accordance with GAAP.
+
+The following table reconciles our financial results reported in accordance with GAAP to non-GAAP financial results:
+
+| (In millions, except percentages and per share amounts) | Three Months Ended September 30, | | Percentage Change |
+| --- | --- | --- | --- |
+| | 2026 | 2025 | |
+| Other income (expense), net | $38 | $(3,660) | 101% |
+| Net (gains) losses from investments in OpenAI | (272) | 4,061 | (107)% |
+| Adjusted other income (expense), net (non-GAAP) | $(234) | $401 | (158)% |
+| Net income | $36,629 | $27,747 | 32% |
+| Net (gains) losses from investments in OpenAI, net of tax of $65 and $(975) | (207) | 3,086 | (107)% |
+| Adjusted net income (non-GAAP) | $36,422 | $30,833 | 18% |
+| Diluted earnings per share | $4.92 | $3.72 | 32% |
+| Net (gains) losses from investments in OpenAI | (0.03) | 0.41 | (107)% |
+| Adjusted diluted earnings per share (non-GAAP) | $4.89 | $4.13 | 18% |
+
+LIQUIDITY AND CAPITAL RESOURCES
+
+We expect existing cash, cash equivalents, short-term investments, cash flows from operations, and access to capital markets to continue to be sufficient to fund our operating activities and cash commitments for investing and financing activities, such as dividends, share repurchases, debt maturities, and material capital expenditures, for at least the next 12 months and thereafter for the foreseeable future.
+
+Cash, Cash Equivalents, and Investments
+
+Cash, cash equivalents, and short-term investments totaled $64.5 billion and $76.8 billion as of September 30, 2026 and June 30, 2026, respectively. Equity and other investments were $37.8 billion and $36.3 billion as of September 30, 2026 and June 30, 2026, respectively. Our short-term investments are primarily intended to facilitate liquidity and capital preservation. They consist predominantly of highly liquid investment-grade fixed-income securities, diversified among industries and individual issuers. The investments are predominantly U.S. dollar-denominated securities, but also include foreign currency-denominated securities to diversify risk. Our fixed-income investments are exposed to interest rate risk and credit risk. The credit risk and average maturity of our fixed-income portfolio are managed to achieve economic returns that correlate to certain fixed-income indices. The settlement risk related to these investments is insignificant given that the short-term investments held are primarily highly liquid investment-grade fixed-income securities.
+
+Valuation
+
+In general, and where applicable, we use quoted prices in active markets for identical assets or liabilities to determine the fair value of our financial instruments. This pricing methodology applies to our Level 1 investments, such as U.S. government securities, common and preferred stock, and mutual funds. If quoted prices in active markets for identical assets or liabilities are not available to determine fair value, then we use quoted prices for similar assets and liabilities or inputs other than the quoted prices that are observable either directly or indirectly. This pricing methodology applies to our Level 2 investments, such as commercial paper, certificates of deposit, U.S. agency securities, foreign government bonds, mortgage- and asset-backed securities, corporate notes and bonds, and municipal securities. Level 3 investments are valued using internally-developed models with unobservable inputs. Assets and liabilities measured at fair value on a recurring basis using unobservable inputs are an immaterial portion of our portfolio.

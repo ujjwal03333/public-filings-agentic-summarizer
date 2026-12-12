@@ -1,0 +1,1019 @@
+nvda-20261025
+
+SECURITIES AND EXCHANGE COMMISSION
+
+Washington, D.C. 20549
+
+FORM 10-Q
+
+☒ QUARTERLY REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934
+
+For the quarterly period ended October 25, 2026
+
+OR
+
+☐ TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934
+
+Commission File Number: 0-23985 
+
+NVIDIA CORP ORATION
+
+(Exact name of registrant as specified in its charter) 
+
+| Delaware | 94-3177549 |
+| --- | --- |
+| (State or other jurisdiction of | (I.R.S. Employer |
+| incorporation or organization) | Identification No.) |
+| 2788 San Tomas Expressway, Santa Clara, California | 95051 |
+| (Address of principal executive offices) | (Zip Code) |
+
+(408) 486-2000 
+
+(Registrant’s telephone number, including area code)
+
+N/A
+
+(Former name, former address and former fiscal year, if changed since last report)
+
+Securities registered pursuant to Section 12(b) of the Act:
+
+| Title of each class | Trading Symbol(s) | Name of each exchange on which registered |
+| --- | --- | --- |
+| Common Stock, $0.001 par value per share | NVDA | The Nasdaq Global Select Market |
+
+Indicate by check mark whether the registrant (1) has filed all reports required to be filed by Section 13 or 15(d) of the Securities Exchange Act of 1934 during the preceding 12 months (or for such shorter period that the registrant was required to file such reports), and (2) has been subject to such filing requirements for the past 90 days. Yes ☒ No ☐
+
+Indicate by check mark whether the registrant has submitted electronically every Interactive Data File required to be submitted pursuant to Rule 405 of Regulation S-T (§232.405 of this chapter) during the preceding 12 months (or for such shorter period that the registrant was required to submit such files). Yes ☒ No ☐
+
+Indicate by check mark whether the registrant is a large accelerated filer, an accelerated filer, a non-accelerated filer, a smaller reporting company, or an emerging growth company. See the definitions of “large accelerated filer,” “accelerated filer,” “smaller reporting company,” and “emerging growth company” in Rule 12b-2 of the Exchange Act.
+
+Large accelerated filer ☒ Accelerated filer ☐ Non-accelerated filer ☐ Smaller reporting company ☐ Emerging growth company ☐
+
+If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐
+
+Indicate by check mark whether the registrant is a shell company (as defined in Rule 12b-2 of the Exchange Act). Yes ☐ No ☒
+
+The number of shares of common stock, $0.001 par value, outstanding as of December 7, 2026, was 24.0 billion.
+
+NVIDIA Corporation
+
+Form 10-Q
+
+For the Quarter Ended October 25, 2026
+
+Table of Contents
+
+| | | Page |
+| --- | --- | --- |
+| | Part I. Financial Information | |
+| Item 1. | Financial Statements (Unaudited) | |
+| | a) Condensed Consolidated Statements of Income for the three and nine months ended October 25, 2026, and October 26, 2025 | 3 |
+| | b) Condensed Consolidated Statements of Comprehensive Income for the three and nine months ended October 25, 2026, and October 26, 2025 | 4 |
+| | c) Condensed Consolidated Balance Sheets as of October 25, 2026, and January 25, 2026 | 5 |
+| | d) Condensed Consolidated Statements of Shareholders’ Equity for the three and nine months ended October 25, 2026, and October 26, 2025 | 6 |
+| | e) Condensed Consolidated Statements of Cash Flows for the nine months ended October 25, 2026, and October 26, 2025 | 8 |
+| | f) Notes to Condensed Consolidated Financial Statements | 9 |
+| Item 2. | Management’s Discussion and Analysis of Financial Condition and Results of Operations | 28 |
+| Item 3. | Quantitative and Qualitative Disclosures About Market Risk | 38 |
+| Item 4. | Controls and Procedures | 38 |
+| | Part II. Other Information | |
+| Item 1. | Legal Proceedings | 40 |
+| Item 1A. | Risk Factors | 40 |
+| Item 2. | Unregistered Sales of Equity Securities and Use of Proceeds | 54 |
+| Item 5. | Other Information | 55 |
+| Item 6. | Exhibits | 56 |
+| Signature | | 57 |
+
+Where You Can Find More Information
+
+Investors and others should note that we announce material financial information to our investors using our investor relations website, press releases, SEC filings and public conference calls and webcasts. We also use the following social media channels as a means of disclosing information about the company, our products, our planned financial and other announcements and attendance at upcoming investor and industry conferences, and other matters, and for complying with our disclosure obligations under Regulation FD:
+
+NVIDIA LinkedIn (linkedin.com/company/nvidia)
+
+NVIDIA Facebook (facebook.com/nvidia)
+
+NVIDIA Instagram (instagram.com/nvidia)
+
+NVIDIA X (x.com/nvidia)
+
+NVIDIA Investor Relations (investor.nvidia.com)
+
+NVIDIA YouTube (youtube.com/nvidia)
+
+Jensen Huang X (x.com/JensenHuang)
+
+NVIDIA Newsroom X (x.com/nvidianewsroom)
+
+NVIDIA News (nvidianews.nvidia.com)
+
+The information we post through these social media channels may be deemed material. Accordingly, investors should monitor these channels, in addition to following our press releases, SEC filings and public conference calls and webcasts. This list may be updated from time to time. The information we post through these channels is not a part of this Quarterly Report on Form 10-Q.
+
+Condensed Consolidated Statements of Income
+
+(In millions, except per share data)
+
+(Unaudited)
+
+| | Three Months Ended | | Nine Months Ended | |
+| --- | --- | --- | --- | --- |
+| | Oct 25, 2026 | Oct 26, 2025 | Oct 25, 2026 | Oct 26, 2025 |
+| Revenue | $115,844 | $57,006 | $293,681 | $147,811 |
+| Cost of revenue | 29,168 | 15,157 | 73,705 | 45,441 |
+| Gross profit | 86,676 | 41,849 | 219,976 | 102,370 |
+| Operating expenses | | | | |
+| Research and development | 7,454 | 4,705 | 20,829 | 12,985 |
+| Sales, general and administrative | 1,702 | 1,134 | 4,356 | 3,297 |
+| Total operating expenses | 9,156 | 5,839 | 25,185 | 16,282 |
+| Operating income | 77,520 | 36,010 | 194,791 | 86,088 |
+| Other income, net | 1,497 | 1,926 | 25,636 | 4,964 |
+| Income before income tax | 79,017 | 37,936 | 220,427 | 91,052 |
+| Income tax expense | 13,730 | 6,026 | 37,130 | 13,945 |
+| Net income | $65,287 | $31,910 | $183,297 | $77,107 |
+| Net income per share: | | | | |
+| Basic | $2.71 | $1.31 | $7.58 | $3.16 |
+| Diluted | $2.70 | $1.30 | $7.55 | $3.14 |
+| Weighted average shares used in per share computation: | | | | |
+| Basic | 24,106 | 24,327 | 24,194 | 24,378 |
+| Diluted | 24,186 | 24,483 | 24,287 | 24,542 |
+
+(Unaudited)
+
+| | Three Months Ended | | Nine Months Ended | |
+| --- | --- | --- | --- | --- |
+| | Oct 25, 2026 | Oct 26, 2025 | Oct 25, 2026 | Oct 26, 2025 |
+| Net income | $65,287 | $31,910 | $183,297 | $77,107 |
+| Other comprehensive income (loss), net of tax | | | | |
+| Available-for-sale securities: | | | | |
+| Net change in unrealized gain (loss) | (18) | 184 | (199) | 270 |
+| Cash flow hedges: | | | | |
+| Net change in unrealized gain (loss) | (16) | (15) | (38) | 41 |
+| Other comprehensive income (loss), net of tax | (34) | 169 | (237) | 311 |
+| Total comprehensive income | $65,253 | $32,079 | $183,060 | $77,418 |
+
+(Unaudited)
+
+| | Oct 25, 2026 | Jan 25, 2026 |
+| --- | --- | --- |
+| Assets | | |
+| Current assets: | | |
+| Cash and cash equivalents | $29,089 | $10,605 |
+| Marketable debt securities | 24,423 | 39,065 |
+| Marketable equity securities | 44,219 | 12,886 |
+| Accounts receivable, net | 81,033 | 38,466 |
+| Inventories | 39,724 | 21,403 |
+| Prepaid expenses and other current assets | 3,506 | 3,180 |
+| Total current assets | 221,994 | 125,605 |
+| Property and equipment, net | 19,227 | 10,383 |
+| Operating lease assets | 6,383 | 2,867 |
+| Goodwill | 26,451 | 20,832 |
+| Intangible assets, net | 4,056 | 3,306 |
+| Deferred income tax assets | 11,383 | 13,258 |
+| Non-marketable securities | 65,528 | 22,251 |
+| Other assets | 17,166 | 8,301 |
+| Total assets | $372,188 | $206,803 |
+| Liabilities and Shareholders’ Equity | | |
+| Current liabilities: | | |
+| Accounts payable | $21,074 | $9,812 |
+| Accrued and other current liabilities | 33,287 | 21,352 |
+| Short-term debt | — | 999 |
+| Total current liabilities | 54,361 | 32,163 |
+| Long-term debt | 32,371 | 7,469 |
+| Long-term operating lease liabilities | 5,777 | 2,572 |
+| Other long-term liabilities | 13,013 | 7,306 |
+| Total liabilities | 105,522 | 49,510 |
+| Commitments and contingencies | | |
+| Shareholders’ equity: | | |
+| Preferred stock | — | — |
+| Common stock | 24 | 24 |
+| Additional paid-in capital | 10,307 | 10,118 |
+| Accumulated other comprehensive income (loss) | (59) | 178 |
+| Retained earnings | 256,394 | 146,973 |
+| Total shareholders’ equity | 266,666 | 157,293 |
+| Total liabilities and shareholders’ equity | $372,188 | $206,803 |
+
+(Unaudited)
+
+| | Common Stock Outstanding | | Additional Paid-in Capital | Accumulated Other Comprehensive Income (Loss) | Retained Earnings | Total Shareholders’ Equity |
+| --- | --- | --- | --- | --- | --- | --- |
+| | Shares | Amount | | | | |
+| (In millions, except per share data) | | | | | | |
+| Balances as of Jul 26, 2026 | 24,147 | $24 | $9,828 | $(25) | $219,157 | $228,984 |
+| Net income | — | — | — | — | 65,287 | 65,287 |
+| Other comprehensive loss | — | — | — | (34) | — | (34) |
+| Issuance of common stock | 24 | — | 280 | — | — | 280 |
+| Tax withholding related to common stock | (8) | — | (1,707) | — | — | (1,707) |
+| Shares repurchased | (100) | — | (188) | — | (22,024) | (22,212) |
+| Cash dividends declared and paid ($0.25 per common share) | — | — | — | — | (6,026) | (6,026) |
+| Stock-based compensation | — | — | 2,094 | — | — | 2,094 |
+| Balances as of Oct 25, 2026 | 24,063 | $24 | $10,307 | $(59) | $256,394 | $266,666 |
+| Balances as of Jul 27, 2025 | 24,347 | $24 | $11,200 | $170 | $88,737 | $100,131 |
+| Net income | — | — | — | — | 31,910 | 31,910 |
+| Other comprehensive income | — | — | — | 169 | — | 169 |
+| Issuance of common stock | 42 | — | 275 | — | — | 275 |
+| Tax withholding related to common stock | (14) | — | (2,429) | — | — | (2,429) |
+| Shares repurchased | (70) | — | (78) | — | (12,496) | (12,574) |
+| Cash dividends declared and paid ($0.01 per common share) | — | — | — | — | (243) | (243) |
+| Fair value of partially vested equity awards assumed in connection with acquisitions | — | — | 5 | — | — | 5 |
+| Stock-based compensation | — | — | 1,653 | — | — | 1,653 |
+| Balances as of Oct 26, 2025 | 24,305 | $24 | $10,626 | $339 | $107,908 | $118,897 |
+
+(Unaudited)
+
+| | Common Stock Outstanding | | Additional Paid-in Capital | Accumulated Other Comprehensive Income (Loss) | Retained Earnings | Total Shareholders’ Equity |
+| --- | --- | --- | --- | --- | --- | --- |
+| | Shares | Amount | | | | |
+| (In millions, except per share data) | | | | | | |
+| Balances as of Jan 25, 2026 | 24,304 | $24 | $10,118 | $178 | $146,973 | $157,293 |
+| Net income | — | — | — | — | 183,297 | 183,297 |
+| Other comprehensive loss | — | — | — | (237) | — | (237) |
+| Issuance of common stock | 93 | — | 795 | — | — | 795 |
+| Tax withholding related to common stock | (31) | — | (6,238) | — | — | (6,238) |
+| Shares repurchased | (303) | — | (496) | — | (61,560) | (62,056) |
+| Cash dividends declared and paid ($0.51 per common share) | — | — | — | — | (12,316) | (12,316) |
+| Fair value of partially vested equity awards assumed in connection with acquisitions | — | — | 80 | — | — | 80 |
+| Stock-based compensation | — | — | 6,048 | — | — | 6,048 |
+| Balances as of Oct 25, 2026 | 24,063 | $24 | $10,307 | $(59) | $256,394 | $266,666 |
+| Balances as of Jan 26, 2025 | 24,477 | $24 | $11,237 | $28 | $68,038 | $79,327 |
+| Net income | — | — | — | — | 77,107 | 77,107 |
+| Other comprehensive income | — | — | — | 311 | — | 311 |
+| Issuance of common stock | 129 | — | 643 | — | — | 643 |
+| Tax withholding related to common stock | (39) | — | (5,809) | — | — | (5,809) |
+| Shares repurchased | (262) | — | (228) | — | (36,505) | (36,733) |
+| Cash dividends declared and paid ($0.03 per common share) | — | — | — | — | (732) | (732) |
+| Fair value of partially vested equity awards assumed in connection with acquisitions | — | — | 28 | — | — | 28 |
+| Stock-based compensation | — | — | 4,755 | — | — | 4,755 |
+| Balances as of Oct 26, 2025 | 24,305 | $24 | $10,626 | $339 | $107,908 | $118,897 |
+
+(In millions)
+
+(Unaudited)
+
+| | Nine Months Ended | |
+| --- | --- | --- |
+| | Oct 25, 2026 | Oct 26, 2025 |
+| Cash flows from operating activities: | | |
+| Net income | $183,297 | $77,107 |
+| Adjustments to reconcile net income to net cash provided by operating activities: | | |
+| Stock-based compensation expense | 6,042 | 4,753 |
+| Depreciation and amortization | 3,378 | 2,031 |
+| Deferred income taxes | 1,658 | (2,035) |
+| Losses from derivatives, net | 829 | — |
+| Gains from equity securities, net | (25,474) | (3,426) |
+| Other | (298) | (276) |
+| Changes in operating assets and liabilities, net of acquisitions: | | |
+| Accounts receivable | (42,642) | (10,325) |
+| Inventories | (18,352) | (9,703) |
+| Prepaid expenses and other assets | (7,846) | 857 |
+| Accounts payable | 8,550 | 2,032 |
+| Accrued and other current liabilities | 9,666 | 4,204 |
+| Other long-term liabilities | 3,867 | 1,311 |
+| Net cash provided by operating activities | 122,675 | 66,530 |
+| Cash flows from investing activities: | | |
+| Proceeds from sales and maturities of debt securities | 47,821 | 9,467 |
+| Proceeds from sales of equity securities | 9,493 | 72 |
+| Purchases of equity securities | (58,100) | (4,952) |
+| Purchases of debt securities | (33,191) | (19,826) |
+| Purchases related to property and equipment and intangible assets | (8,856) | (4,758) |
+| Acquisitions, net of cash acquired and other | (3,031) | (1,370) |
+| Net cash used in investing activities | (45,864) | (21,367) |
+| Cash flows from financing activities: | | |
+| Proceeds related to issuance of debt, net of costs | 24,896 | — |
+| Proceeds related to employee stock plans | 795 | 643 |
+| Payments related to repurchases of common stock | (61,166) | (36,271) |
+| Dividends paid | (12,316) | (732) |
+| Payments related to employee stock plan taxes | (6,238) | (5,809) |
+| Groq, Inc. | (2,944) | — |
+| Repayment of debt | (1,000) | — |
+| Principal payments on property and equipment and intangible assets | (147) | (97) |
+| Other | (207) | — |
+| Net cash used in financing activities | (58,327) | (42,266) |
+| Change in cash and cash equivalents | 18,484 | 2,897 |
+| Cash and cash equivalents at beginning of period | 10,605 | 8,589 |
+| Cash and cash equivalents at end of period | $29,089 | $11,486 |
+
+See accompanying Notes to Condensed Consolidated Financial Statements.
+
+Basis of Presentation
+
+The accompanying unaudited Condensed Consolidated Financial Statements were prepared in accordance with accounting principles generally accepted in the United States of America, or U.S. GAAP, for interim financial information and with the instructions to Form 10-Q and Article 10 of Regulation S-X of the Securities and Exchange Commission, or SEC. The consolidated balance sheet as of January 25, 2026, was derived from our audited consolidated financial statements included in our Annual Report on Form 10-K for the fiscal year ended January 25, 2026, as filed with the SEC, but does not include all disclosures required by U.S. GAAP. In the opinion of management, all adjustments, consisting only of normal recurring adjustments considered necessary for a fair statement of the results of operations and financial position, have been included. The results for the interim periods presented are not necessarily indicative of the results expected for any future period. The following information should be read in conjunction with the audited consolidated financial statements and notes thereto included in our Annual Report on Form 10-K for the fiscal year ended January 25, 2026.
+
+Certain prior fiscal year balances have been reclassified to conform to the current period presentation.
+
+Guarantees Classified as Credit Derivatives
+
+We provide credit support guarantees of certain third parties’ payment obligations, including for neocloud partners’ data center leases, power and systems, in the event of their default. The credit support for these guarantees is classified as credit derivatives, with initial fair value attributable to a related commercial agreement, and subsequent changes in fair value recognized in Other income, net.
+
+Variable Interest Entities
+
+We have economic interests in variable interest entities (VIEs), which are entities that lack sufficient equity at risk or whose equity holders do not have the characteristics of a controlling financial interest. We consolidate VIEs when we are its primary beneficiary, which requires both the power to direct the activities that most significantly affect the VIE’s economic performance, and either the obligation to absorb significant losses or the right to receive significant benefits. We have determined that we are not the primary beneficiary of any VIEs and, therefore, do not consolidate them in our Condensed Consolidated Financial Statements.
+
+There have been no other material changes to our significant accounting policies disclosed in Note 1 - Organization and Summary of Significant Accounting Policies of the Notes to the Consolidated Financial Statements included in our Annual Report on Form 10-K for the fiscal year ended January 25, 2026.
+
+Fiscal Year
+
+Fiscal year 2027 is a 53-week year, and fiscal year 2026 was a 52-week year, both ending on the last Sunday in January. The third quarters of fiscal years 2027 and 2026 were both 13-week quarters. The fourth quarter of fiscal year 2027 will be a 14-week quarter.
+
+Principles of Consolidation
+
+Our Condensed Consolidated Financial Statements include the accounts of NVIDIA Corporation and our wholly owned subsidiaries. All intercompany balances and transactions have been eliminated in consolidation.
+
+Use of Estimates
+
+The preparation of financial statements in conformity with U.S. GAAP requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities and disclosure of contingent assets and liabilities at the date of the financial statements and the reported amounts of revenue and expenses during the reporting period. Actual results could differ materially from our estimates.
+
+Recent Accounting Pronouncements Not Yet Adopted
+
+In November 2024, the Financial Accounting Standards Board, or FASB, issued a new accounting standard requiring disclosure of certain additional expense information on an annual and interim basis, including, among other items, the amounts of purchases of inventory, employee compensation, depreciation, and intangible asset amortization included 
+
+(Unaudited)
+
+within each income statement expense caption, as applicable. We will adopt this standard in our Annual Report on Form 10-K for fiscal year 2028. We do not expect the adoption of this standard to have a material impact on our consolidated financial statements beyond additional disclosures.
+
+Note 2 - Stock-Based Compensation
+
+We recognize stock-based compensation expense from grants of restricted stock units, or RSUs, performance stock units, or PSUs, and market-based PSUs, and issuances under our employee stock purchase plan, or ESPP.
+
+Our Condensed Consolidated Statements of Income include stock-based compensation expense as follows:
+
+| | Three Months Ended | | Nine Months Ended | |
+| --- | --- | --- | --- | --- |
+| | Oct 25, 2026 | Oct 26, 2025 | Oct 25, 2026 | Oct 26, 2025 |
+| | (In millions) | | | |
+| Cost of revenue | $71 | $70 | $210 | $192 |
+| Research and development | 1,588 | 1,206 | 4,598 | 3,460 |
+| Sales, general and administrative | 429 | 379 | 1,234 | 1,101 |
+| Total | $2,088 | $1,655 | $6,042 | $4,753 |
+
+Equity Award Activity
+
+The following is a summary of our equity award transactions under our equity incentive plans:
+
+| | RSUs, PSUs, and Market-based PSUs Outstanding | |
+| --- | --- | --- |
+| | Number of Shares | Weighted Average Grant-Date Fair Value Per Share |
+| | (In millions, except per share data) | |
+| Balance as of Jan 25, 2026 | 189 | $81.51 |
+| Granted | 57 | $189.79 |
+| Vested | (84) | $61.78 |
+| Canceled and forfeited | (9) | $107.57 |
+| Balance as of Oct 25, 2026 | 153 | $131.25 |
+
+As of October 25, 2026, aggregate unearned stock-based compensation expense was $ 19.1 billion, which is expected to be recognized over weighted average periods of 2.6 years for RSUs, PSUs, and market-based PSUs, and 1.0 year for the ESPP.
+
+Note 3 - Net Income Per Share
+
+The following are the computations of basic and diluted net income per share for the periods presented:
+
+| | Three Months Ended | | Nine Months Ended | |
+| --- | --- | --- | --- | --- |
+| | Oct 25, 2026 | Oct 26, 2025 | Oct 25, 2026 | Oct 26, 2025 |
+| | (In millions, except per share data) | | | |
+| Numerator: | | | | |
+| Net income | $65,287 | $31,910 | $183,297 | $77,107 |
+| Denominator: | | | | |
+| Basic weighted average shares | 24,106 | 24,327 | 24,194 | 24,378 |
+| Dilutive impact of outstanding equity awards | 80 | 156 | 93 | 164 |
+| Diluted weighted average shares | 24,186 | 24,483 | 24,287 | 24,542 |
+| Net income per share: | | | | |
+| Basic (1) | $2.71 | $1.31 | $7.58 | $3.16 |
+| Diluted (2) | $2.70 | $1.30 | $7.55 | $3.14 |
+| Anti-dilutive equity awards excluded from diluted net income per share | 11 | 6 | 65 | 20 |
+
+(1) Net income divided by basic weighted average shares.
+
+(2) Net income divided by diluted weighted average shares.
+
+Diluted net income per share was computed using the weighted average number of common and potentially dilutive shares outstanding during each period presented, using the treasury stock method.
+
+Note 4 - Intangible Assets and Goodwill
+
+The components of our intangible assets are as follows:
+
+| | Oct 25, 2026 | | | Jan 25, 2026 | | |
+| --- | --- | --- | --- | --- | --- | --- |
+| | Gross Carrying Amount | Accumulated Amortization | Net Carrying Amount | Gross Carrying Amount | Accumulated Amortization | Net Carrying Amount |
+| | (In millions) | | | | | |
+| Acquisition-related intangible assets | $6,970 | $(3,204) | $3,766 | $5,656 | $(2,580) | $3,076 |
+| Patents and licensed technology | 637 | (347) | 290 | 528 | (298) | 230 |
+| Total intangible assets | $7,607 | $(3,551) | $4,056 | $6,184 | $(2,878) | $3,306 |
+
+Amortization expense associated with intangible assets was $ 265 million and $ 96 million for the third quarter, and $ 734 million and $ 338 million for the first nine months, of fiscal years 2027 and 2026, respectively.
+
+(Unaudited)
+
+The following table outlines the estimated future amortization expense related to the net carrying amount of intangible assets as of October 25, 2026:
+
+| | Future Amortization Expense |
+| --- | --- |
+| | (In millions) |
+| Fiscal Year: | |
+| Remainder of 2027 | $310 |
+| 2028 | 1,070 |
+| 2029 | 917 |
+| 2030 | 793 |
+| 2031 | 717 |
+| 2032 and thereafter | 249 |
+| Total | $4,056 |
+
+In the first nine months of fiscal year 2027, goodwill increased by $ 5.6 billion, which was allocated to our Compute & Networking reporting unit. Refer to Note 15 for additional information regarding our non-exclusive license agreement with Poolside, Inc.
+
+Note 5 - Cash Equivalents and Marketable Securities
+
+Cash equivalents and marketable securities, including debt and equity securities, are measured at fair value using quoted prices in active markets for identical assets (Level 1) or for similar assets or using other observable inputs (Level 2).
+
+The following is a summary of cash equivalents and marketable securities:
+
+| | Oct 25, 2026 | | | | | | | | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | Pricing Category | Cost or Amortized Cost | Unrealized Gain | Unrealized Loss | Estimated Fair Value | Reported as | | | |
+| | | | | | | Cash Equivalents | Marketable Debt Securities | Marketable Equity Securities | Other Assets |
+| | (In millions) | | | | | | | | |
+| Debt securities issued by the U.S. Treasury | Level 2 | $34,624 | $3 | $(70) | $34,557 | $14,283 | $20,274 | $— | $— |
+| Debt securities issued by U.S. government agencies | Level 2 | 1,599 | — | (3) | 1,596 | 918 | 678 | — | — |
+| Money market funds | Level 1 | 12,320 | — | — | 12,320 | 12,320 | — | — | — |
+| Publicly held equity securities (1) (2) | Level 1 | | | | 38,372 | — | — | 33,703 | 4,669 |
+| Publicly held equity securities (1) (3) | Level 2 | | | | 10,516 | — | — | 10,516 | — |
+| Debt securities convertible into publicly held equity securities (1) (4) | Level 2 | | | | 3,471 | — | 3,471 | — | — |
+| Total | | $48,543 | $3 | $(73) | $100,832 | $27,521 | $24,423 | $44,219 | $4,669 |
+
+(1) Included $ 21.0 billion of investments in total that are subject to short-term lock-up restrictions on the ability to sell.
+
+(2) The long-term portion of publicly held equity securities, which are subject to lock-up restrictions through December 2027, was $ 4.7 billion as of October 25, 2026, and was included in Other assets.
+
+(3) Included investments in unregistered warrants and preferred stock convertible into common stock in public companies.
+
+(4) The fair value option was elected to reflect our management of this investment as convertible into equity. Changes in fair value are recognized in Other income, net.
+
+Notes to Condensed Consolidated Financial Statements (Continued)
+
+(Unaudited)
+
+Publicly held equity securities are subject to market price volatility, with changes in fair value recognized in Other income, net. Net unrealized gains on investments in publicly held equity securities held at period end were $ 2.3 billion and $ 14.6 billion for the third quarter and first nine months of fiscal year 2027, respectively. Net unrealized gains on investments in publicly held equity securities held at period end were $ 670 million and $ 2.4 billion for the third quarter and first nine months of fiscal year 2026, respectively.
+
+| | Jan 25, 2026 | | | | | | | | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | Pricing Category | Cost or Amortized Cost | Unrealized Gain | Unrealized Loss | Estimated Fair Value | Reported as | | | |
+| | | | | | | Cash Equivalents | Marketable Debt Securities | Marketable Equity Securities | Other Assets |
+| | (In millions) | | | | | | | | |
+| Debt securities issued by the U.S. Treasury | Level 2 | $21,635 | $77 | $(3) | $21,709 | $— | $21,709 | $— | $— |
+| Corporate debt securities | Level 2 | 15,410 | 92 | (3) | 15,499 | 345 | 15,154 | — | — |
+| Debt securities issued by U.S. government agencies | Level 2 | 2,157 | 4 | — | 2,161 | — | 2,161 | — | — |
+| Certificates of deposit | Level 2 | 110 | — | — | 110 | 110 | — | — | — |
+| Foreign government bonds | Level 2 | 40 | 1 | — | 41 | — | 41 | — | — |
+| Money market funds | Level 1 | 7,830 | — | — | 7,830 | 7,830 | — | — | — |
+| Publicly held equity securities (1) (2) | Level 1 | | | | 17,726 | — | — | 12,886 | 4,840 |
+| Total | | $47,182 | $174 | $(6) | $65,076 | $8,285 | $39,065 | $12,886 | $4,840 |
+
+(1) Included $ 10.5 billion of investments that are subject to short-term lock-up restrictions on the ability to sell.
+
+(2) The long-term portion of publicly held equity securities, which are subject to lock-up restrictions through December 2027, was $ 4.8 billion as of January 25, 2026, and was included in Other assets.
+
+As of October 25, 2026, and January 25, 2026, debt securities, excluding those accounted for under the fair value option, in a continuous loss position for less than 12 months totaled $ 17.6 billion and $ 13.1 billion, respectively, and the related unrealized losses were not significant.
+
+As of October 25, 2026, the estimated fair value of debt securities included in cash equivalents and marketable debt securities, excluding debt securities accounted for under the fair value option, was $ 36.2 billion, consisting of $ 31.7 billion due in less than one year and $ 4.5 billion due in one to five years.
+
+Non-marketable Equity Securities
+
+Our non-marketable equity securities are primarily in privately held companies carried at cost minus impairment and adjusted for observable price changes. We value investments using observable comparable transactions and other inputs, including volatility, expected time to liquidity, the risk-free rate, and security-specific rights and obligations.
+
+(Unaudited)
+
+The following table presents adjustments to the carrying value of privately held securities:
+
+| | Three Months Ended | | Nine Months Ended | |
+| --- | --- | --- | --- | --- |
+| | Oct 25, 2026 | Oct 26, 2025 | Oct 25, 2026 | Oct 26, 2025 |
+| | (In millions) | | | |
+| Balance at beginning of period | $47,898 | $3,799 | $22,251 | $3,387 |
+| Adjustments related to non-marketable equity securities: | | | | |
+| Net additions | 15,431 | 3,704 | 46,436 | 4,652 |
+| Unrealized gains (1) | 804 | 758 | 8,308 | 1,088 |
+| Reclassification (2) | (637) | — | (13,349) | (848) |
+| Impairments and unrealized losses (1) | (1,846) | (74) | (1,996) | (92) |
+| Balance at end of period | $61,650 | $8,187 | $61,650 | $8,187 |
+
+(1) Unrealized gains, losses, and impairments are recognized in Other income, net, in the Condensed Consolidated Statements of Income.
+
+(2) Reclassifications primarily related to privately held securities following public market trading and an acquisition by a public company.
+
+We have recognized cumulative gross unrealized gains on non-marketable equity securities held at period end of $ 9.9 billion and $ 1.4 billion, and cumulative gross unrealized losses and impairments on non-marketable equity securities held at period end of $ 2.2 billion and $ 167 million as of October 25, 2026, and October 26, 2025, respectively.
+
+In November 2026, one of our non-marketable equity securities had an estimated unrealized gain of $ 12.7 billion, based on an observable transaction.
+
+Equity Method Investments
+
+We had $ 3.9 billion of non-marketable securities in infrastructure financiers accounted for using the equity method as of October 25, 2026. Those equity method investments deemed to be VIEs had a maximum loss exposure, including carrying values and future committed amounts, of $ 4.7 billion as of October 25, 2026. We have determined we are not the primary beneficiary of our VIE investments and, therefore, do not consolidate the VIEs in our Condensed Consolidated Financial Statements. Income from equity method investments is recognized in Other income, net, and was not significant for both the third quarter and first nine months of fiscal year 2027.
+
+Note 7 - Supplemental Financial Statement Information
+
+We refer to customers who purchase products directly from NVIDIA as direct customers, such as add-in board manufacturers, or AIBs, distributors, original design manufacturers, or ODMs, original equipment manufacturers, or OEMs, cloud service providers, or CSPs, frontier labs, and system integrators. Certain direct customers may use either internal resources or third-party system integrators to complete their build. Two direct customers accounted for 18% and 17% of our accounts receivable balance as of October 25, 2026. Three direct customers accounted for 25%, 18%, and 13% of our accounts receivable balance as of January 25, 2026.
+
+Payment from customers is generally due shortly after delivery of our products. In certain cases, for investment-grade customer purchases, we have provided and may in the future provide longer payment terms ranging from 90 days up to one year to assist customers with large data center builds.
+
+Certain balance sheet components were as follows:
+
+| | Oct 25, 2026 | Jan 25, 2026 |
+| --- | --- | --- |
+| Inventories: | (In millions) | |
+| Raw materials | $15,802 | $3,807 |
+| Work in process | 17,767 | 8,822 |
+| Finished goods | 6,155 | 8,774 |
+| Total inventories (1) | $39,724 | $21,403 |
+
+(1) We recognized inventory provisions of $ 680 million and $ 378 million for the third quarter, and $ 2.3 billion and $ 3.6 billion for the first nine months, of fiscal years 2027 and 2026, respectively, in Cost of revenue.
+
+Property and Equipment:
+
+Property, equipment, and intangible assets acquired but not paid for in the first nine months of fiscal years 2027 and 2026 were $ 2.4 billion and $ 790 million, respectively.
+
+| | Oct 25, 2026 | Jan 25, 2026 |
+| --- | --- | --- |
+| Accrued and Other Current Liabilities: | (In millions) | |
+| Customer program accruals | $10,480 | $5,318 |
+| Taxes payable | 6,660 | 2,669 |
+| Accrued purchase consideration (1) | 3,938 | 3,921 |
+| Product warranty | 3,200 | 2,807 |
+| Deferred revenue (2) | 2,738 | 1,379 |
+| Excess inventory purchase obligations (3) | 2,200 | 2,739 |
+| Accrued payroll and related expenses | 1,106 | 1,146 |
+| Other | 2,965 | 1,373 |
+| Total accrued and other current liabilities | $33,287 | $21,352 |
+
+(1) Balances of $ 1.0 billion and $ 2.9 billion related to the non-exclusive license agreements with Groq, Inc. and Poolside, Inc., respectively, as of October 25, 2026.
+
+ Refer to Note 15 for additional information regarding our non-exclusive license agreement with Poolside, Inc.
+
+(2) Included customer advances and unearned revenue primarily related to hardware and software support, and license and development arrangements. The balance as of October 25, 2026, and January 25, 2026, included $ 264 million and $ 160 million of customer advances, respectively.
+
+(3) We recognized charges of $ 114 million and $ 32 million for the third quarter, and $ 615 million and $ 3.1 billion for the first nine months, of fiscal years 2027 and 2026, respectively, in Cost of revenue.
+
+| | Oct 25, 2026 | Jan 25, 2026 |
+| --- | --- | --- |
+| Other Long-Term Liabilities: | (In millions) | |
+| Income tax payable (1) | $6,376 | $3,958 |
+| Deferred revenue (2) | 2,174 | 1,193 |
+| Deferred income tax | 1,517 | 1,774 |
+| Other (3) | 2,946 | 381 |
+| Total other long-term liabilities | $13,013 | $7,306 |
+
+(1) Primarily comprised of unrecognized tax benefits and related interest and penalties.
+
+(2) Included unearned revenue related to hardware and software support.
+
+(3) Included $ 1.0 billion of long-term consideration related to the non-exclusive license agreement with Poolside, Inc., 
+
+as of October 25, 2026
+
+Deferred Revenue
+
+The following table shows the changes in short- and long-term deferred revenue during the first nine months of fiscal years 2027 and 2026:
+
+| | Nine Months Ended | |
+| --- | --- | --- |
+| | Oct 25, 2026 | Oct 26, 2025 |
+| | (In millions) | |
+| Balance at beginning of period | $2,572 | $1,813 |
+| Deferred revenue additions (1) | 32,251 | 9,785 |
+| Revenue recognized (2) | (29,911) | (9,185) |
+| Balance at end of period | $4,912 | $2,413 |
+
+(1) Included $ 28.5 billion and $ 8.4 billion of customer advances for the first nine months of fiscal years 2027 and 2026, respectively.
+
+(2) Included $ 28.4 billion and $ 8.3 billion related to customer advances for the first nine months of fiscal years 2027 and 2026, respectively.
+
+We recognized revenue of $ 1.0 billion and $ 650 million in the first nine months of fiscal years 2027 and 2026, respectively, that was included in the prior year-end deferred revenue balance.
+
+(Unaudited)
+
+As of October 25, 2026, revenue related to remaining performance obligations from contracts greater than one year in length was $ 3.9 billion, which included $ 3.6 billion from deferred revenue and $ 246 million that has not yet been billed. Approximately 40% of revenue from contracts greater than one year in length will be recognized over the next 12 months.
+
+Other Income, Net
+
+Other income, net, consisted of the following:
+
+| | Three Months Ended | | Nine Months Ended | |
+| --- | --- | --- | --- | --- |
+| | Oct 25, 2026 | Oct 26, 2025 | Oct 25, 2026 | Oct 26, 2025 |
+| | (In millions) | | | |
+| Interest income | $581 | $624 | $1,618 | $1,732 |
+| Interest expense | (399) | (61) | (728) | (186) |
+| Gains from equity securities, net | 1,767 | 1,354 | 25,474 | 3,426 |
+| Other | (452) | 9 | (728) | (8) |
+| Other income, net | $1,497 | $1,926 | $25,636 | $4,964 |
+
+Foreign Currency Derivatives
+
+We primarily utilize foreign currency forward contracts to mitigate the impact of foreign currency exchange rate movements on our operating expenses. These foreign currency forward contracts for operating expenses are designated as accounting hedges. Gains or losses on the contracts are recognized in Accumulated other comprehensive income (loss) and reclassified to Operating expenses when the related operating expenses are recognized in earnings. During the third quarter and first nine months of fiscal years 2027 and 2026, the impact of foreign currency forward contracts designated as accounting hedges on other comprehensive income or loss was not significant, and all such instruments were determined to be highly effective.
+
+We also enter into foreign currency forward contracts to mitigate the impact of foreign currency movements on monetary assets and liabilities. For our foreign currency contracts for assets and liabilities, the change in fair value of these non-designated contracts offsets the change in fair value of the hedged foreign currency-denominated monetary assets and liabilities and is recognized in Other income, net. The fair values of our foreign currency contracts were not significant as of October 25, 2026, and January 25, 2026.
+
+As of October 25, 2026, all foreign currency contracts had remaining maturities of 18 months or less.
+
+The gains and losses on our foreign currency contracts were not significant for the third quarter and first nine months of fiscal years 2027 and 2026.
+
+Public Company Warrants
+
+In the second quarter of fiscal year 2027, we received warrants to purchase shares of publicly traded common stock with terms of three to five years. These warrants are classified as equity derivatives, initially recognized within Other assets, with the corresponding benefit substantially deferred. Subsequent valuation changes are recognized in Other income, net. The estimated fair values are determined using valuation models that incorporate stock price and significant unobservable (Level 3) inputs, including expected volatility and, where applicable, the probability that vesting or exercise conditions are met, and discounts for lack of marketability. As of October 25, 2026, the derivative asset balance was $ 501 million. We recognized net losses related to valuation changes of $ 323 million and $ 625 million for the third quarter and first nine months of fiscal year 2027, respectively.
+
+Derivative Financial Instrument Notional Values
+
+The table below presents the notional values of our derivatives related to foreign currency and equity arrangements outstanding:
+
+| | Oct 25, 2026 | Jan 25, 2026 |
+| --- | --- | --- |
+| | (In millions) | |
+| Foreign currency contracts designated as accounting hedges | $2,108 | $1,765 |
+| Not designated as accounting hedges: | | |
+| Foreign currency contracts | $3,050 | $2,332 |
+| Public company warrants | $4,800 | $— |
+| Equity forward contract (1) | $1,000 | $— |
+
+(1) The fair value of the equity forward contract, recognized in Accrued and other current liabilities, was $ 250 million as of October 25, 2026. We recognized net losses in Other income, net, related to valuation changes of $ 216 million and $ 250 million for the third quarter and first nine months of fiscal year 2027, respectively.
+
+Guarantees Classified as Credit Derivatives
+
+We have entered into guarantees to support land, power, shell, and data center infrastructure financing arrangements. Certain guarantee arrangements include fees payable to us. These guarantees are classified as credit derivatives initially recognized within Other assets or Other long-term liabilities, with the initial fair value accounted for as a component of a related commercial agreement. Subsequent valuation changes are recognized in Other income, net. The estimated fair values are determined using valuation models that incorporate significant unobservable (Level 3) inputs, including the probability and expected loss given default, as well as contractual remedies, obligation amount, and remaining term. As of October 25, 2026, the credit derivative asset balance was $ 450 million. The credit derivative liability balance was not significant as of October 25, 2026, and January 25, 2026. These instruments are not designated as accounting hedges. Refer to Note 10 for additional information regarding the guarantee arrangements.
+
+Note 9 - Debt
+
+| | Expected Remaining Term (years) | Effective Interest Rate | | |
+| --- | --- | --- | --- | --- |
+| | | | Oct 25, 2026 | Jan 25, 2026 |
+| | | | (In millions) | |
+| 3.20% Notes Due 2026 (1) | — | — | $— | $1,000 |
+| 4.25% Notes Due 2028 | 1.6 | 4.39% | 3,500 | — |
+| 1.55% Notes Due 2028 | 1.6 | 1.64% | 1,250 | 1,250 |
+| 4.35% Notes Due 2029 | 2.6 | 4.45% | 3,500 | — |
+| 2.85% Notes Due 2030 | 3.4 | 2.93% | 1,500 | 1,500 |
+| 4.50% Notes Due 2031 | 4.6 | 4.60% | 4,000 | — |
+| 2.00% Notes Due 2031 | 4.6 | 2.09% | 1,250 | 1,250 |
+| 4.75% Notes Due 2033 | 6.6 | 4.82% | 3,500 | — |
+| 4.95% Notes Due 2036 | 9.6 | 5.01% | 4,000 | — |
+| 3.50% Notes Due 2040 | 13.4 | 3.54% | 1,000 | 1,000 |
+| 5.55% Notes Due 2046 | 19.7 | 5.61% | 3,000 | — |
+| 3.50% Notes Due 2050 | 23.4 | 3.54% | 2,000 | 2,000 |
+| 5.625% Notes Due 2056 | 29.7 | 5.66% | 3,500 | — |
+| 3.70% Notes Due 2060 | 33.5 | 3.73% | 500 | 500 |
+| Unamortized debt discount and issuance costs | | | (129) | (32) |
+| Net carrying amount | | | $32,371 | $8,468 |
+| Less short-term portion | | | — | (999) |
+| Total long-term portion | | | $32,371 | $7,469 |
+
+(1) We repaid the 3.20% Notes Due 2026, which had an effective interest rate of 3.31%, in the third quarter of fiscal year 2027.
+
+(Unaudited)
+
+In June 2026, we issued an aggregate of $ 25.0 billion of senior unsecured notes across seven tranches for general corporate purposes.
+
+As of October 25, 2026, and January 25, 2026, the estimated fair value of debt was $ 29.4 billion and $ 7.5 billion, respectively. The estimated fair values are based on Level 2 inputs.
+
+Our notes are unsecured senior obligations. Existing and future liabilities of our subsidiaries are effectively senior to the notes. Our notes pay interest semi-annually. We may redeem each of our notes prior to maturity, subject to a make-whole premium. The maturity dates of the notes are stated by calendar year.
+
+As of October 25, 2026, we were in compliance with the required covenants under the outstanding notes.
+
+Our commercial paper program had a capacity of $ 25.0 billion, with no amounts outstanding, as of October 25, 2026.
+
+Commitments
+
+We have entered into strategic commitments across our supply, infrastructure, and partner ecosystems to capitalize on future growth opportunities and support our business.
+
+Future commitments by fiscal year as of October 25, 2026, were as follows:
+
+| | Remainder of 2027 | 2028 | 2029 | 2030 | 2031 | 2032 and thereafter | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| | (In billions) | | | | | | |
+| Supply and capacity | $69 | $203 | $92 | $10 | $8 | $8 | $390 |
+| Cloud service agreements | 2 | 7 | 7 | 6 | 4 | 2 | 28 |
+| Data center leases not commenced | — | 1 | 2 | 4 | 4 | 63 | 74 |
+| Equity investments | 5 | 11 | 2 | 2 | — | — | 20 |
+| Capital expenditures | 6 | — | — | — | — | — | 6 |
+| Total | $82 | $222 | $103 | $22 | $16 | $73 | $518 |
+
+Supply and capacity – We have partnered with our extensive supplier network to secure the necessary supply and critical components needed to meet demand for the next several years, increasing supply commitments to $ 390 billion and had $ 8 billion of prepaid assets with certain suppliers as of October 25, 2026. These supply commitments are for our data center infrastructure systems, primarily memory and manufacturing facilities, to produce our products for long-term demand across current and future product architectures. We enter into agreements with our suppliers that allow them to procure inventory based on our defined criteria, and in certain instances, these agreements may be cancelable, rescheduled, or adjustable for our business needs prior to placing firm orders. Changes to these agreements may result in additional costs.
+
+Cloud service agreements – These commitments provide the cloud infrastructure to support our research and development of our open models, such as NVIDIA Nemotron, Cosmos, and GR00T, and our autonomous vehicle software.
+
+Data center leases not commenced – These leases will be primarily used for engineering, product design, and testing of our compute systems and networking products. They are expected to begin between the fourth quarter of fiscal year 2027 and fiscal year 2033 and have terms up to twenty years. Many of the expected lease start dates are subject to and dependent on the timing of facility construction completion. We may assign some of these leases to third parties in the future. Refer to Note 14 for additional information on our leases that have commenced and are recognized in our financial statements.
+
+Equity investments – We committed to make certain equity investments in a frontier lab, infrastructure financiers, and other private companies, subject to certain contingencies. Subsequent to the end of the third quarter of fiscal year 2027 through December 7, 2026, $ 11 billion of new marketable and non-marketable investments were purchased or committed to.
+
+Capital expenditures – Our capital expenditures primarily include obligations for data center equipment and infrastructure used for engineering and manufacturing operations.
+
+Additional Commitments
+
+Securing land, power, shell, hardware, and data center capacity is critical in the AI infrastructure buildout. We have entered into financing arrangements to assist select customers to support their growth. These strategic commitments and guarantees may impact our financial results and are dependent on the performance of our customers and partners.
+
+Neocloud cloud service commitments by fiscal year as of October 25, 2026, were as follows:
+
+| | Remainder of 2027 | 2028 | 2029 | 2030 | 2031 | 2032 and thereafter | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| | (In billions) | | | | | | |
+| Neocloud cloud service agreements (1) | $— | $6 | $7 | $6 | $5 | $8 | $32 |
+
+(1) Formerly referred to as “AI cloud agreements.”
+
+Neocloud cloud service agreements – We have partnered with leading neoclouds to enable broader access to our AI infrastructure to serve AI startups, frontier labs, enterprises, research organizations, and sovereign customers. Under these agreements, neoclouds procure our data center infrastructure products, and we commit to cloud service agreements, under which the neoclouds can unilaterally stop providing capacity to us and sell it to third-party customers at more advantageous rates. Our commitments take effect only if the neoclouds secure financing to purchase the data center infrastructure products and the related compute capacity is deployed, made operational, and accepted by us. The substantial majority of these commitments have not yet taken effect. The maximum commitment presented assumes these contingencies are satisfactorily resolved. If they are not timely resolved, the amount and timing of our commitments may be affected, and certain commitments could be reduced or eliminated. Once in effect, commitments decrease as capacity is used by third-party customers or by us for our research and development efforts. If certain criteria are met, we will participate in a revenue share generated by the neoclouds from third-party customers.
+
+Guarantees
+
+We have entered into guarantees to support land, power, shell, and data center infrastructure financing arrangements, under which we may be required to make payments to third parties if certain partners default on their obligations. These guarantees are classified as credit derivatives. Refer to Note 8 for additional information regarding our guarantees classified as credit derivatives.
+
+The following table summarizes the maximum gross exposure related to our guarantees:
+
+| | Oct 25, 2026 |
+| --- | --- |
+| | (In billions) |
+| Land, power, and shell guarantees for neoclouds | $3.5 |
+| SB Energy Corp. credit support guarantees | 105.0 |
+| Power and systems credit support guarantees | 9.5 |
+| Total | $118.0 |
+
+The maximum gross exposure under all agreements is reduced as the partners make payments to the lessors over terms ranging from five to twenty years. In addition, partners for land, power, and shell guarantees for neoclouds have placed $ 712 million in escrow to partially mitigate our potential exposure. The escrow is not reflected in the maximum gross exposure amount.
+
+To date, we have not made any payments related to our guarantees.
+
+Land, Power, and Shell Guarantees for Neoclouds
+
+We entered into land, power, and shell guarantees for select neocloud partners’ data center lease obligations in the event of their default.
+
+Credit Support Guarantees
+
+SB Energy Corp. credit support guarantees – In the third quarter of fiscal year 2027, we entered into guarantees with SB Energy Corp., or SB Energy, capped at a total of $ 105 billion, to provide credit support on a land, power, and shell buildout with subsidiaries of SB Energy that are deemed to be VIEs, on behalf of a customer, an affiliate of OpenAI Group PBC, or OpenAI, related to leases for approximately 4.25 gigawatts of IT load in the aggregate at SB Energy’s PORTS Technology 
+
+(Unaudited)
+
+Campus in Pike County, Ohio. We are not the primary beneficiary of these VIEs, as we do not have decision-making power over the most significant activities. Each guarantee generally becomes effective upon commencement of the applicable lease, which cannot occur before ready-for-service conditions are satisfied. Those conditions relate to the completion and commissioning of the building and power infrastructure, which requires SB Energy to successfully finance the project. Guarantee amounts increase as each of the nine phases of data center construction is completed, the first of which is originally scheduled for fiscal year 2029. Our payment obligations under effective guarantees are triggered upon certain tenant defaults and are expected to decrease over the course of each phase’s 20-year lease term. Our guarantees are limited to defined portions of lease and power payments and not the full cost of the site or all of the tenant’s obligations. The guarantees terminate upon certain events, including OpenAI achieving a satisfactory credit rating or the completion of each respective lease term. In exchange for the guarantees, the site will exclusively host NVIDIA AI infrastructure, subject to limited exceptions. We also hold an option, exercisable in our sole discretion, to provide additional credit support in phases for land, power, and shell development supporting approximately 3.8 additional gigawatts of IT load as the site scales. If exercised, the exclusive hosting arrangement and the customer’s related purchase commitments would extend to that additional capacity.
+
+Power and systems credit support guarante es – In the third quarter of fiscal year 2027, we entered into guarantees with two special-purpose entities that are deemed to be VIEs, for which we are not the primary beneficiary as we do not have decision-making power over the most significant activities. These entities develop power infrastructure or acquire GPU systems that are leased to a third party under arrangements with terms ranging from 5 to 20 years. These guarantees are triggered upon a payment default by the respective counterparty, subject to a cap, and we may assume the underlying lease, electric service agreement, or GPU systems in the event a guarantee is triggered. The maximum potential amount of future payments under these guarantees was $ 9.5 billion as of October 25, 2026. The amount under the GPU systems guarantee decreases as lease payments are made, while the amount under the power guarantee increases in scheduled steps beginning in 2032 through 2037 and decreases thereafter.
+
+Accrual for Product Warranty Liabilities
+
+The estimated product returns and product warranty activity consisted of the following:
+
+| | Three Months Ended | | Nine Months Ended | |
+| --- | --- | --- | --- | --- |
+| | Oct 25, 2026 | Oct 26, 2025 | Oct 25, 2026 | Oct 26, 2025 |
+| | (In millions) | | | |
+| Balance at beginning of period | $2,938 | $2,144 | $2,807 | $1,290 |
+| Additions | 600 | 1,074 | 1,320 | 2,164 |
+| Utilization | (338) | (511) | (927) | (747) |
+| Balance at end of period | $3,200 | $2,707 | $3,200 | $2,707 |
+
+For the third quarter and first nine months of fiscal years 2027 and 2026, the additions to product warranty liabilities primarily related to our Compute & Networking segment.
+
+We have provided indemnities for matters such as tax, product, and employee liabilities. We have included intellectual property indemnification provisions in our technology-related agreements with third parties. Maximum potential future payments cannot be estimated because many of these agreements do not have a maximum stated liability. We have not recognized any liability in our Condensed Consolidated Financial Statements for such indemnifications.
+
+Securities Class Action and Derivative Lawsuits
+
+Plaintiffs in a securities class action lawsuit, captioned 4:18-cv-07669-HSG, initially filed on December 21, 2018 in the United States District Court for the Northern District of California, and titled In Re NVIDIA Corporation Securities Litigation, asserted that NVIDIA and certain NVIDIA executives violated Section 10(b) of the Securities Exchange Act of 1934, as amended, or the Exchange Act, and SEC Rule 10b-5, by making materially false or misleading statements related to channel inventory and the impact of cryptocurrency mining on GPU demand between May 10, 2017 and November 14, 2018. Plaintiffs also alleged that the NVIDIA executives who they named as defendants violated Section 20(a) of the Exchange Act. Following dismissal of the case at the district court and reversal of that dismissal on appeal, in March 2026, the district court granted plaintiffs’ motion for class certification. In September 2026, the parties reached an agreement in principle to settle the class action. We recognized an expense of $ 107 million for the estimated settlement amount in excess of the expected insurance benefit. On November 24, 2026, the parties executed a stipulation and agreement of settlement and filed it with the court. It is subject to approval by the court.
+
+(Unaudited)
+
+The putative derivative lawsuit pending in the United States District Court for the Northern District of California, captioned 4:19-cv-00341-HSG, initially filed January 18, 2019 and titled In re NVIDIA Corporation Consolidated Derivative Litigation, was stayed pending resolution of the plaintiffs’ appeal in the In Re NVIDIA Corporation Securities Litigation action. On February 22, 2022, the court administratively closed the case, but stated that it would reopen the case once the appeal in the In Re NVIDIA Corporation Securities Litigation action is resolved. The case has not yet been reopened by the court. The lawsuit asserts claims, purportedly on behalf of us, against certain officers and directors of the Company for breach of fiduciary duty, unjust enrichment, waste of corporate assets, and violations of Sections 14(a), 10(b), and 20(a) of the Exchange Act based on the dissemination of allegedly false and misleading statements related to channel inventory and the impact of cryptocurrency mining on GPU demand. The plaintiffs are seeking unspecified damages and other relief, including reforms and improvements to NVIDIA’s corporate governance and internal procedures.
+
+The putative derivative actions initially filed September 24, 2019 and pending in the United States District Court for the District of Delaware, Lipchitz v. Huang, et al. (Case No. 1:19-cv-01795-MN) and Nelson v. Huang, et al. (Case No. 1:19-cv-01798-MN), were stayed pending resolution of the plaintiffs’ appeal in the In Re NVIDIA Corporation Securities Litigation action. On March 7, 2025, after the Supreme Court issued its judgment dismissing the Company’s petition for writ of certiorari as improvidently granted in the In Re NVIDIA Securities Litigation action, the district court adopted the parties’ stipulation to extend the stay until the final and complete resolution of the In Re NVIDIA Corporation Securities Litigation action. The lawsuits assert claims, purportedly on behalf of us, against certain officers and directors of the Company for breach of fiduciary duty, unjust enrichment, insider trading, misappropriation of information, corporate waste and violations of Sections 14(a), 10(b), and 20(a) of the Exchange Act based on the dissemination of allegedly false and misleading statements related to channel inventory and the impact of cryptocurrency mining on GPU demand. The plaintiffs seek unspecified damages and other relief, including disgorgement of profits from the sale of NVIDIA stock and unspecified corporate governance measures.
+
+Another putative derivative action was filed on October 30, 2023 in the Court of Chancery of the State of Delaware, captioned Horanic v. Huang, et al. (Case No. 2023-1096-KSJM). This lawsuit asserts claims, purportedly on behalf of us, against certain officers and directors of the Company for breach of fiduciary duty and insider trading based on the dissemination of allegedly false and misleading statements related to channel inventory and the impact of cryptocurrency mining on GPU demand. The plaintiffs seek unspecified damages and other relief, including disgorgement of profits from the sale of NVIDIA stock and reform of unspecified corporate governance measures. On August 11, 2025, the court granted the parties’ stipulation to voluntarily dismiss with prejudice plaintiff City of Westland Police and Fire Retirement System. This derivative matter is stayed pending the final resolution of In Re NVIDIA Corporation Securities Litigation action.
+
+On November 9, 2026, a putative securities class action lawsuit was filed in the United States District Court for the Northern District of California, captioned Kistenmacher v. NVIDIA Corporation, et al. (Case No. 5:26-cv-13448), naming NVIDIA and Jen-Hsun Huang as defendants. An amended complaint was filed on November 13, 2026. The amended complaint asserts that the defendants violated Section 10(b) of the Exchange Act and SEC Rule 10b-5, by making materially false or misleading statements or failing to disclose material information between December 19, 2024 and November 12, 2026 concerning Megaspeed International Pte. Ltd., or Megaspeed, and Mr. Huang’s relationships. The plaintiff also alleges that Mr. Huang violated Section 20(a) of the Exchange Act. The plaintiff seeks class certification, an award of unspecified compensatory damages, pre-judgment and post-judgment interest, reasonable attorneys’ fees, expert fees and other costs, and such other and further relief as the court may deem just and proper. On November 18, 2026, another putative securities class action lawsuit was filed in the United States District Court for the Northern District of California, captioned Lee v. NVIDIA Corporation, et al. (Case No. 3:26-cv-14120), making similar allegations and asserting claims under the same provisions against the same defendants, NVIDIA and Mr. Huang.
+
+On November 11, 2026, a purported shareholder derivative lawsuit, captioned Vanegas v. Huang, et al. (Case No. 3:26-cv-13596) was filed in the U.S. District Court for the Northern District of California. Brought derivatively, purportedly on our behalf, the lawsuit asserts claims against certain current and former company officers and directors for breach of fiduciary duty, unjust enrichment, and violations of Section 14(a) of the Exchange Act. These claims are based on allegedly false and misleading statements and oversight failures involving Megaspeed and one of its former executives, as well as alleged insider trading. The plaintiff seeks unspecified damages and other relief, including disgorgement of compensation and profits from the sale of NVIDIA stock and changes to NVIDIA’s corporate governance and internal procedures. On November 18, 2026, another putative shareholder derivative lawsuit, captioned Schnipper v. Huang, et al. (Case No. 3:26-cv-14131), was filed in the U.S. District Court for the Northern District of California, making similar allegations and asserting claims under Sections 10(b), 14(a) and 20(a) of the Exchange Act, SEC Rule 10b-5 and for breaches of fiduciary duty, unjust enrichment, abuse of control, gross mismanagement and waste of corporate assets.
+
+On November 25, 2026, a putative securities class action lawsuit was filed in the Superior Court of the State of California, County of Santa Clara, captioned Lynn v. NVIDIA Corporation, et al. (Case No. 26CV509582), naming NVIDIA, Mr. Huang and Colette Kress as defendants. The complaint asserts that the defendants violated Section 11 of the Securities Act of 1933, as amended, or the Securities Act. It alleges that the documents for the Company’s bond offering in or about June 
+
+(Unaudited)
+
+2026 failed to disclose certain of Mr. Huang’s relationships. The complaint also alleges that those documents made false or misleading statements about, and/or did not sufficiently disclose, how NVIDIA’s revenue was related to financing commitments to customers. The plaintiff also alleges that Mr. Huang and Ms. Kress are liable under Section 15 of the Securities Act as controlling persons of NVIDIA with respect to the same alleged misstatements and omissions. The plaintiff seeks class certification, unspecified compensatory and rescissory damages, interest, attorneys’ fees and costs, and such other relief as the court may deem just and proper.
+
+On December 4, 2026, a purported shareholder derivative lawsuit, captioned Jennis v. Huang, et al. (Case No. 2026-1621-KSJM), was filed in the Court of Chancery of the State of Delaware. Brought derivatively, purportedly on our behalf, the lawsuit asserts claims against current directors for breach of fiduciary duty. The complaint alleges that Mr. Huang breached his fiduciary duties in connection with his interactions relating to Megaspeed and one of its former executives, and that the other directors breached their fiduciary duties by reinstating Mr. Huang. The plaintiff seeks unspecified damages, interest, attorneys’ fees and other relief, including disgorgement of compensation, indemnification of NVIDIA by Mr. Huang, and an order directing the Company to complete an independent investigation of Mr. Huang’s conduct and to implement independent board-level oversight of export-control compliance.
+
+On December 4, 2026, a purported shareholder derivative lawsuit, captioned Arrington et al. v. Huang, et al. (Temporary Case No. TC26-4766), was filed in the Superior Court of the State of California, County of Santa Clara. The lawsuit asserts claims, purportedly on our behalf, against Mr. Huang for breaches of the duties of loyalty and oversight, unjust enrichment and knowingly disseminating false information in connection with his interactions relating to Megaspeed and one of its former executives and his relationship with an NVIDIA employee, and against the other directors for breaches of the duty of oversight in connection with export-control compliance. The plaintiff seeks unspecified damages, interest, attorneys’ fees and other relief, including disgorgement of compensation and implementation of corporate governance reforms. On December 8, 2026, one of the shareholders who filed Arrington filed another purported shareholder derivative lawsuit, captioned Sherrill v. Huang, et al. (Temporary Case No. TC26-4801), in the same court, asserting the same claims based on substantially similar factual allegations, against the same defendants.
+
+Government entities, including the SEC, the U.S. Departments of Justice and Commerce, and multiple state authorities, are investigating matters related to Megaspeed, or other former or current NVIDIA customers, export control compliance, Mr. Huang’s relationships, decisions, and actions, our internal controls, our Board of Directors’ decisions with regard to Mr. Huang and its oversight of NVIDIA, and/or our public disclosures.
+
+Additional lawsuits, regulatory and government inquiries or investigations concerning Megaspeed, or other former or current NVIDIA customers, export control compliance, Mr. Huang’s relationships, decisions and actions, our internal controls, our Board of Directors decisions with regard to Mr. Huang and its oversight of NVIDIA, our public disclosures, and/or other matters may be filed or initiated against the Company and its current and former officers and directors. These matters are subject to inherent uncertainties; and if any ultimate outcome is unfavorable, there exists the possibility of a material adverse impact on our operating results, liquidity, or financial position in the period the outcome becomes estimable and probable.
+
+Export Control Compliance
+
+We continue to review certain Taiwan deliveries of controlled products involving one customer to ensure compliance with U.S. export rules and regulations. If we have violated applicable export control rules and regulations with respect to these deliveries, we will self-report and could be subject to fines and penalties. We believe potential fines and penalties related to this export control compliance matter are reasonably possible and could be material. We cannot estimate a reasonably possible loss or range of loss, given the early stage of this matter and uncertainties.
+
+As of October 25, 2026, $ 107 million associated with the securities class action lawsuit described above related to channel inventory and the impact of cryptocurrency mining on GPU demand, captioned 4:18-cv-07669-HSG, was accrued based on our belief that liabilities are probable and estimable. We record accruals for loss contingencies when losses are probable and reasonably estimable. Accruals for loss contingencies are not material. We are engaged in legal actions not described above arising in the ordinary course of business, as well as regulatory and government inquiries and investigations, and, while there can be no assurance of favorable outcomes, we believe that the ultimate outcome of these matters will not have a material adverse effect on our operating results, liquidity, or financial position. These matters are subject to inherent uncertainties and if the ultimate outcome is unfavorable, there exists the possibility of a material adverse impact on our operating results, liquidity, or financial position in the period the outcome becomes estimable and probable.
+
+Notes to Condensed Consolidated Financial Statements (Continued)
+
+(Unaudited)
+
+Note 11 - Income Taxes
+
+Income tax expense was $ 13.7 billion and $ 6.0 billion for the third quarter, and $ 37.1 billion and $ 13.9 billion for the first nine months, of fiscal years 2027 and 2026, respectively. Income tax as a percentage of income before income tax was 17.4% and 15.9% for the third quarter, and 16.8% and 15.3% for the first nine months, of fiscal years 2027 and 2026, respectively. The effective tax rates increased in the third quarter and first nine months of fiscal year 2027 primarily due to a lower percentage of tax benefits from stock-based compensation and the U.S. federal research tax credit, relative to the increase in income before income tax.
+
+Our effective tax rates for the first nine months of fiscal years 2027 and 2026 were lower than the U.S. federal statutory tax rate of 21% primarily due to tax benefits from foreign-derived deduction eligible income, income earned in jurisdictions with tax rates lower than the U.S. federal statutory tax rate, stock-based compensation, and the U.S. federal research tax credit.
+
+While we believe that we have adequately provided for all uncertain tax positions, or tax positions for which we believe it is not more likely than not that the position will be sustained upon review, amounts asserted by tax authorities could be greater or less than our accrued position. Accordingly, our provisions on federal, state, and foreign tax-related matters to be recognized in the future may change as revised estimates are made or the underlying matters are settled or otherwise resolved with the respective tax authorities.
+
+We are currently under examination by the Internal Revenue Service for our fiscal years 2023 and 2024.
+
+Capital Return Program
+
+We repurchased 100 million and 70 million shares of our common stock for $ 22.2 billion and $ 12.6 billion during the third quarter of fiscal years 2027 and 2026, respectively, and 303 million and 262 million shares of our common stock for $ 62.1 billion and $ 36.7 billion during the first nine months of fiscal years 2027 and 2026, respectively.
+
+In May and September 2026, our Board of Directors approved $ 80.0 billion and $ 150.0 billion in additional share repurchase authorizations, respectively, without expiration. As of October 25, 2026, we had, subject to certain specifications, $ 227.3 billion of share repurchase authorization remaining for our common stock.
+
+We paid cash dividends of $ 6.0 billion and $ 243 million to our shareholders during the third quarter, and $ 12.3 billion and $ 732 million during the first nine months, of fiscal years 2027 and 2026, respectively. On May 18, 2026, we increased our quarterly cash dividend from $ 0.01 per share to $ 0.25 per share.
+
+The payment of future cash dividends is subject to our Board of Directors’ continuing determination that the declaration of dividends is in the best interests of our shareholders.
+
+Note 13 - Segment Information
+
+Our Chief Executive Officer is our chief operating decision maker, or CODM, and reviews financial information presented on an operating segment basis for purposes of making decisions and assessing financial performance. Our CODM assesses operating performance of each segment based on regularly provided segment revenue and segment operating income. Operating results by segment include costs or expenses directly attributable to each segment, and costs or expenses that are leveraged across our unified architecture and therefore allocated between our two segments. Our CODM reviews expenses on a consolidated basis, and expenses attributable to each segment are not regularly provided to our CODM.
+
+The Compute & Networking segment includes our Data Center accelerated computing and networking platforms and AI solutions and software, and automotive platforms and autonomous and electric vehicle solutions including software.
+
+The Graphics segment includes GeForce GPUs for gaming and PCs, and Quadro/NVIDIA RTX GPUs for enterprise workstation graphics.
+
+Certain expenses are not allocated to either Compute & Networking or Graphics for purposes of making operating decisions or assessing financial performance. These expenses include stock-based compensation expense, corporate infrastructure and support costs, acquisition-related and other costs, and other non-recurring charges and benefits that our CODM deems to be enterprise in nature.
+
+Our CODM does not review any information regarding total assets on a reportable segment basis. There are no intersegment transactions. The accounting policies for segment reporting are the same as for our consolidated financial statements. The table below presents details of our reportable segments.
+
+Notes to Condensed Consolidated Financial Statements (Continued)
+
+(Unaudited)
+
+| | Compute & Networking | Graphics | Total |
+| --- | --- | --- | --- |
+| | (In millions) | | |
+| Three Months Ended Oct 25, 2026 | | | |
+| Revenue | $105,970 | $9,874 | $115,844 |
+| Other segment items (1) | 30,634 | 4,538 | 35,172 |
+| Operating income | $75,336 | $5,336 | $80,672 |
+| Three Months Ended Oct 26, 2025 | | | |
+| Revenue | $50,908 | $6,098 | $57,006 |
+| Other segment items (1) | 15,187 | 3,552 | 18,739 |
+| Operating income | $35,721 | $2,546 | $38,267 |
+| Nine Months Ended Oct 25, 2026 | | | |
+| Revenue | $268,820 | $24,861 | $293,681 |
+| Other segment items (1) | 77,453 | 12,685 | 90,138 |
+| Operating income | $191,367 | $12,176 | $203,543 |
+| Nine Months Ended Oct 26, 2025 | | | |
+| Revenue | $131,828 | $15,983 | $147,811 |
+| Other segment items (1) | 45,689 | 9,555 | 55,244 |
+| Operating income | $86,139 | $6,428 | $92,567 |
+
+(1) Other segment items primarily include product costs and inventory provisions, compensation and benefits excluding stock-based compensation expense, computing infrastructure expenses, and engineering development costs.
+
+Depreciation and amortization expense attributable to our Compute & Networking segment was $ 732 million and $ 439 million for the third quarter, and $ 1.9 billion and $ 1.1 billion for the first nine months, of fiscal years 2027 and 2026, respectively. Depreciation and amortization expense attributable to our Graphics segment was $ 211 million and $ 175 million for the third quarter, and $ 609 million and $ 426 million for the first nine months, of fiscal years 2027 and 2026, respectively. Acquisition-related intangible amortization expense is not allocated to either Compute & Networking or Graphics for purposes of making operating decisions or assessing financial performance.
+
+A reconciliation of segment operating income to consolidated income before income tax for the third quarter and first nine months of fiscal years 2027 and 2026 was as follows:
+
+| | Three Months Ended | | Nine Months Ended | |
+| --- | --- | --- | --- | --- |
+| | Oct 25, 2026 | Oct 26, 2025 | Oct 25, 2026 | Oct 26, 2025 |
+| | (In millions) | | | |
+| Segment operating income | $80,672 | $38,267 | $203,543 | $92,567 |
+| Stock-based compensation expense | (2,088) | (1,655) | (6,042) | (4,753) |
+| Unallocated operating expenses | (701) | (515) | (1,878) | (1,375) |
+| Acquisition-related and other costs | (363) | (87) | (832) | (351) |
+| Other income, net | 1,497 | 1,926 | 25,636 | 4,964 |
+| Consolidated income before income tax | $79,017 | $37,936 | $220,427 | $91,052 |
+
+We refer to customers who purchase products directly from NVIDIA as direct customers, such as AIBs, distributors, ODMs, OEMs, CSPs, frontier labs, and system integrators. Certain direct customers may use either internal resources or third-party system integrators to complete their build. We refer to indirect customers as those who purchase products through our direct customers; indirect customers include CSPs, neoclouds, frontier labs, enterprises, and public sector entities. Our revenue is concentrated among a limited number of direct and indirect customers, and this trend may continue.
+
+(Unaudited)
+
+Revenue by geographic region is designated based on the location of the headquarters of direct customers. The end customer and shipping location may be different from our direct customers’ headquarters location.
+
+| | Three Months Ended | | Nine Months Ended | |
+| --- | --- | --- | --- | --- |
+| | Oct 25, 2026 | Oct 26, 2025 | Oct 25, 2026 | Oct 26, 2025 |
+| | (In millions) | | | |
+| Geographic Revenue based upon Customer Headquarters Location (1): | | | | |
+| United States (2) | $72,899 | $39,177 | $196,742 | $97,759 |
+| Taiwan (3) | 30,295 | 13,751 | 69,286 | 30,301 |
+| China (including Hong Kong) (4) | 11,050 | 2,973 | 23,480 | 16,617 |
+| Other (5) | 1,600 | 1,105 | 4,173 | 3,134 |
+| Total revenue | $115,844 | $57,006 | $293,681 | $147,811 |
+
+(1) Prior to the third quarter of fiscal year 2026, revenue by geographic area was reported based on the billing location of our customers, which often reflected a customer’s centralized invoicing location, even though our products were almost always shipped elsewhere. We believe changing to revenue based upon the location of our customers’ headquarters provides a better representation of the geographic profile of our revenue than our previous presentation.
+
+(2) United States is comprised of large, global OEMs, hyperscalers, CSPs, and their fulfillment partners that build NVIDIA GPUs and networking products into complete server systems. Our top five direct United States-headquartered customers represented 76% and 85% of our United States revenue in the third quarter of fiscal years 2027 and 2026, respectively, and 79% and 83% of our United States revenue for the first nine months of fiscal years 2027 and 2026, respectively. This row also includes revenue from a non-top-five customer headquartered in the United States with a restricted parent company.
+
+(3) Taiwan is comprised of large ODMs and OEMs that build NVIDIA GPUs and networking products into complete server systems, laptops, and gaming systems. Our top five direct Taiwan-headquartered customers represented 91% and 92% of our Taiwan revenue in the third quarter of fiscal years 2027 and 2026, respectively, and 82% and 89% of our Taiwan revenue for the first nine months of fiscal years 2027 and 2026, respectively.
+
+(4) China (including Hong Kong) is comprised of a large OEM, distributors, and enterprise customers that purchase gaming, networking, automotive and licensed accelerated compute products. Our top five direct China (including Hong Kong) headquartered customers represented 77% and 67% of our China revenue in the third quarter of fiscal years 2027 and 2026, respectively, and 75% and 72% of our China revenue for the first nine months of fiscal years 2027 and 2026, respectively.
+
+(5) Other includes Brazil, Indonesia, Malaysia, Singapore and Thailand headquartered companies which, in aggregate, were less than 1% of total revenue for all periods presented.
+
+Revenue from sales to customers headquartered outside of the United States accounted for 37% and 33% of total revenue for the third quarter and first nine months of fiscal year 2027, respectively, and 31% and 34% of total revenue for the third quarter and first nine months of fiscal year 2026, respectively.
+
+For the third quarter of fiscal year 2027, three direct customers represented 14%, 11%, and 11% of total revenue, all of which were primarily attributable to the Compute & Networking segment. For the first nine months of fiscal year 2027, four direct customers represented 13%, 12%, 12%, and 11% of total revenue, all of which were primarily attributable to the Compute & Networking segment.
+
+For the third quarter of fiscal year 2026, four direct customers represented 22%, 15%, 13%, and 11% of total revenue, all of which were primarily attributable to the Compute & Networking segment. For the first nine months of fiscal year 2026, two direct customers represented 21% and 13% of total revenue, both of which were primarily attributable to the Compute & Networking segment.
+
+In the first quarter of fiscal year 2027, we changed our presentation of revenue by market platform, and the comparable periods were recast. During the second quarter of fiscal year 2027, we reclassified a company from AI Clouds, Industrial, & Enterprise (ACIE) to Hyperscale due to a change in its business model and recast the prior period revenue associated with this company.
+
+Notes to Condensed Consolidated Financial Statements (Continued)
+
+(Unaudited)
+
+| | Three Months Ended | | Nine Months Ended | |
+| --- | --- | --- | --- | --- |
+| | Oct 25, 2026 | Oct 26, 2025 | Oct 25, 2026 | Oct 26, 2025 |
+| | (In millions) | | | |
+| Revenue by Market Platform | | | | |
+| Data Center | $107,610 | $51,215 | $271,879 | $131,423 |
+| Hyperscale | 60,136 | 35,140 | 151,897 | 81,568 |
+| AI Clouds, Industrial, & Enterprise | 47,474 | 16,075 | 119,982 | 49,855 |
+| Edge Computing | 8,234 | 5,791 | 21,802 | 16,388 |
+| Total revenue | $115,844 | $57,006 | $293,681 | $147,811 |
+
+Note 14 - Leases
+
+Our lease obligations primarily consist of operating leases for our data centers and offices, with lease periods expiring between fiscal years 2027 and 2075.
+
+Future minimum lease obligations under our non-cancelable lease agreements as of October 25, 2026, were as follows:
+
+| | Operating Lease Obligations |
+| --- | --- |
+| | (In millions) |
+| Fiscal Year: | |
+| Remainder of 2027 | $213 |
+| 2028 | 810 |
+| 2029 | 810 |
+| 2030 | 750 |
+| 2031 | 685 |
+| 2032 and thereafter | 5,165 |
+| Total | 8,433 |
+| Less imputed interest | 2,091 |
+| Present value of net future minimum lease payments | 6,342 |
+| Less short-term operating lease liabilities | 565 |
+| Long-term operating lease liabilities | $5,777 |
+
+As of October 25, 2026, our operating leases had a weighted average remaining lease term of 11.1 years and a weighted average discount rate of 4.84%. As of January 25, 2026, our operating leases had a weighted average remaining lease term of 8.8 years and a weighted average discount rate of 4.38%.
+
+Operating lease costs were $ 234 million and $ 122 million for the third quarter, and $ 614 million and $ 332 million for the first nine months, of fiscal years 2027 and 2026, respectively. Short-term, variable, and finance lease costs for the third quarter and first nine months of fiscal years 2027 and 2026 were not significant.
+
+Other information related to leases was as follows:
+
+| | Nine Months Ended | |
+| --- | --- | --- |
+| | Oct 25, 2026 | Oct 26, 2025 |
+| | (In millions) | |
+| Supplemental cash flows information | | |
+| Operating cash flow used for operating leases | $731 | $301 |
+| Operating lease assets obtained in exchange for lease obligations | $3,950 | $752 |
+
+(Unaudited)
+
+Note 15 - Poolside, Inc.
+
+In August 2026, we entered into a non-exclusive license agreement with Poolside, Inc. and hired certain employees. Total consideration was $ 6.6 billion, of which $ 4.0 billion is payable through November 2027 and accrued as a liability, net of imputed interest, on our Condensed Consolidated Balance Sheet. We recognized $ 5.3 billion of goodwill and a $ 1.2 billion developed technology intangible asset with a five-year useful life. The goodwill, which is primarily tax deductible, is attributable to the assembled workforce and future development of the licensed technology.
+
+Note 16 - 
+
+Pending Business Combination
+
+In September 2026, we entered into an agreement to acquire Hugging Face, Inc., or Hugging Face, which operates a platform and community for developing, sharing, and deploying open-source models, datasets, and applications. The agreement provides for a cash purchase price of approximately $ 11.9 billion payable to Hugging Face stockholders, subject to certain adjustments and the satisfaction or waiver of closing conditions, including the receipt of required regulatory approvals.
+
+Forward-Looking Statements
+
+This Quarterly Report on Form 10-Q contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, which are subject to the “safe harbor” created by those sections based on management’s beliefs and assumptions and on information currently available to management. In some cases, you can identify forward-looking statements by terms such as “may,” “will,” “should,” “could,” “goal,” “would,” “expect,” “plan,” “anticipate,” “believe,” “estimate,” “project,” “predict,” “potential” and similar expressions intended to identify forward-looking statements. These statements involve known and unknown risks, uncertainties and other factors, which may cause our actual results, performance, time frames or achievements to be materially different from any future results, performance, time frames or achievements expressed or implied by the forward-looking statements. We discuss many of these risks, uncertainties and other factors in this Quarterly Report on Form 10-Q and our Annual Report on Form 10-K for the fiscal year ended January 25, 2026 in greater detail under the heading “Risk Factors” of such reports. Given these risks, uncertainties, and other factors, you should not place undue reliance on these forward-looking statements. Also, these forward-looking statements represent our estimates and assumptions only as of the date of this filing. You should read this Quarterly Report on Form 10-Q completely and understand that our actual future results may be materially different from what we expect. We hereby qualify our forward-looking statements by these cautionary statements. Except as required by law, we assume no obligation to update these forward-looking statements publicly, or to update the reasons actual results could differ materially from those anticipated in these forward-looking statements, even if new information becomes available in the future.
+
+All references to “NVIDIA,” “we,” “us,” “our” or the “Company” mean NVIDIA Corporation and its subsidiaries.
+
+In addition, statements that “we believe” and similar statements reflect our beliefs and opinions on the relevant subject. These statements are based upon information available to us as of the filing date of this Quarterly Report on Form 10-Q, and while we believe such information forms a reasonable basis for such statements, such information may be limited or incomplete, and our statements should not be read to indicate that we have conducted an exhaustive inquiry into, or review of, all potentially available relevant information. These statements are inherently uncertain, and investors are cautioned not to unduly rely upon these statements.
+
+The following discussion and analysis of our financial condition and results of operations should be read in conjunction with the risk factors set forth in Item 1A. “Risk Factors” of our Annual Report on Form 10-K for the fiscal year ended January 25, 2026 and Part II, Item 1A. “Risk Factors” of this Quarterly Report on Form 10-Q and our Condensed Consolidated Financial Statements and related Notes thereto, as well as other cautionary statements and risks described elsewhere in this Quarterly Report on Form 10-Q and our other filings with the SEC, before deciding to purchase, hold, or sell our securities.
+
+Our Company and Our Businesses
+
+NVIDIA pioneered accelerated computing to help solve the most challenging computational problems. Since our original focus on PC graphics, we have expanded to several other large and important computationally intensive fields. Fueled by the sustained demand for exceptional 3D graphics and the scale of the gaming market, NVIDIA has leveraged its GPU architecture to create platforms for scientific computing, AI, data science, autonomous vehicles, robotics, and digital twin applications. NVIDIA is now a data center-scale AI infrastructure company reshaping all industries.
+
+Our two operating segments are “Compute & Networking” and “Graphics.” Refer to Note 13 of the Notes to Condensed Consolidated Financial Statements in Part I, Item 1 of this Quarterly Report on Form 10-Q for additional information.
+
+Headquartered in Santa Clara, California, NVIDIA was incorporated in California in April 1993 and reincorporated in Delaware in April 1998.
+
+Recent Developments, Future Objectives, and Challenges
+
+Revenue growth in the third quarter and first nine months of fiscal year 2027 was driven by data center products for accelerated computing and AI solutions. Demand for Blackwell drove our growth, and, in our third quarter of fiscal year 2027, we commenced production shipments to customers of our next-generation Rubin systems.
+
+We continue to experience certain supply constraints. With demand continuing to outpace supply, we are working closely with our partners to accelerate capacity expansion across critical components, including wafers, substrates, and advanced packaging. Demand estimates for our products can be inaccurate and create volatility in our revenue or supply levels. To secure inventory and capacity to meet demand for the next several years, we have entered into significant commitments and may continue to enter into manufacturing and supply agreements for both current and future products, and we continue to expand our supplier base. The scale and size of our production needs and the complexity of producing our data center systems have caused and could in the future cause delays in production, challenges in 
+
+managing supply and demand, revenue volatility, quality issues, increased inventory provisions, decreases in product yields, higher material costs, and increased warranty costs. We have significantly increased our supply and capacity commitments to $390 billion and had $8 billion of prepaid assets with certain suppliers as of October 25, 2026, to meet future demand. Refer to Note 10 of the Notes to Condensed Consolidated Financial Statements in Part I, Item 1 of this Quarterly Report on Form 10-Q. Customers may defer purchasing new and existing architectures due to constraints on the availability of data center infrastructure, and limited capital to fund purchases. These factors could adversely affect the timing of our revenue and result in increased supply chain expenses.
+
+The availability of land, power, shell, and capital is crucial to support the buildout of a full data center inclusive of NVIDIA AI infrastructure by our customers and partners, and any shortage of these or other necessary resources could impact our future revenue and financial performance. Expanding land, power, and shell needs to meet demand is a complex, multi-year process that involves significant regulatory, technical, and construction challenges. In addition, access to capital can be particularly constrained for less-capitalized companies, which may face difficulties securing financing for large-scale infrastructure projects. We believe neoclouds and frontier labs have significant demand for training and inference compute and currently lack the ability to secure long-term infrastructure contracts and investment-grade financing capacity to secure the AI infrastructure necessary to grow. These limitations could delay customer and partner deployments or reduce the scale of accelerated computing and AI adoption and may impact the growth of our revenue. Recently, these challenges have elevated, and neoclouds in particular have experienced, and may continue to experience, delays or changes in planned capital raising and challenges securing land and power or completing data center infrastructure on schedule. If infrastructure buildouts are delayed or ready-for-service conditions are not satisfied, planned capacity may be delayed or unavailable, and we may not realize anticipated benefits. We have undertaken initiatives to address these challenges, including securing and providing guarantees of land, power, shell, and capacity of select data center infrastructure that customers require to deploy our products. We expect to focus our data center infrastructure initiatives on exceptional sites and apply the same discipline to these initiatives as we do to our supply chain management by securing critical inputs when we have visibility into customer demand and when doing so enables long-term productive capacity. In the third quarter of fiscal year 2027, we entered into guarantees of up to $105 billion for approximately 4.25 gigawatts at SB Energy’s PORTS-Pike campus in Ohio, which will exclusively host NVIDIA infrastructure under 20-year OpenAI leases, with our guarantee exposure declining as OpenAI pays rent. Our guarantees take effect as leases commence, which requires the project to be financed by SB Energy and the building and power infrastructure completed and commissioned. Our land, power, and shell commitments and guarantees may impact our financial results and are dependent on the performance of our customers and partners. Refer to Note 10 of the Notes to Condensed Consolidated Financial Statements in Part I, Item 1 of this Quarterly Report on Form 10-Q. We expect our large cloud service provider customers and investment-grade enterprises to continue to secure land, power, and shell commitments independently.
+
+We have made, and may continue to make, investments and commitments in our ecosystem to enhance our growth opportunities, cultivate our ecosystem, and strengthen our competitive position in frontier labs, infrastructure financiers, and other private companies. These include equity investments of $114 billion and equity investment commitments of $20 billion as of October 25, 2026. The funding, amount, and timing of certain of these equity investment commitments remain subject to specified contingencies, which could result in a reduction or elimination of a portion of the committed amounts. Subsequent to the end of the third quarter of fiscal year 2027 through December 7, 2026, $11 billion of new marketable and non-marketable investments were purchased or committed to.
+
+In the second quarter of fiscal year 2027, we introduced a new business model with certain select neocloud partners to enable broader access to our data center infrastructure products to serve AI startups, frontier labs, enterprises, research organizations, and sovereign customers. We believe these neocloud partners have strong customer demand and robust sales pipelines but are constrained by the large-scale infrastructure that is required to meet that demand. Through this model, we expect our neocloud partners will be able to deploy incremental NVIDIA AI infrastructure, enabling them to serve a broader set of customers and address expanding demand for AI compute. Under these agreements, neoclouds procure our data center infrastructure products, and we commit to cloud service agreements, which the neoclouds can unilaterally stop providing to us and sell to third-party customers at more advantageous rates. Our commitments, which are typically six years in duration, totaled $32 billion as of October 25, 2026, and decrease as capacity is used by third-party customers or by us for our research and development efforts. Our commitments are subject to certain contingencies, including the completion of neocloud infrastructure builds and satisfaction of applicable ready-for-service conditions, which may affect commitment timing and could result in the reduction or elimination of certain committed amounts. If certain criteria are met, we will participate in a revenue share generated by the neoclouds from third-party customers, which may contribute to revenue in the future. If market conditions change, it may negatively impact our financial results. Refer to Note 10 of the Notes to Condensed Consolidated Financial Statements in Part I, Item 1 of this Quarterly Report on Form 10-Q.
+
+In August 2026, we entered into memorandums of understanding with several large capital providers to establish independent financing platforms designed to mobilize more than $500 billion of third-party capital over time to support the deployment of AI infrastructure. These and other preliminary arrangements may not lead to definitive agreements. These arrangements are designed for our ecosystem partners and customers to build and gain access to AI infrastructure with the corresponding funding structures independently underwritten and provided by the capital 
+
+providers. At our option, we may provide limited residual-value support for a portion of specific projects, subject to disciplined risk management and project-by-project evaluation.
+
+In September 2026, we joined other technology companies in signing the voluntary White House Accord relating to internal controls, assessments, and oversight with respect to the training and deployment of frontier models.
+
+Open-source foundation models are rapidly growing in popularity with developers worldwide. We believe the demand for open-source foundation models and applications promotes the use of our products worldwide. If these models and applications are primarily deployed on competitors’ platforms, they could reduce demand for our offerings. In September 2026, we entered into an agreement to acquire Hugging Face for $11.9 billion, subject to certain adjustments, pending regulatory approval and certain closing conditions. Hugging Face operates a platform and community for developing, sharing, and deploying open-source models, datasets, and applications. Any regulatory control or other restriction that limits our ability to provide products and services that support third-party applications and models could have a material impact on our business, operating results, and financial condition.
+
+The U.S. government, or USG, granted licenses that allowed us to ship small amounts of H200 products to specific China-based customers, but such sales were restricted by the PRC government, and we were unable to sell all the products for which we have licenses. During the first nine months of fiscal year 2027, we incurred a $0.4 billion charge associated with H200 for excess inventory and purchase obligations, as the demand for H200 products diminished. After incurring that charge, we made a fraction of the allowed shipments under the USG’s H200 licensing program. Data Center Hopper products revenue to China during the quarter was $2.4 billion. The licenses required that the H200s go through an inspection process in the United States prior to any shipment to the customer. As a result, any H200s shipped under the licensing program were subject to a 25% tariff upon importation into the United States. We were unable to pass along any of the tariff to our customers. In November 2026, we announced that we are no longer shipping H200 into the China market. At present, we are not pursuing licenses to ship a successor to the H200 into the China market.
+
+The USG issued new export controls addressing remote access to advanced computing products, effective November 19, 2026. The new controls impose additional licensing requirements for certain transactions involving overseas data centers, including those operated by neoclouds, that provide access to significant computing capacity to specified foreign entities. The new export control rules also require a Bureau of Industry and Security, or BIS, license for exports and reexports to, and transfers within, Brazil, Indonesia, Malaysia, Singapore and Thailand of covered advanced computing products regardless of the end-use or end-user, unless a specified exclusion applies. In addition, the new controls may require data center operators to restrict or discontinue covered computing access by specified foreign entities if the required BIS authorization is not obtained. BIS has stated that a data center’s failure to obtain within a specific period such an authorization may result in “future export restrictions” being imposed against the data center. The rule also strengthens and creates new due diligence requirements, including the need to obtain sufficient information from foreign data centers about their customer diligence checks for direct or indirect ownership or control by persons in specified restricted jurisdictions. These requirements restrict covered sales and deployments of our products and impose additional compliance obligations. Restrictions on access to our products may accelerate adoption of competing technologies and permanently reduce our market share, even if restrictions are later eased. These and future changes to export controls or their implementation may make certain markets commercially inaccessible and materially adversely affect our competitive position, revenue, profitability and growth.
