@@ -1,0 +1,361 @@
+{
+  "ticker": "MSFT",
+  "company": "Microsoft Corporation",
+  "form": "10-Q",
+  "period_end": "2026-09-30",
+  "period_label": "quarter ended 2026-09-30",
+  "filed": "2026-10-28",
+  "sources": [
+    "quarterly report (10-Q, period 2026-09-30, accession 0001193125-26-436133, excerpt)",
+    "annual report (10-K, period 2026-06-30, accession 0001193125-26-323660, excerpt)",
+    "SEC XBRL companyfacts, CIK 0000789019"
+  ],
+  "metrics": [
+    {
+      "key": "revenue",
+      "name": "Revenue",
+      "current": "$92.3B",
+      "prior": "$77.7B",
+      "yoy": "+18.8%",
+      "status": "verified"
+    },
+    {
+      "key": "gross_profit",
+      "name": "Gross profit",
+      "current": "$62.6B",
+      "prior": "$53.6B",
+      "yoy": "+16.6%",
+      "status": "verified"
+    },
+    {
+      "key": "operating_income",
+      "name": "Operating income",
+      "current": "$45.9B",
+      "prior": "$38.0B",
+      "yoy": "+21.0%",
+      "status": "verified"
+    },
+    {
+      "key": "net_income",
+      "name": "Net income",
+      "current": "$36.6B",
+      "prior": "$27.7B",
+      "yoy": "+32.0%",
+      "status": "verified"
+    },
+    {
+      "key": "eps_diluted",
+      "name": "Diluted EPS",
+      "current": "$4.92",
+      "prior": "$3.72",
+      "yoy": "+32.3%",
+      "status": "verified"
+    },
+    {
+      "key": "cash",
+      "name": "Cash & equivalents (vs 2026-06-30)",
+      "current": "$20.3B",
+      "prior": "$20.9B",
+      "yoy": "-3.1%",
+      "status": "verified"
+    },
+    {
+      "key": "total_debt",
+      "name": "Total debt (vs 2026-06-30)",
+      "current": "$35.5B",
+      "prior": "$40.3B",
+      "yoy": "-11.9%",
+      "status": "verified"
+    },
+    {
+      "key": "gross_margin",
+      "name": "Gross margin",
+      "current": "67.8%",
+      "prior": "69.0%",
+      "yoy": "-1.2 pp",
+      "change": "-1.2 pp",
+      "status": "derived"
+    },
+    {
+      "key": "operating_margin",
+      "name": "Operating margin",
+      "current": "49.8%",
+      "prior": "48.9%",
+      "yoy": "+0.9 pp",
+      "change": "+0.9 pp",
+      "status": "derived"
+    },
+    {
+      "key": "net_margin",
+      "name": "Net margin",
+      "current": "39.7%",
+      "prior": "35.7%",
+      "yoy": "+4.0 pp",
+      "change": "+4.0 pp",
+      "status": "derived"
+    }
+  ],
+  "verification": {
+    "total": 20,
+    "matched": 20,
+    "mismatched": 0,
+    "unverified": 0,
+    "flags": [],
+    "gate": "high"
+  },
+  "movers": [
+    "Agents and Infra revenue: +25% year over year",
+    "Devices and Consumer revenue: -3% year over year"
+  ],
+  "risks": [
+    {
+      "category": "Cybersecurity & technology",
+      "title": "Cyberattacks and security vulnerabilities could lead to reduced revenue, increased costs, liability claims, or harm to our reputation or competitive...",
+      "why": "already materialising; echoed in MD&A (position, revenue, security); listed early"
+    },
+    {
+      "category": "Regulatory & legal",
+      "title": "Abuse of our platforms may harm our reputation or user engagement.",
+      "why": "already materialising"
+    },
+    {
+      "category": "Competition & demand",
+      "title": "The competitive pressures described above may cause decreased sales volumes, price reductions, and/or increased operating costs, such as for research...",
+      "why": "echoed in MD&A (development, marketing, research); listed early"
+    },
+    {
+      "category": "Competition & demand",
+      "title": "We face intense competition across all markets for our products and services, which could adversely affect our results of operations.",
+      "why": "listed early"
+    }
+  ],
+  "guidance": [
+    {
+      "text": "We expect existing cash, cash equivalents, short-term investments, cash flows from operations, and access to capital markets to continue to be sufficient to fund our operating activities and cash commitments for investing and...",
+      "source": "10-Q MD&A",
+      "implied": ""
+    },
+    {
+      "text": "Microsoft is a major investor in OpenAI and will continue to receive revenue-sharing payments.",
+      "source": "10-Q MD&A",
+      "implied": ""
+    },
+    {
+      "text": "The investments we are making in cloud and datacenter infrastructure and devices will continue to increase our operating costs and may decrease our operating margins.",
+      "source": "10-Q MD&A",
+      "implied": ""
+    }
+  ],
+  "watch": [
+    "Operating margin 49.8% (+0.9 pp year over year).",
+    "Net income +32.0% vs revenue +18.8% year over year: profit grew faster than sales.",
+    "Total debt $35.5B against cash and equivalents $20.3B (marketable securities are not counted here).",
+    "Coverage: 10-Q (period 2026-09-30) and 10-K (period 2026-06-30) are excerpts (about the first 100,000 characters), so later parts of the filing were not read.",
+    "Coverage: no explicit numeric guidance in the retrieved documents; only qualitative outlook language."
+  ],
+  "notes": [
+    "offline sample: 2 documents and a trimmed XBRL facts file"
+  ],
+  "checks": [
+    {
+      "metric": "Revenue (current)",
+      "kind": "table_vs_xbrl",
+      "text_value": 92279000000.0,
+      "xbrl_value": 92279000000.0,
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "status": "match",
+      "note": "92,279M in text = 92,279M in XBRL (RevenueFromContractWithCustomerExcludingAssessedTax, 10-Q filed 2026-10-28)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Revenue (prior-year)",
+      "kind": "table_vs_xbrl",
+      "text_value": 77673000000.0,
+      "xbrl_value": 77673000000.0,
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "status": "match",
+      "note": "77,673M in text = 77,673M in XBRL (RevenueFromContractWithCustomerExcludingAssessedTax, 10-Q filed 2026-10-28)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Gross profit (current)",
+      "kind": "table_vs_xbrl",
+      "text_value": 62559000000.0,
+      "xbrl_value": 62559000000.0,
+      "tag": "GrossProfit",
+      "status": "match",
+      "note": "62,559M in text = 62,559M in XBRL (GrossProfit, 10-Q filed 2026-10-28)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Gross profit (prior-year)",
+      "kind": "table_vs_xbrl",
+      "text_value": 53630000000.0,
+      "xbrl_value": 53630000000.0,
+      "tag": "GrossProfit",
+      "status": "match",
+      "note": "53,630M in text = 53,630M in XBRL (GrossProfit, 10-Q filed 2026-10-28)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Operating income (current)",
+      "kind": "table_vs_xbrl",
+      "text_value": 45915000000.0,
+      "xbrl_value": 45915000000.0,
+      "tag": "OperatingIncomeLoss",
+      "status": "match",
+      "note": "45,915M in text = 45,915M in XBRL (OperatingIncomeLoss, 10-Q filed 2026-10-28)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Operating income (prior-year)",
+      "kind": "table_vs_xbrl",
+      "text_value": 37961000000.0,
+      "xbrl_value": 37961000000.0,
+      "tag": "OperatingIncomeLoss",
+      "status": "match",
+      "note": "37,961M in text = 37,961M in XBRL (OperatingIncomeLoss, 10-Q filed 2026-10-28)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Net income (current)",
+      "kind": "table_vs_xbrl",
+      "text_value": 36629000000.0,
+      "xbrl_value": 36629000000.0,
+      "tag": "NetIncomeLoss",
+      "status": "match",
+      "note": "36,629M in text = 36,629M in XBRL (NetIncomeLoss, 10-Q filed 2026-10-28)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Net income (prior-year)",
+      "kind": "table_vs_xbrl",
+      "text_value": 27747000000.0,
+      "xbrl_value": 27747000000.0,
+      "tag": "NetIncomeLoss",
+      "status": "match",
+      "note": "27,747M in text = 27,747M in XBRL (NetIncomeLoss, 10-Q filed 2026-10-28)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Diluted EPS (current)",
+      "kind": "table_vs_xbrl",
+      "text_value": 4.92,
+      "xbrl_value": 4.92,
+      "tag": "EarningsPerShareDiluted",
+      "status": "match",
+      "note": "4.92 in text = 4.92 in XBRL (EarningsPerShareDiluted, 10-Q filed 2026-10-28)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Diluted EPS (prior-year)",
+      "kind": "table_vs_xbrl",
+      "text_value": 3.72,
+      "xbrl_value": 3.72,
+      "tag": "EarningsPerShareDiluted",
+      "status": "match",
+      "note": "3.72 in text = 3.72 in XBRL (EarningsPerShareDiluted, 10-Q filed 2026-10-28)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Cash & equivalents (current)",
+      "kind": "table_vs_xbrl",
+      "text_value": 20281000000.0,
+      "xbrl_value": 20281000000.0,
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "status": "match",
+      "note": "20,281M in text = 20,281M in XBRL (CashAndCashEquivalentsAtCarryingValue, 10-Q filed 2026-10-28)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Cash & equivalents (prior-year)",
+      "kind": "table_vs_xbrl",
+      "text_value": 20935000000.0,
+      "xbrl_value": 20935000000.0,
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "status": "match",
+      "note": "20,935M in text = 20,935M in XBRL (CashAndCashEquivalentsAtCarryingValue, 10-Q filed 2026-10-28)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Long-term debt (non-current) (current)",
+      "kind": "table_vs_xbrl",
+      "text_value": 31090000000.0,
+      "xbrl_value": 31090000000.0,
+      "tag": "LongTermDebtNoncurrent",
+      "status": "match",
+      "note": "31,090M in text = 31,090M in XBRL (LongTermDebtNoncurrent, 10-Q filed 2026-10-28)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Long-term debt (non-current) (prior-year)",
+      "kind": "table_vs_xbrl",
+      "text_value": 31067000000.0,
+      "xbrl_value": 31067000000.0,
+      "tag": "LongTermDebtNoncurrent",
+      "status": "match",
+      "note": "31,067M in text = 31,067M in XBRL (LongTermDebtNoncurrent, 10-Q filed 2026-10-28)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Total debt (current)",
+      "kind": "table_vs_xbrl",
+      "text_value": 35481000000.0,
+      "xbrl_value": 35481000000.0,
+      "tag": "LongTermDebtCurrent+LongTermDebtNoncurrent",
+      "status": "match",
+      "note": "35,481M in text = 35,481M in XBRL (sum of LongTermDebtCurrent, LongTermDebtNoncurrent)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Total debt (prior-year)",
+      "kind": "table_vs_xbrl",
+      "text_value": 40294000000.0,
+      "xbrl_value": 40294000000.0,
+      "tag": "LongTermDebtCurrent+LongTermDebtNoncurrent",
+      "status": "match",
+      "note": "40,294M in text = 40,294M in XBRL (sum of LongTermDebtCurrent, LongTermDebtNoncurrent)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Revenue YoY % as stated",
+      "kind": "reported_yoy_vs_xbrl",
+      "text_value": 19.0,
+      "xbrl_value": 18.804475171552536,
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "status": "match",
+      "note": "stated +19% vs +18.8% computed from XBRL (table row 'Revenue', change column)",
+      "unit": "%"
+    },
+    {
+      "metric": "Gross profit YoY % as stated",
+      "kind": "reported_yoy_vs_xbrl",
+      "text_value": 17.0,
+      "xbrl_value": 16.64926347193735,
+      "tag": "GrossProfit",
+      "status": "match",
+      "note": "stated +17% vs +16.6% computed from XBRL (table row 'Gross margin', change column)",
+      "unit": "%"
+    },
+    {
+      "metric": "Operating income YoY % as stated",
+      "kind": "reported_yoy_vs_xbrl",
+      "text_value": 21.0,
+      "xbrl_value": 20.95308342772846,
+      "tag": "OperatingIncomeLoss",
+      "status": "match",
+      "note": "stated +21% vs +21.0% computed from XBRL (table row 'Operating income', change column)",
+      "unit": "%"
+    },
+    {
+      "metric": "Net income YoY % as stated",
+      "kind": "reported_yoy_vs_xbrl",
+      "text_value": 32.0,
+      "xbrl_value": 32.0106678199445,
+      "tag": "NetIncomeLoss",
+      "status": "match",
+      "note": "stated +32% vs +32.0% computed from XBRL (table row 'Net income', change column)",
+      "unit": "%"
+    }
+  ]
+}

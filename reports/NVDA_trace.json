@@ -1,0 +1,262 @@
+{
+  "ticker": "NVDA",
+  "tool_version": "0.1.0",
+  "origin": "sample",
+  "writer": "MOCK writer (deterministic extractive template; no LLM was called)",
+  "started_at_utc": "2026-12-12T10:41:05+00:00",
+  "finished_at_utc": "2026-12-12T10:41:05+00:00",
+  "plan": [
+    {
+      "id": "load",
+      "tool": "load_documents",
+      "goal": "Fetch the filings and XBRL facts for the ticker",
+      "needs": []
+    },
+    {
+      "id": "sections",
+      "tool": "locate_sections",
+      "goal": "Find Risk Factors, MD&A and Outlook text",
+      "needs": [
+        "load"
+      ]
+    },
+    {
+      "id": "metrics",
+      "tool": "extract_metrics",
+      "goal": "Read revenue, margins, net income, EPS, cash and debt from the statements",
+      "needs": [
+        "load"
+      ]
+    },
+    {
+      "id": "xbrl",
+      "tool": "index_xbrl",
+      "goal": "Index the XBRL companyfacts for verified numbers",
+      "needs": [
+        "load"
+      ]
+    },
+    {
+      "id": "claims",
+      "tool": "extract_claims",
+      "goal": "Collect percentages and amounts the filing states in words",
+      "needs": [
+        "sections"
+      ]
+    },
+    {
+      "id": "crosscheck",
+      "tool": "cross_check",
+      "goal": "Compare text numbers with XBRL and flag mismatches",
+      "needs": [
+        "metrics",
+        "xbrl",
+        "claims"
+      ]
+    },
+    {
+      "id": "risks",
+      "tool": "rank_risks",
+      "goal": "Split Risk Factors into items and rank them",
+      "needs": [
+        "sections"
+      ]
+    },
+    {
+      "id": "guidance",
+      "tool": "extract_guidance",
+      "goal": "Pull guidance and outlook statements",
+      "needs": [
+        "sections"
+      ]
+    },
+    {
+      "id": "movers",
+      "tool": "find_movers",
+      "goal": "Find the revenue lines that moved most year over year",
+      "needs": [
+        "sections"
+      ]
+    },
+    {
+      "id": "gate",
+      "tool": "quality_gate",
+      "goal": "Decide how far the output can be trusted",
+      "needs": [
+        "crosscheck",
+        "risks",
+        "guidance"
+      ]
+    },
+    {
+      "id": "write",
+      "tool": "write_brief",
+      "goal": "Write the one-page brief from verified facts only",
+      "needs": [
+        "gate",
+        "movers"
+      ]
+    },
+    {
+      "id": "charts",
+      "tool": "make_charts",
+      "goal": "Render the dashboard chart",
+      "needs": [
+        "write"
+      ]
+    },
+    {
+      "id": "save",
+      "tool": "save_outputs",
+      "goal": "Save brief, fact sheet and trace",
+      "needs": [
+        "write"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "step_id": "load",
+      "tool": "load_documents",
+      "status": "ok",
+      "started_at": "2026-12-12T10:41:05+00:00",
+      "duration_ms": 0,
+      "summary": "NVIDIA Corporation: 10-Q(primary, excerpt), 10-K(risk, excerpt), 8-K(earnings); origin=sample",
+      "detail": {
+        "documents": 3,
+        "origin": "sample"
+      }
+    },
+    {
+      "step_id": "sections",
+      "tool": "locate_sections",
+      "status": "ok",
+      "started_at": "2026-12-12T10:41:05+00:00",
+      "duration_ms": 2,
+      "summary": "found 3 sections",
+      "detail": {
+        "sections": {
+          "10-Q MD&A": 13983,
+          "10-K Risk Factors": 40771,
+          "8-K Outlook": 647
+        }
+      }
+    },
+    {
+      "step_id": "metrics",
+      "tool": "extract_metrics",
+      "status": "ok",
+      "started_at": "2026-12-12T10:41:05+00:00",
+      "duration_ms": 2,
+      "summary": "8 metrics: revenue, gross_profit, operating_income, net_income, eps_diluted, cash, long_term_debt, total_debt",
+      "detail": {
+        "period_end": "2026-10-25"
+      }
+    },
+    {
+      "step_id": "xbrl",
+      "tool": "index_xbrl",
+      "status": "ok",
+      "started_at": "2026-12-12T10:41:05+00:00",
+      "duration_ms": 0,
+      "summary": "XBRL index for NVIDIA CORP (CIK 1045810)",
+      "detail": {}
+    },
+    {
+      "step_id": "claims",
+      "tool": "extract_claims",
+      "status": "ok",
+      "started_at": "2026-12-12T10:41:05+00:00",
+      "duration_ms": 3,
+      "summary": "1 stated figures to verify",
+      "detail": {
+        "metrics": [
+          "revenue"
+        ]
+      }
+    },
+    {
+      "step_id": "crosscheck",
+      "tool": "cross_check",
+      "status": "ok",
+      "started_at": "2026-12-12T10:41:05+00:00",
+      "duration_ms": 0,
+      "summary": "18 match, 0 mismatch, 0 unverified",
+      "detail": {
+        "match": 18,
+        "mismatch": 0,
+        "unverified": 0
+      }
+    },
+    {
+      "step_id": "risks",
+      "tool": "rank_risks",
+      "status": "ok",
+      "started_at": "2026-12-12T10:41:05+00:00",
+      "duration_ms": 7,
+      "summary": "23 risks parsed from the 10-K, top 5 ranked",
+      "detail": {
+        "parsed": 23,
+        "top_score": 6.02
+      }
+    },
+    {
+      "step_id": "guidance",
+      "tool": "extract_guidance",
+      "status": "ok",
+      "started_at": "2026-12-12T10:41:05+00:00",
+      "duration_ms": 3,
+      "summary": "6 statements (2 quantitative)",
+      "detail": {}
+    },
+    {
+      "step_id": "movers",
+      "tool": "find_movers",
+      "status": "ok",
+      "started_at": "2026-12-12T10:41:05+00:00",
+      "duration_ms": 1,
+      "summary": "2 revenue lines with a stated YoY change",
+      "detail": {}
+    },
+    {
+      "step_id": "gate",
+      "tool": "quality_gate",
+      "status": "ok",
+      "started_at": "2026-12-12T10:41:05+00:00",
+      "duration_ms": 0,
+      "summary": "grade=high; 1 coverage note(s)",
+      "detail": {
+        "mismatches": 0
+      }
+    },
+    {
+      "step_id": "write",
+      "tool": "write_brief",
+      "status": "ok",
+      "started_at": "2026-12-12T10:41:05+00:00",
+      "duration_ms": 0,
+      "summary": "brief written by MOCK writer (deterministic extractive template; no LLM was called)",
+      "detail": {
+        "words": 686
+      }
+    },
+    {
+      "step_id": "charts",
+      "tool": "make_charts",
+      "status": "ok",
+      "started_at": "2026-12-12T10:41:05+00:00",
+      "duration_ms": 373,
+      "summary": "wrote NVDA_dashboard.png",
+      "detail": {}
+    },
+    {
+      "step_id": "save",
+      "tool": "save_outputs",
+      "status": "ok",
+      "started_at": "2026-12-12T10:41:05+00:00",
+      "duration_ms": 0,
+      "summary": "wrote NVDA_brief.md and NVDA_factsheet.json",
+      "detail": {}
+    }
+  ]
+}

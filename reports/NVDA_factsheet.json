@@ -1,0 +1,351 @@
+{
+  "ticker": "NVDA",
+  "company": "NVIDIA Corporation",
+  "form": "10-Q",
+  "period_end": "2026-10-25",
+  "period_label": "quarter ended 2026-10-25",
+  "filed": "2026-12-09",
+  "sources": [
+    "quarterly report (10-Q, period 2026-10-25, accession 0001045810-26-000101, excerpt)",
+    "annual report (10-K, period 2026-01-25, accession 0001045810-26-000021, excerpt)",
+    "earnings release (8-K, period 2026-10-25, accession 0001045810-26-000088)",
+    "SEC XBRL companyfacts, CIK 0001045810"
+  ],
+  "metrics": [
+    {
+      "key": "revenue",
+      "name": "Revenue",
+      "current": "$115.8B",
+      "prior": "$57.0B",
+      "yoy": "+103.2%",
+      "status": "verified"
+    },
+    {
+      "key": "gross_profit",
+      "name": "Gross profit",
+      "current": "$86.7B",
+      "prior": "$41.8B",
+      "yoy": "+107.1%",
+      "status": "verified"
+    },
+    {
+      "key": "operating_income",
+      "name": "Operating income",
+      "current": "$77.5B",
+      "prior": "$36.0B",
+      "yoy": "+115.3%",
+      "status": "verified"
+    },
+    {
+      "key": "net_income",
+      "name": "Net income",
+      "current": "$65.3B",
+      "prior": "$31.9B",
+      "yoy": "+104.6%",
+      "status": "verified"
+    },
+    {
+      "key": "eps_diluted",
+      "name": "Diluted EPS",
+      "current": "$2.70",
+      "prior": "$1.30",
+      "yoy": "+107.7%",
+      "status": "verified"
+    },
+    {
+      "key": "cash",
+      "name": "Cash & equivalents (vs 2026-01-25)",
+      "current": "$29.1B",
+      "prior": "$10.6B",
+      "yoy": "+174.3%",
+      "status": "verified"
+    },
+    {
+      "key": "total_debt",
+      "name": "Total debt (vs 2026-01-25)",
+      "current": "$32.4B",
+      "prior": "$8.5B",
+      "yoy": "+282.3%",
+      "status": "verified"
+    },
+    {
+      "key": "gross_margin",
+      "name": "Gross margin",
+      "current": "74.8%",
+      "prior": "73.4%",
+      "yoy": "+1.4 pp",
+      "change": "+1.4 pp",
+      "status": "derived"
+    },
+    {
+      "key": "operating_margin",
+      "name": "Operating margin",
+      "current": "66.9%",
+      "prior": "63.2%",
+      "yoy": "+3.7 pp",
+      "change": "+3.7 pp",
+      "status": "derived"
+    },
+    {
+      "key": "net_margin",
+      "name": "Net margin",
+      "current": "56.4%",
+      "prior": "56.0%",
+      "yoy": "+0.4 pp",
+      "change": "+0.4 pp",
+      "status": "derived"
+    }
+  ],
+  "verification": {
+    "total": 18,
+    "matched": 18,
+    "mismatched": 0,
+    "unverified": 0,
+    "flags": [],
+    "gate": "high"
+  },
+  "movers": [
+    "Data Center revenue: +110% year over year",
+    "Edge Computing revenue: +42% year over year"
+  ],
+  "risks": [
+    {
+      "category": "Cybersecurity & technology",
+      "title": "Product, system security, and data protection incidents or breaches, as well as cyber-attacks, could disrupt our operations, reduce our expected...",
+      "why": "'material adverse' x1; severity wording in headline; already materialising"
+    },
+    {
+      "category": "Supply chain & operations",
+      "title": "Long manufacturing lead times and uncertain supply and capacity availability, combined with a failure to estimate customer demand accurately, has led...",
+      "why": "'material adverse' x1; already materialising; echoed in MD&A (capacity, customer, demand)"
+    },
+    {
+      "category": "Competition & demand",
+      "title": "Defects in our products have caused and could cause us to incur significant expenses to remediate, which can damage our reputation and cause us to...",
+      "why": "severity wording in headline; already materialising"
+    },
+    {
+      "category": "Competition & demand",
+      "title": "A significant amount of our revenue stems from a limited number of partners and distributors and we have a concentration of sales to customers who...",
+      "why": "severity wording in headline; echoed in MD&A (limited, partners, purchase); summary line only"
+    },
+    {
+      "category": "Regulatory & legal",
+      "title": "We are subject to complex laws, rules, regulations, and political and other actions, including restrictions on the export of our products, which may...",
+      "why": "echoed in MD&A (complex, export, restrictions); summary line only"
+    }
+  ],
+  "guidance": [
+    {
+      "text": "GAAP and non-GAAP gross margins are expected to be between 71.0% and 72.0%.",
+      "source": "8-K Outlook",
+      "implied": ""
+    },
+    {
+      "text": "Revenue is expected to be $130.0 billion, plus or minus 3%.",
+      "source": "8-K Outlook",
+      "implied": "Implied midpoint $130.0B vs $115.8B in the latest quarter (+12.2%)."
+    },
+    {
+      "text": "For the full year fiscal 2027, NVIDIA expects GAAP and non-GAAP tax rates to be between 16.0% and 18.0%, excluding any discrete items and material changes to NVIDIA\u2019s tax environment.",
+      "source": "8-K Outlook",
+      "implied": ""
+    },
+    {
+      "text": "GAAP and non-GAAP operating expenses are expected to be approximately $11.0 billion and $10.7 billion, respectively.",
+      "source": "8-K Outlook",
+      "implied": ""
+    }
+  ],
+  "watch": [
+    "Operating margin 66.9% (+3.7 pp year over year).",
+    "Net income +104.6% vs revenue +103.2% year over year: profit grew faster than sales.",
+    "Total debt $32.4B against cash and equivalents $29.1B (marketable securities are not counted here).",
+    "Coverage: 10-Q (period 2026-10-25) and 10-K (period 2026-01-25) are excerpts (about the first 100,000 characters), so later parts of the filing were not read."
+  ],
+  "notes": [
+    "offline sample: 3 documents and a trimmed XBRL facts file"
+  ],
+  "checks": [
+    {
+      "metric": "Revenue (current)",
+      "kind": "table_vs_xbrl",
+      "text_value": 115844000000.0,
+      "xbrl_value": 115844000000.0,
+      "tag": "Revenues",
+      "status": "match",
+      "note": "115,844M in text = 115,844M in XBRL (Revenues, 10-Q filed 2026-12-09)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Revenue (prior-year)",
+      "kind": "table_vs_xbrl",
+      "text_value": 57006000000.0,
+      "xbrl_value": 57006000000.0,
+      "tag": "Revenues",
+      "status": "match",
+      "note": "57,006M in text = 57,006M in XBRL (Revenues, 10-Q filed 2026-12-09)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Gross profit (current)",
+      "kind": "table_vs_xbrl",
+      "text_value": 86676000000.0,
+      "xbrl_value": 86676000000.0,
+      "tag": "GrossProfit",
+      "status": "match",
+      "note": "86,676M in text = 86,676M in XBRL (GrossProfit, 10-Q filed 2026-12-09)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Gross profit (prior-year)",
+      "kind": "table_vs_xbrl",
+      "text_value": 41849000000.0,
+      "xbrl_value": 41849000000.0,
+      "tag": "GrossProfit",
+      "status": "match",
+      "note": "41,849M in text = 41,849M in XBRL (GrossProfit, 10-Q filed 2026-12-09)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Operating income (current)",
+      "kind": "table_vs_xbrl",
+      "text_value": 77520000000.0,
+      "xbrl_value": 77520000000.0,
+      "tag": "OperatingIncomeLoss",
+      "status": "match",
+      "note": "77,520M in text = 77,520M in XBRL (OperatingIncomeLoss, 10-Q filed 2026-12-09)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Operating income (prior-year)",
+      "kind": "table_vs_xbrl",
+      "text_value": 36010000000.0,
+      "xbrl_value": 36010000000.0,
+      "tag": "OperatingIncomeLoss",
+      "status": "match",
+      "note": "36,010M in text = 36,010M in XBRL (OperatingIncomeLoss, 10-Q filed 2026-12-09)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Net income (current)",
+      "kind": "table_vs_xbrl",
+      "text_value": 65287000000.0,
+      "xbrl_value": 65287000000.0,
+      "tag": "NetIncomeLoss",
+      "status": "match",
+      "note": "65,287M in text = 65,287M in XBRL (NetIncomeLoss, 10-Q filed 2026-12-09)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Net income (prior-year)",
+      "kind": "table_vs_xbrl",
+      "text_value": 31910000000.0,
+      "xbrl_value": 31910000000.0,
+      "tag": "NetIncomeLoss",
+      "status": "match",
+      "note": "31,910M in text = 31,910M in XBRL (NetIncomeLoss, 10-Q filed 2026-12-09)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Diluted EPS (current)",
+      "kind": "table_vs_xbrl",
+      "text_value": 2.7,
+      "xbrl_value": 2.7,
+      "tag": "EarningsPerShareDiluted",
+      "status": "match",
+      "note": "2.70 in text = 2.70 in XBRL (EarningsPerShareDiluted, 10-Q filed 2026-12-09)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Diluted EPS (prior-year)",
+      "kind": "table_vs_xbrl",
+      "text_value": 1.3,
+      "xbrl_value": 1.3,
+      "tag": "EarningsPerShareDiluted",
+      "status": "match",
+      "note": "1.30 in text = 1.30 in XBRL (EarningsPerShareDiluted, 10-Q filed 2026-12-09)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Cash & equivalents (current)",
+      "kind": "table_vs_xbrl",
+      "text_value": 29089000000.0,
+      "xbrl_value": 29089000000.0,
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "status": "match",
+      "note": "29,089M in text = 29,089M in XBRL (CashAndCashEquivalentsAtCarryingValue, 10-Q filed 2026-12-09)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Cash & equivalents (prior-year)",
+      "kind": "table_vs_xbrl",
+      "text_value": 10605000000.0,
+      "xbrl_value": 10605000000.0,
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "status": "match",
+      "note": "10,605M in text = 10,605M in XBRL (CashAndCashEquivalentsAtCarryingValue, 10-Q filed 2026-12-09)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Long-term debt (non-current) (current)",
+      "kind": "table_vs_xbrl",
+      "text_value": 32371000000.0,
+      "xbrl_value": 32371000000.0,
+      "tag": "LongTermDebtNoncurrent",
+      "status": "match",
+      "note": "32,371M in text = 32,371M in XBRL (LongTermDebtNoncurrent, 10-Q filed 2026-12-09)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Long-term debt (non-current) (prior-year)",
+      "kind": "table_vs_xbrl",
+      "text_value": 7469000000.0,
+      "xbrl_value": 7469000000.0,
+      "tag": "LongTermDebtNoncurrent",
+      "status": "match",
+      "note": "7,469M in text = 7,469M in XBRL (LongTermDebtNoncurrent, 10-Q filed 2026-12-09)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Total debt (current)",
+      "kind": "table_vs_xbrl",
+      "text_value": 32371000000.0,
+      "xbrl_value": 32371000000.0,
+      "tag": "LongTermDebtCurrent+LongTermDebtNoncurrent",
+      "status": "match",
+      "note": "32,371M in text = 32,371M in XBRL (sum of LongTermDebtCurrent, LongTermDebtNoncurrent)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Total debt (prior-year)",
+      "kind": "table_vs_xbrl",
+      "text_value": 8468000000.0,
+      "xbrl_value": 8468000000.0,
+      "tag": "LongTermDebtCurrent+LongTermDebtNoncurrent",
+      "status": "match",
+      "note": "8,468M in text = 8,468M in XBRL (sum of LongTermDebtCurrent, LongTermDebtNoncurrent)",
+      "unit": "USD"
+    },
+    {
+      "metric": "Revenue YoY % as stated",
+      "kind": "reported_yoy_vs_xbrl",
+      "text_value": 103.0,
+      "xbrl_value": 103.2136968038452,
+      "tag": "Revenues",
+      "status": "match",
+      "note": "stated +103% vs +103.2% computed from XBRL (narrative: Revenue of $115.8 billion, up 103% from a year ago)",
+      "unit": "%"
+    },
+    {
+      "metric": "Revenue amount as stated",
+      "kind": "narrative_vs_xbrl",
+      "text_value": 115800000000.0,
+      "xbrl_value": 115844000000.0,
+      "tag": "Revenues",
+      "status": "match",
+      "note": "stated $115.80B vs XBRL $115.844B (rounding tolerance \u00b1$0.050B)",
+      "unit": "USD"
+    }
+  ]
+}
